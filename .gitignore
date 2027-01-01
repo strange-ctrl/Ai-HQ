@@ -4,3 +4,5 @@
 .*.tmp
 # Copies the app makes of files sent in chat. The real ones are in the project folders.
 Claude outputs/
+# Copies of work files, made for a model that can connect only one folder. The real ones are in the project folders.
+20-projects/**/copies/

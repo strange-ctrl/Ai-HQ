@@ -1,0 +1,45 @@
+---
+type: log
+project: world-geology
+date: 2026-12-08
+---
+- 18:27 · chat start (start)
+- 18:33 · adaptation-open-choices: from: me → claude so it shows in Needs you
+- 18:33 · closed archive-claude-project (Rick archived it)
+- 18:36 · created [[claude-hq.debug-list]] in claude-hq (Rick asked), logged B001 from: me ambiguity
+- 18:38 · D011: height map v1 retired as superseded; DEM audit card moved to Done as retired
+- 18:46 · session plan drafted (v4 workshop: floor +25%, lake/marsh, thornwaste to NE + bigger NE range, extra pass, rough maps)
+- 18:47 · Rick: v4 workshop models the pre-drought landscape; drought (D010 §1) set aside for now
+- 18:49 · handover written: [[2026-12-08-1848-world-geology-completion-roadmap.handover]]
+- 18:50 · chat start (handover: completion-roadmap)
+- 18:58 · roadmap drafted (world-geology.roadmap); state Next steps and board cards (P1 Doing, P2–P6 Backlog) point to it; v3 rev 4 card folded into P2
+- 19:05 · roadmap revised to Rick's 7-phase shape (pristine → human impacts → conversion → final audits → final maps); board cards P2–P7 updated
+- 19:01 · Rick approved the roadmap; roadmap status approved, state line updated, handover status used
+- 19:10 · P1 v4 workshop started (roadmap approved)
+- 19:14 · Rick: floor +25% by ranges pushing outward; Thornwaste stays NW (settled, NE thornwaste and NE range idea dropped); far pass both NE and NW; lake reframed as a large secluded elven wetland, deeper discussion later this session
+- 19:30 · v4 draft built (rough): floor stretched across its axis, flanks shifted out up to 11 km, tapered at both ends (B, gorge, funnel unchanged); floor 15,405 -> 19,212 km2 (+25%), catchment 44,026 -> 48,587 km2 (+10%), ridge to ridge ~365 x 162 km
+- 19:30 · far passes traced on existing cols: NE via NE col 2,838 m (88 km climb, 118 km down a north-draining river); NW via NW col 1 2,604 m (50 km climb, 117 km down the dry ranges)
+- 19:30 · 3 draft maps in Mapping/archive/v4-draft-2026-12-08/ (relief+passes, v3 vs v4, low ground)
+- 19:41 · Rick (wetland): NE upper floor round Rhest, ~4,000 km2, swamp forest; mechanism left to Claude -> slowly sinking fault block (Okavango-type)
+- 19:55 · wetland modelled on the draft: ~3,970 km2 (2,670 channels/swamp, 1,290 swamp-forest islands), surface 1,013-1,027 m, mean sinking 10 m (max ~30); B and catchment unchanged; Brindol ~2 km off its south shore, Elsircross falls inside (move in P5), Rhest inside; maps vale13_v4draft_wetland + _overview in v4-draft/
+- 20:05 · Rick: draft not approved yet. Wants: whole vale to snake a little more; wetland/lake much too large and too central, explore it against the mountains; NE range extended almost to the east edge; NE (purple) pass to run almost to the top-right corner. Asked for conversational questions in chat, no assumptions, implications discussed. Brindol and open-lake questions left unanswered
+- 20:10 · Rick: gentle S, 20-25 km; wetland tucked into the NE end, ~1,000 km2 with swamp forest, open lake and reeds; ignore settlements (all movable); no east range expansion now (separate spur outside the divide to discuss later this session); purple NE pass stays; orange pass to move down to cross into the west (to discuss); new seldom-used pass in the NE of the range into the savanna
+- 20:35 · draft 2: gentle S, 22 km (two senses tried; B, SW half bowing NW and NE half SE, reads as an S, A looks like a rotation; built on B pending Rick); floor ~19,700 km2, catchment ~48,600 km2, B unchanged
+- 20:35 · draft 2 wetland at the NE end: ~1,040 km2 (open lake ~165, reed/papyrus ~385, swamp forest ~485), surface ~1,031 m, sinking mean 18 m, up to ~90 m; still ~10 km short of the mountain front (question to Rick)
+- 20:35 · pass candidates traced on draft 2: west W1 col 2,769 m, W2 2,931 m, W3 old W col 2,446 m; savanna S1 3,190 m (High NE block E end), S2 3,206 m, S3 NE-SE col 2,620 m; NE purple pass kept (col 2,829 m after the bend)
+- 20:35 · 3 maps added to v4-draft/ (draft2 overview, wetland, s-bend options)
+- 20:50 · Rick: wetland right up against the mountains; asked if plausible
+- 20:50 · draft 3 wetland against the NE and E mountain front: ~1,100 km2 (lake ~150 against the front, reed ~270, swamp forest ~690); fans down-faulted up to ~230 m at the front, mean 54 m; plausible as a fault-angle depression on an active border fault that wraps round the NE end (needs 2-5 mm/yr over 50-100 ka); map vale13_v4draft3_wetland.png
+- 20:55 · Rick asked whether the wetland makes more sense near the mouth of the vale; discussed trade-offs in chat (no change made)
+- 21:00 · v4 draft build scripts + README saved to Mapping/archive/v4-draft-2026-12-08/scripts/
+- 21:00 · handover written: [[2026-12-08-2016-world-geology-ne-elven-landscapes.handover]]
+- 20:16 · chat start (handover: ne-elven-landscapes)
+- 20:2x · NE elven landscapes: 5 candidates + 2 ruled out listed; waiting on Rick to pick which to sketch. Handover still open.
+- 20:19 · logged B002 (chat commands unreachable from boot) in [[claude-hq.debug-list]]
+- 20:25 · Rick: one app Claude Project per HQ project, fresh; world-geology needs Claude-HQ, Red Maw vault, repo vale13-audit-kit. Instructions text drafted in chat
+- 20:27 · B002: added chosen approach (one app project per HQ project) and instructions template
+- 20:29 · logged B003 (new-project setup prompt) in [[claude-hq.debug-list]]
+- 20:33 · logged B004 (rename projects → Streams, name still being explored) in [[claude-hq.debug-list]]
+- 22:28 · Rick: archive v4, go back to v3. Moved Mapping/v4-draft/ to Mapping/archive/v4-draft-2026-12-08/ (10 items, nothing deleted); v3 rev 3 stays current; decision [[world-geology-D012-archive-v4-draft]]
+- 22:30 · state now/Now updated for D012 (main thread); board unchanged (P1 not finished)
+- 22:35 · session end: state rewritten (v4 archived, restart from v3 tomorrow; needs_me 2); inbox [[2026-12-08-world-geology-after-v4-archive]] (roadmap P1/P2, NE handover); board: P1 card to Done as archived; roadmap P1 ticked with note; handover ne-elven-landscapes left open pending Rick; no other decisions; nothing failed

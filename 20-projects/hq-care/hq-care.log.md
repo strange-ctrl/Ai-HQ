@@ -8,3 +8,19 @@ One line per saved step, newest last. Not read unless Rick asks.
 
 - 2027-01-01 13:22 · project created (quick set-up)
 - 2027-01-01 13:22 · hq-care-rebuild: task created
+- 2027-01-01 15:04 · inbox cleared: AI HQ has no backup yet. May I walk you through a private GitHub repo and the Obsidian Git plugin, as in Claude-HQ? -> Done: private GitHub repo ai-hq, with the Git plugin running every 30 minutes
+- 2027-01-01 15:04 · hq-care-rebuild: done: Stage 2: live test passed, backup running, Now fixed and tested
+- 2027-01-01 15:09 · hq-care-rebuild: done: Stage 2 ticked on Rick's yes
+- 2027-01-01 15:20 · hq-care-rebuild: done: Stage 3 started: Rick chose full set-up and answered every question
+- 2027-01-01 15:29 · hq-care-rebuild: done: Stage 3: red-maw project created with guide, note list, 3 commands, 3 decisions
+- 2027-01-01 15:42 · hq-care-rebuild: done: Stage 4 started: geology's open items listed in 20-projects/hq-care/geology-open-items-draft.md. Nothing moved or copied
+- 2027-01-01 16:03 · decision D001: World geology closed and archived
+- 2027-01-01 16:04 · hq-care-rebuild: done: Stage 4 built, not ticked: geology closed and archived in 90-archive/world-geology/ (196 files, each checked against its original, plus a one-page record), 33 pictures and 2 build archives to the Workshop, 3 tasks to red-maw, 4 ideas logged
+- 2027-01-01 16:23 · hq-care-rebuild: done: Stage 4 ticked on Rick's yes
+- 2027-01-01 16:46 · hq-care-rebuild: done: Stage 5 built and tested, not ticked: audits, project reviews, jobs for other models. One audit and one Gemini job prepared in red-maw
+- 2027-01-01 16:58 · mistake (Claude): Gemini's steps told Rick to connect three folders; the app takes one | cause: Google's help page gave no limit and Claude assumed there was none | cost: one fix, before Gemini started
+- 2027-01-01 17:02 · hq-care-rebuild: done: Stage 5 live runs finished: both reports arrived by themselves, the scripts read them, every finding checked against the notes. Gemini wrote its set-up notes
+- 2027-01-01 17:04 · New skill saved: obsidian-theme-creator, in 30-library/skills/obsidian-theme-creator/ (10 files, approved by Rick). Makes, changes and fixes Obsidian themes. Library only, so ask for it by name. Checked in preview; not yet used on a real vault.
+- 2027-01-01 17:14 · hq-care-rebuild: done: Stage 5: Rick answered 10 of 11 audit findings and Gemini's questions; fixes made in the Workshop; Gemini's job closed
+- 2027-01-01 17:16 · hq-care-rebuild: done: Stage 5 ticked on Rick's yes
+- 2027-01-01 17:26 · hq-care-rebuild: done: Stage 6 built and tested, not ticked: fuller dashboard, daily check (scheduled 17:45 Melbourne, Rick chose about 6 pm), 98 old HQ records copied to 90-archive/claude-hq/ and checked

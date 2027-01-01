@@ -1,0 +1,201 @@
+/* =====================================================================
+   THEME NAME: the idea in one line
+   Version 1.0.0 · no web fonts, images or outside requests
+
+   1 Palette   2 Map to Obsidian   3 Type and spacing   4 Notes
+   5 File list and window   6 Focus and motion   7 Signature
+
+   To change a colour, edit section 1 only.
+   This starter is deliberately plain. It is a base, not a design.
+   ===================================================================== */
+
+/* ===== 1. PALETTE ===== */
+.theme-dark {
+  --t-bg: #232425;        /* note */
+  --t-raised: #2C2D2F;    /* code, quotes, fields */
+  --t-side: #1C1D1E;      /* sidebars, tab bar */
+  --t-hover: #36383A;
+  --t-line: #3B3D40;      /* decorative lines */
+  --t-edge: #83878B;      /* edges that must be seen: checkboxes, inputs */
+  --t-text: #DEDFE0;
+  --t-muted: #B0B3B6;
+  --t-faint: #9A9EA2;
+  --t-accent: #A9C1DB;    /* links, buttons, focus */
+  --t-on-accent: #16191C;
+  --t-mark: #4D4930;      /* highlighted text */
+  --t-red: #E39B93;    --color-red-rgb: 227, 155, 147;
+  --t-orange: #DDAA80; --color-orange-rgb: 221, 170, 128;
+  --t-yellow: #D3C084; --color-yellow-rgb: 211, 192, 132;
+  --t-green: #A3C29A;  --color-green-rgb: 163, 194, 154;
+  --t-cyan: #90C0C2;   --color-cyan-rgb: 144, 192, 194;
+  --t-blue: #9DBADB;   --color-blue-rgb: 157, 186, 219;
+  --t-purple: #BEB0D8; --color-purple-rgb: 190, 176, 216;
+  --t-pink: #D8ABC0;   --color-pink-rgb: 216, 171, 192;
+}
+.theme-light {
+  --t-bg: #FBFBFB;
+  --t-raised: #F1F2F2;
+  --t-side: #ECEDEE;
+  --t-hover: #E0E2E4;
+  --t-line: #D9DBDD;
+  --t-edge: #74787C;
+  --t-text: #232527;
+  --t-muted: #4D5256;
+  --t-faint: #5C6166;
+  --t-accent: #30557C;
+  --t-on-accent: #FFFFFF;
+  --t-mark: #EFE6B8;
+  --t-red: #983B33;    --color-red-rgb: 152, 59, 51;
+  --t-orange: #864B1E; --color-orange-rgb: 134, 75, 30;
+  --t-yellow: #6A5817; --color-yellow-rgb: 106, 88, 23;
+  --t-green: #3B6233;  --color-green-rgb: 59, 98, 51;
+  --t-cyan: #276164;   --color-cyan-rgb: 39, 97, 100;
+  --t-blue: #34597F;   --color-blue-rgb: 52, 89, 127;
+  --t-purple: #5E4D85; --color-purple-rgb: 94, 77, 133;
+  --t-pink: #813F62;   --color-pink-rgb: 129, 63, 98;
+}
+
+/* ===== 2. MAP TO OBSIDIAN ===== */
+.theme-light, .theme-dark {
+  --background-primary: var(--t-bg);
+  --background-primary-alt: var(--t-raised);
+  --background-secondary: var(--t-side);
+  --background-secondary-alt: var(--t-hover);
+  --background-modifier-border: var(--t-line);
+  --background-modifier-border-hover: var(--t-edge);
+  --background-modifier-border-focus: var(--t-accent);
+  --background-modifier-hover: color-mix(in srgb, var(--t-text) 7%, transparent);
+  --background-modifier-active-hover: color-mix(in srgb, var(--t-accent) 14%, transparent);
+  --background-modifier-form-field: var(--t-bg);
+  --divider-color: var(--t-line);
+
+  --text-normal: var(--t-text);
+  --text-muted: var(--t-muted);
+  --text-faint: var(--t-faint);
+  --text-accent: var(--t-accent);
+  --text-accent-hover: var(--t-accent);
+  --text-on-accent: var(--t-on-accent);
+  --text-error: var(--t-red);
+  --text-warning: var(--t-orange);
+  --text-success: var(--t-green);
+  --text-selection: color-mix(in srgb, var(--t-accent) 24%, transparent);
+  --text-highlight-bg: var(--t-mark);
+  --caret-color: var(--t-accent);
+
+  --color-accent: var(--t-accent);
+  --color-accent-1: var(--t-accent);
+  --color-accent-2: var(--t-accent);
+  --interactive-normal: var(--t-raised);
+  --interactive-hover: var(--t-hover);
+  --interactive-accent: var(--t-accent);
+  --interactive-accent-hover: color-mix(in srgb, var(--t-accent) 90%, var(--t-text));
+
+  --color-red: var(--t-red);
+  --color-orange: var(--t-orange);
+  --color-yellow: var(--t-yellow);
+  --color-green: var(--t-green);
+  --color-cyan: var(--t-cyan);
+  --color-blue: var(--t-blue);
+  --color-purple: var(--t-purple);
+  --color-pink: var(--t-pink);
+
+  --link-color: var(--text-accent);
+  --link-external-color: var(--text-accent);
+  --link-unresolved-color: var(--text-muted);
+  --link-unresolved-opacity: 1;
+  --tag-color: var(--text-accent);
+  --tag-background: color-mix(in srgb, var(--t-accent) 10%, transparent);
+
+  --code-background: var(--t-raised);
+  --code-normal: var(--t-text);
+  --code-comment: var(--t-faint);
+  --code-punctuation: var(--t-muted);
+  --code-operator: var(--t-muted);
+  --code-keyword: var(--t-purple);
+  --code-function: var(--t-blue);
+  --code-string: var(--t-green);
+  --code-value: var(--t-orange);
+  --code-property: var(--t-cyan);
+  --code-tag: var(--t-red);
+  --code-important: var(--t-orange);
+
+  --checkbox-color: var(--t-accent);
+  --checkbox-color-hover: var(--t-accent);
+  --checkbox-border-color: var(--t-edge);
+  --checkbox-border-color-hover: var(--t-accent);
+  --checkbox-marker-color: var(--t-on-accent);
+  --checklist-done-color: var(--t-muted);
+
+  --blockquote-border-color: var(--t-edge);
+  --blockquote-color: var(--t-text);
+
+  --table-border-color: var(--t-line);
+  --table-header-color: var(--t-muted);
+  --metadata-label-text-color: var(--t-muted);
+
+  --nav-item-color: var(--t-muted);
+  --nav-item-color-hover: var(--t-text);
+  --nav-item-color-active: var(--t-text);
+  --nav-item-color-selected: var(--t-text);
+  --nav-item-background-active: color-mix(in srgb, var(--t-accent) 16%, transparent);
+  --nav-item-background-selected: color-mix(in srgb, var(--t-accent) 16%, transparent);
+
+  --titlebar-background: var(--t-side);
+  --titlebar-background-focused: var(--t-side);
+  --tab-container-background: var(--t-side);
+  --tab-background-active: var(--t-bg);
+  --tab-text-color: var(--t-muted);
+  --tab-text-color-active: var(--t-text);
+  --tab-text-color-focused-active: var(--t-text);
+  --ribbon-background: var(--t-side);
+  --status-bar-background: var(--t-side);
+}
+
+/* ===== 3. TYPE AND SPACING ===== */
+body {
+  --font-text-theme: -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-interface-theme: -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-monospace-theme: "SF Mono", Menlo, monospace;
+  --line-height-normal: 1.6;
+  --file-line-width: 42rem;
+  --bold-weight: 600;
+  --inline-title-size: 2em;
+  --inline-title-weight: 650;
+  --h1-size: 1.7em;   --h1-weight: 650;
+  --h2-size: 1.38em;  --h2-weight: 650;
+  --h3-size: 1.16em;  --h3-weight: 650;
+  --h4-size: 1em;     --h4-weight: 650;
+  --radius-s: 4px;
+  --radius-m: 6px;
+  --radius-l: 10px;
+  /* These don't always follow the corners above, so tie them here */
+  --callout-radius: var(--radius-m);
+  --code-radius: var(--radius-s);
+  --checkbox-radius: var(--radius-s);
+}
+
+/* ===== 4. NOTES ===== */
+body {
+  /* Underlines mean a link never relies on colour alone */
+  --link-decoration: underline;
+  --link-decoration-hover: underline;
+  --link-external-decoration: underline;
+  --link-unresolved-decoration-style: dotted;
+  --checklist-done-decoration: line-through;
+  --nav-item-weight-active: 600;
+}
+
+/* ===== 5. FILE LIST AND WINDOW ===== */
+/* Add selectors here only for what the variables above can't do. */
+
+/* ===== 6. FOCUS AND MOTION ===== */
+/* One clear ring for anyone moving by keyboard */
+:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+/* Not around the whole note, where the cursor already shows the place */
+.cm-content:focus-visible { outline: none; }
+
+/* ===== 7. SIGNATURE ===== */
+/* The one thing this theme is known for. */

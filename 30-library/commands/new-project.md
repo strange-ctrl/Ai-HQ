@@ -5,7 +5,7 @@ does: Sets up a project, quick or full
 order: 1
 ---
 Works in any chat with `Ai HQ` connected, inside a Claude project or not.
-1. Look through the connected folders first. Don't ask what they already show.
+1. Read `30-library/lessons.md` and use what fits. Look through the connected folders. Don't ask what they already show.
 2. Ask: quick or full?
    - **Quick:** name, goal, folders it may write to, lead model.
    - **Full adds:** ongoing or end point, milestones, commands it needs, auditors, other tools, sub-projects, which other models may see its files.

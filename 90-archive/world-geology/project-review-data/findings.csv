@@ -1,0 +1,95 @@
+id,severity,title,first_raised,report,reports_naming_it,triage_read,fixed_in_read,reopened_read,final_read,source
+AGE-01,D,"The lake must stay below its dam for ~55,000 years; a century or two near today's rain ove",2026-12-19,2026-12-19-age-audit-world-geology,1,accepted,notes (S5e),,built,D030; P3 spec
+AGE-02,D,The funnel is far too wide to have been cut in 1.5 million years,2026-12-19,2026-12-19-age-audit-world-geology,1,accepted,notes (S5e),,built,D030; P3 spec
+AGE-03,D,"The limestone under the ""old"" SW patches would have dissolved by hundreds of metres",2026-12-19,2026-12-19-age-audit-world-geology,1,accepted,S5a,,built,D030; P3 spec
+AGE-04,B,"Tufa and all raised deltas sit on the short-lived 1,100 m shore",2026-12-19,2026-12-19-age-audit-world-geology,1,accepted,S5b,,built,D030; P3 spec
+AGE-05,B,"Gentle, worn-looking crests where no old ground should survive",2026-12-19,2026-12-19-age-audit-world-geology,1,accepted,S5a,,built,D030; P3 spec
+AGE-06,C,"The landslide scar should look 70,000 years old, not fresh",2026-12-19,2026-12-19-age-audit-world-geology,1,accepted,S5b,,built,D030; P3 spec
+AGE-07,C,Most of each fan is older than the lake; the young part is thin,2026-12-19,2026-12-19-age-audit-world-geology,1,accepted,S5b,,built,D030; P3 spec
+AGE-08,C,Soil depth should follow ground age,2026-12-19,2026-12-19-age-audit-world-geology,1,accepted,notes (S5e),,built,D030; P3 spec
+GAP-01,A,Trench on the western tributaries,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5a,,built,D028; P3 spec
+GAP-02,A,Fans along the outer SE foot and at the river's exit,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5a,,built,D028; P3 spec
+GAP-03,A,Level ground and dryland landforms on the NW plateau,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5a,,built,D028; P3 spec
+GAP-04,A,Source scar of the landslide dam,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5b,,built,D028; P3 spec
+GAP-05,B,"Old, higher fan surfaces cut by younger channels",2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5b,,built,D028; P3 spec
+GAP-06,B,Flat valley floors inside the ranges,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5a,,built,D028; P3 spec
+GAP-07,B,Rain-triggered landslides,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,"maps, notes (S5e)",,built,D028; P3 spec
+GAP-08,B,Ridges and valleys that follow the rock bands,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5a,,built,D028; P3 spec
+GAP-09,B,"Salt, lime crusts and a soil pattern",2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,"maps, notes (S5e)",,built,D028; P3 spec
+GAP-10,B,"Older basin fill, from before the last lake",2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,"maps, notes (S5e)",,built,D028; P3 spec
+GAP-11,C,Low rises where the main fault changes sides,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5b,,built,D028; P3 spec
+GAP-12,C,Old wind-blown sand and clay ridges,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,"maps, notes (S5e)",,built,D028; P3 spec
+GAP-13,D,Fresh floor scarps and triangular facets,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,"maps, notes (S5e)",,built,D028; P3 spec
+GAP-14,D,Raised deltas and shoreline benches,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5b,,built,D028; P3 spec
+GAP-15,D,Rock island in the lake,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5b,,built,D028; P3 spec
+GAP-16,D,Limestone cliff band; rock avalanches and their lakes,2026-12-19,2026-12-19-missing-features-audit-world-geology,1,accepted,S5b,,built,D028; P3 spec
+WG-SP-001,low,"The size in §3 (""~290 km long by 70–90 km wide inside the divide"", axis ~47°) matches no m",2026-12-05,2026-12-05-science-plausibility-world-geology,3,accepted,v3,,closed,D006
+WG-SP-002,low,Section A–A′ on the SE side is 300–860 m below the v7 drawn profile: median −260 m at 160–,2026-12-05,2026-12-05-science-plausibility-world-geology,2,accepted,v3,,closed,D006
+WG-SP-003,low,The trench is deeper and longer than §3 says. On the DEM it's ~42–54 m over the first 40 k,2026-12-05,2026-12-05-science-plausibility-world-geology,2,accepted,v3,,closed,D006
+WG-SP-004,low,Four small mismatches between the notes or README and the DEM. Certainty: established,2026-12-05,2026-12-05-science-plausibility-world-geology,2,accepted,v3,,closed,D006
+WG-SP-005,med,"Hillslope angles pile up at the build's slope limits, leaving a texture seam at the divide",2026-12-05,2026-12-05-science-plausibility-world-geology,3,accepted,v3r2,first fix incomplete (v3),closed,D006 item 5
+WG-SP-006,med,Channel concavity in the v2 ranges is low. The slope–area index θ is 0.14–0.20 (NW belt 0.,2026-12-05,2026-12-05-science-plausibility-world-geology,3,accepted,v3r2,first fix incomplete (v3),closed,D006 item 5
+WG-SP-007,med,"There are no glacial landforms, yet ~230 km² of the vale (1,000 km² of the map) lies above",2026-12-05,2026-12-05-science-plausibility-world-geology,3,accepted,v3,,closed,D006
+WG-SP-008,low,"The valley carved to the 1,510 m saddle is too straight. On the vale side, its first 8 km ",2026-12-05,2026-12-05-science-plausibility-world-geology,3,accepted,v3,,closed,D006
+WG-SP-009,low,"The Yazoo pattern in §3 is only partly realised. Of the floor channels draining 10–1,000 k",2026-12-05,2026-12-05-science-plausibility-world-geology,3,accepted,v3,,closed,D006
+WG-SP-010,low,v3.1 departs from §3 in three places. Certainty: established (measured). → Owner questions,2026-12-12,2026-12-12-science-plausibility-world-geology,4,accepted,"notes, HANDOVER (S7)",,closed,"D016, D020"
+WG-SP-011,low,"The divide has a col at 1,506.4 m at (152.05, 70.05), 5.1 km east of the §3 saddle (1,510.",2026-12-12,2026-12-12-science-plausibility-world-geology,3,accepted,v4 S1,,closed,D016; report 17 Dec
+WG-SP-012,low,"The old course doesn't behave as the notes and README say (""collects eastern tributaries… ",2026-12-12,2026-12-12-science-plausibility-world-geology,4,accepted,v4 S1,,closed,D016; report 17 Dec
+WG-SP-013,low,The sources disagree on how the lake stays deep. Certainty: plausible (the yields are assu,2026-12-12,2026-12-12-science-plausibility-world-geology,4,accepted,"notes, HANDOVER (S7)",,closed,"D016, D020"
+WG-SP-014,low,The notes and maps disagree with each other in places. Certainty: established,2026-12-12,2026-12-12-science-plausibility-world-geology,4,accepted,"notes, HANDOVER (S7)",,closed,"D016, D020"
+WG-SP-015,med,The lake isn't a fault-angle basin as built. Certainty: plausible,2026-12-12,2026-12-12-science-plausibility-world-geology,4,accepted,v4 S1,,closed,D016; report 17 Dec
+WG-SP-016,med,"The ""NW tilt"" is a groove that follows the drawn route. Certainty: established (from the b",2026-12-12,2026-12-12-science-plausibility-world-geology,4,accepted,v4 S1,,closed,D016; report 17 Dec
+WG-SP-017,med,"The new course is barely meandering: sinuosity 1.13 about its line, wavelength ~4 km, ampl",2026-12-12,2026-12-12-science-plausibility-world-geology,4,accepted,v4 S1r2,Rick: bends too uniform,closed,log 13 Dec
+WG-SP-018,low,"The floor edits left many closed pits, where v3 had none",2026-12-12,2026-12-12-science-plausibility-world-geology,4,accepted,v4 S1,,closed,D016; report 17 Dec
+WG-SP-019,med,"The ""stalled"" trench has the long profile of an active one. Certainty: plausible",2026-12-12,2026-12-12-science-plausibility-world-geology,4,accepted,v4 S1,,closed,D016; report 17 Dec
+WG-SP-020,low,"The new course has no levees, and the Yazoo pattern is lost there. Certainty: established ",2026-12-12,2026-12-12-science-plausibility-world-geology,3,accepted,v4 S1,,closed,D016; report 17 Dec
+WG-SP-021,low,"The breach flood can't have drained the lake ""in days"". Certainty: plausible",2026-12-12,2026-12-12-science-plausibility-world-geology,3,accepted,"notes, HANDOVER (S7)",,closed,"D016, D020"
+WG-SP-022,low,The trench is shallower than §3 says. Certainty: established (measured). → Owner question ,2026-12-17,2026-12-17-science-plausibility-world-geology,3,"accepted, wording",HANDOVER,,closed,D022
+WG-SP-023,low,"The notes misstate the lake's size, and the feature maps still say ""draft"". Certainty: est",2026-12-17,2026-12-17-science-plausibility-world-geology,3,dismissed,,,dismissed,D022
+WG-SP-024,low,The notes' slope figures and the A–A′ fit don't match v4. Certainty: established for slope,2026-12-17,2026-12-17-science-plausibility-world-geology,2,dismissed,,,dismissed,D022
+WG-SP-025,med,"The lake bed is a straight ramp into a V-shaped deep at the fault foot, with no flat basin",2026-12-17,2026-12-17-science-plausibility-world-geology,3,accepted,v4r1,,closed,D023
+WG-SP-026,high,"Raised collars along the trench, y 135–163",2026-12-20,2026-12-20-science-plausibility-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-SP-027,med,River from lake to trench,2026-12-20,2026-12-20-science-plausibility-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-SP-028,med,Wall and falls below B,2026-12-20,2026-12-20-science-plausibility-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-SP-029,med,Lake without a delta,2026-12-20,2026-12-20-science-plausibility-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-SP-030,med,Wetlands in the wrong places,2026-12-20,2026-12-20-science-plausibility-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-SP-031,med,Fans are one even ramp,2026-12-20,2026-12-20-science-plausibility-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-SP-032,med,Floor relief is evenly spread bumps,2026-12-20,2026-12-20-science-plausibility-world-geology,2,accepted,"S5c2, in part",,"open, low",known issues
+WG-SP-033,med,Savanna river and rises,2026-12-20,2026-12-20-science-plausibility-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-SP-034,low,Leftovers,2026-12-20,2026-12-20-science-plausibility-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-SP-035,low,"§3 calls the trench bed ""concave""",2026-12-20,2026-12-20-science-plausibility-world-geology,2,"accepted, wording",HANDOVER,,closed,log 20 Dec
+WG-SP-036,med,"Straight step at y 117.9, x 138–152",2026-12-23,2026-12-23-science-plausibility-world-geology,1,later,,,open,D036
+WG-SP-037,med,Narrow ridges beside side streams,2026-12-23,2026-12-23-science-plausibility-world-geology,1,later,,,open,D036
+WG-SP-038,med,"Rivers that run level, then drop",2026-12-23,2026-12-23-science-plausibility-world-geology,1,later,,,open,D036
+WG-SP-039,low,Savanna's second river,2026-12-23,2026-12-23-science-plausibility-world-geology,1,later,one sentence in the notes,,"open, low",D036
+WG-UN-001,high,A smooth band rings the whole catchment outside its divide,2026-12-17,2026-12-17-uniformity-world-geology,4,accepted,S5c,,closed,D025; report 20 Dec
+WG-UN-002,high,Dead-straight grid-direction rivers on the NW plateau and the savanna,2026-12-17,2026-12-17-uniformity-world-geology,3,accepted,S5c,,closed,D025; report 20 Dec
+WG-UN-003,high,Straight design valleys in the inner range and straight fan channels on the floor margin,2026-12-17,2026-12-17-uniformity-world-geology,3,accepted,"S5a, S5c","yes: as 016, then 027",image only,"D025, D039"
+WG-UN-004,med,Grid-direction paths on the floor,2026-12-17,2026-12-17-uniformity-world-geology,2,accepted,"S5c, S5c2",worse in stage 4a,closed,D032
+WG-UN-005,high,"The savanna is featureless, with straight seams",2026-12-17,2026-12-17-uniformity-world-geology,4,accepted,"S5c, S5c2",,"open, low",known issues
+WG-UN-006,med,The floor is too smooth,2026-12-17,2026-12-17-uniformity-world-geology,4,accepted,"S5c, S5c2",,closed,report 23 Dec
+WG-UN-007,med,The SE outer face and the inner slopes are too rough at fine scale,2026-12-17,2026-12-17-uniformity-world-geology,4,left as is (Rick),"S5c, in part",,let go,D032
+WG-UN-008,med,A 45° grain at 110–300 m everywhere,2026-12-17,2026-12-17-uniformity-world-geology,3,accepted,"S5c, S5c2",yes: 45-degree lines again as 020,closed,report 23 Dec
+WG-UN-009,low,NW plateau texture is a little rough and very even,2026-12-17,2026-12-17-uniformity-world-geology,2,accepted,S5a,,closed,log 19 Dec
+WG-UN-010,low,Slope–area concavity is higher than in the references,2026-12-17,2026-12-17-uniformity-world-geology,3,later,,,let go,D025; report 23 Dec
+WG-UN-011,med,"Old build lines, rectangles and one-cell grooves on the floor",2026-12-17,2026-12-17-uniformity-world-geology,3,accepted,"S5a, S5c",yes: step at y 118 back as 022,image only,report 23 Dec
+WG-UN-012,med,Straight N–S and E–W seams in the inner range,2026-12-17,2026-12-17-uniformity-world-geology,3,accepted,"S5c, S5c2",,closed,report 23 Dec
+WG-UN-013,med,The blind reviewer picks out Vale windows far more often than references,2026-12-17,2026-12-17-uniformity-world-geology,3,later,,,"open, failed twice","D025, D036"
+WG-UN-014,high,The SW divide is a box,2026-12-20,2026-12-20-uniformity-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-UN-015,med,One-cell grooves at exactly 45°,2026-12-20,2026-12-20-uniformity-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-UN-016,med,Straight mountain valleys left over,2026-12-20,2026-12-20-uniformity-world-geology,2,accepted,S5c2,yes: as 027,image only,report 23 Dec (naturalism)
+WG-UN-017,med,Cut-out flats with scalloped edges,2026-12-20,2026-12-20-uniformity-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-UN-018,med,Blurred and combed slopes,2026-12-20,2026-12-20-uniformity-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-UN-019,med,The savanna river repeats one bend,2026-12-20,2026-12-20-uniformity-world-geology,2,accepted,S5c2,,closed,D032; report 23 Dec
+WG-UN-020,med,Hairline valleys at exactly 45°,2026-12-23,2026-12-23-uniformity-world-geology,1,later,,,open,D036
+WG-UN-021,med,Foggy crests beside crisp gullies,2026-12-23,2026-12-23-uniformity-world-geology,1,later,,,open,D036
+WG-UN-022,med,Ruler-straight step on the floor,2026-12-23,2026-12-23-uniformity-world-geology,1,later,,,open,D036
+WG-UN-023,med,"E rim cut straight, with a square corner",2026-12-23,2026-12-23-uniformity-world-geology,1,later,,,open,D036
+WG-UN-024,low,Hard-edged valley floors and ladder slots,2026-12-23,2026-12-23-uniformity-world-geology,1,later,,,open,D036
+WG-UN-025,low,Ditch along the map edge,2026-12-23,2026-12-23-uniformity-world-geology,1,later,,,open,D036
+WG-UN-026,low,Straight sides of the gorge funnel,2026-12-23,2026-12-23-uniformity-world-geology,1,later,,,open,D036
+WG-UN-027,high,Rivers too straight,2026-12-23,2026-12-23-uniformity-world-geology-naturalism,1,image only (Rick),S6 render copy,,image only,D039
+WG-UN-028,med,Main river: a zipper on a ruler,2026-12-23,2026-12-23-uniformity-world-geology-naturalism,1,image only (Rick),S6 render copy,,image only,D039
+WG-UN-029,med,Mountain spur sliced off at y 118,2026-12-23,2026-12-23-uniformity-world-geology-naturalism,1,image only (Rick),S6 render copy,,image only,D039
+WG-UN-030,low,Rebuild edge on the east floor,2026-12-23,2026-12-23-uniformity-world-geology-naturalism,1,image only (Rick),S6 render copy,,image only,D039
+WG-UN-031,low,Straight E–W cut in the southern foothills,2026-12-23,2026-12-23-uniformity-world-geology-naturalism,1,image only (Rick),S6 render copy,,image only,D039

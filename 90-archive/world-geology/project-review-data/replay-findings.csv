@@ -1,0 +1,71 @@
+id,severity,title,first_possible_catch
+WG-SP-001,low,"The size in §3 (""~290 km long by 70–90 km wide inside the divide"", axis ~47°) matches no m",one facts file
+WG-SP-002,low,Section A–A′ on the SE side is 300–860 m below the v7 drawn profile: median −260 m at 160–,one facts file
+WG-SP-003,low,The trench is deeper and longer than §3 says. On the DEM it's ~42–54 m over the first 40 k,one facts file
+WG-SP-004,low,Four small mismatches between the notes or README and the DEM. Certainty: established,one facts file
+WG-SP-005,med,"Hillslope angles pile up at the build's slope limits, leaving a texture seam at the divide",test
+WG-SP-006,med,Channel concavity in the v2 ranges is low. The slope–area index θ is 0.14–0.20 (NW belt 0.,test
+WG-SP-007,med,"There are no glacial landforms, yet ~230 km² of the vale (1,000 km² of the map) lies above",rough land
+WG-SP-008,low,"The valley carved to the 1,510 m saddle is too straight. On the vale side, its first 8 km ",test
+WG-SP-009,low,"The Yazoo pattern in §3 is only partly realised. Of the floor channels draining 10–1,000 k",rough land
+WG-SP-010,low,v3.1 departs from §3 in three places. Certainty: established (measured). → Owner questions,one facts file
+WG-SP-011,low,"The divide has a col at 1,506.4 m at (152.05, 70.05), 5.1 km east of the §3 saddle (1,510.",test
+WG-SP-012,low,"The old course doesn't behave as the notes and README say (""collects eastern tributaries… ",rough land
+WG-SP-013,low,The sources disagree on how the lake stays deep. Certainty: plausible (the yields are assu,one facts file
+WG-SP-014,low,The notes and maps disagree with each other in places. Certainty: established,one facts file
+WG-SP-015,med,The lake isn't a fault-angle basin as built. Certainty: plausible,rough land
+WG-SP-016,med,"The ""NW tilt"" is a groove that follows the drawn route. Certainty: established (from the b",rough land
+WG-SP-017,med,"The new course is barely meandering: sinuosity 1.13 about its line, wavelength ~4 km, ampl",test
+WG-SP-018,low,"The floor edits left many closed pits, where v3 had none",test
+WG-SP-019,med,"The ""stalled"" trench has the long profile of an active one. Certainty: plausible",rough land
+WG-SP-020,low,"The new course has no levees, and the Yazoo pattern is lost there. Certainty: established ",full build only
+WG-SP-021,low,"The breach flood can't have drained the lake ""in days"". Certainty: plausible",one facts file
+WG-SP-022,low,The trench is shallower than §3 says. Certainty: established (measured). → Owner question ,one facts file
+WG-SP-023,low,"The notes misstate the lake's size, and the feature maps still say ""draft"". Certainty: est",one facts file
+WG-SP-024,low,The notes' slope figures and the A–A′ fit don't match v4. Certainty: established for slope,one facts file
+WG-SP-025,med,"The lake bed is a straight ramp into a V-shaped deep at the fault foot, with no flat basin",rough land
+WG-SP-026,high,"Raised collars along the trench, y 135–163",full build only
+WG-SP-027,med,River from lake to trench,test
+WG-SP-028,med,Wall and falls below B,full build only
+WG-SP-029,med,Lake without a delta,rough land
+WG-SP-030,med,Wetlands in the wrong places,rough land
+WG-SP-031,med,Fans are one even ramp,full build only
+WG-SP-032,med,Floor relief is evenly spread bumps,full build only
+WG-SP-033,med,Savanna river and rises,full build only
+WG-SP-034,low,Leftovers,full build only
+WG-SP-035,low,"§3 calls the trench bed ""concave""",one facts file
+WG-SP-036,med,"Straight step at y 117.9, x 138–152",test
+WG-SP-037,med,Narrow ridges beside side streams,full build only
+WG-SP-038,med,"Rivers that run level, then drop",test
+WG-SP-039,low,Savanna's second river,one facts file
+WG-UN-001,high,A smooth band rings the whole catchment outside its divide,rough land
+WG-UN-002,high,Dead-straight grid-direction rivers on the NW plateau and the savanna,test
+WG-UN-003,high,Straight design valleys in the inner range and straight fan channels on the floor margin,test
+WG-UN-004,med,Grid-direction paths on the floor,test
+WG-UN-005,high,"The savanna is featureless, with straight seams",full build only
+WG-UN-006,med,The floor is too smooth,full build only
+WG-UN-007,med,The SE outer face and the inner slopes are too rough at fine scale,full build only
+WG-UN-008,med,A 45° grain at 110–300 m everywhere,test
+WG-UN-009,low,NW plateau texture is a little rough and very even,full build only
+WG-UN-010,low,Slope–area concavity is higher than in the references,full build only
+WG-UN-011,med,"Old build lines, rectangles and one-cell grooves on the floor",test
+WG-UN-012,med,Straight N–S and E–W seams in the inner range,test
+WG-UN-013,med,The blind reviewer picks out Vale windows far more often than references,full build only
+WG-UN-014,high,The SW divide is a box,rough land
+WG-UN-015,med,One-cell grooves at exactly 45°,test
+WG-UN-016,med,Straight mountain valleys left over,test
+WG-UN-017,med,Cut-out flats with scalloped edges,test
+WG-UN-018,med,Blurred and combed slopes,full build only
+WG-UN-019,med,The savanna river repeats one bend,test
+WG-UN-020,med,Hairline valleys at exactly 45°,test
+WG-UN-021,med,Foggy crests beside crisp gullies,full build only
+WG-UN-022,med,Ruler-straight step on the floor,test
+WG-UN-023,med,"E rim cut straight, with a square corner",rough land
+WG-UN-024,low,Hard-edged valley floors and ladder slots,full build only
+WG-UN-025,low,Ditch along the map edge,test
+WG-UN-026,low,Straight sides of the gorge funnel,rough land
+WG-UN-027,high,Rivers too straight,test
+WG-UN-028,med,Main river: a zipper on a ruler,test
+WG-UN-029,med,Mountain spur sliced off at y 118,test
+WG-UN-030,low,Rebuild edge on the east floor,full build only
+WG-UN-031,low,Straight E–W cut in the southern foothills,rough land

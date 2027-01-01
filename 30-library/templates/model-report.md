@@ -1,15 +1,22 @@
-# Report from another model (draft)
-Settle this with Rick at stage 5. Saved as `model-reports/<model>/<YYYY-MM-DD-HHMM>-<job>.md`.
+# Report from another model
+Made by `hq.py job-new`, beside the job.
 <!-- template -->
 ---
 type: model-report
-project:
+job: {{ID}}
 model:
-date:
-job:
+status: open
 ---
+# Report: {{NAME}}
+
 ## Result
+
 ## What I chose, and why
+
 ## Assumed or ruled out
+
 ## Uncertain
+
+## Anything else useful to the lead
+
 ## Files and exact versions used

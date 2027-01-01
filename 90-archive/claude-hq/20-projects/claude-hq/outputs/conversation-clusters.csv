@@ -1,0 +1,117 @@
+cluster,uuid,title,created,updated,msg_count
+claude-hq,5020fb46-b331-4ec5-8a26-92b9557341c2,Obsidian Claude project system,2026-11-21,2026-11-22,28
+claude-hq,5b778402-9776-48e5-ac9f-1bdb3d61619f,Free OpenAI models with Claude coordinator,2026-11-22,2026-11-22,6
+claude-hq,ba979c37-f777-4117-9334-0181890905bf,Token efficiency fixes,2026-11-22,2026-11-22,6
+claude-hq,00d927a2-7ec6-471b-95f0-4d73fde82609,Phase 0 setup procedure,2026-11-22,2026-11-22,14
+claude-hq,2bdf871b-7fa3-4cef-a735-308a81b578ba,Exporting Claude chats,2026-11-22,2026-11-22,4
+dnd-notes,daf64025-ce50-4e15-9ea9-ff5a009cda7a,Using Claude as a dungeon master,2026-10-22,2026-10-22,10
+dnd-notes,80d1c982-6c3b-4d00-9822-e25c7716d8f9,Music for Guards campaign,2026-11-01,2026-11-01,64
+dnd-notes,cea64475-6a77-4a13-8967-59ad8dc79431,D&D 3.5 campaign adaptation,2026-11-06,2026-11-06,8
+dnd-notes,a6badf8f-a13a-416c-97b9-f5605fd01ef0,Dickensian broadsheet article draft,2026-11-15,2026-11-15,18
+finance-app,d44d6092-13d8-4184-8384-47a0b2da70e1,Personal finance app project plan,2026-11-11,2026-11-12,10
+finance-app,3c537b7c-dbfb-4577-99d5-e9f1e5d2b1de,Personal finance app build,2026-11-11,2026-11-11,12
+finance-app,e4435314-6cdf-4aea-a11b-be86cdbc9c7c,Local budgeting app delivery,2026-11-12,2026-11-12,6
+finance-app,eb27f09e-a30a-4efb-8e94-4c7f565d7e49,Household budgeting app design,2026-11-12,2026-11-12,6
+finance-app,c9dd7b2a-73db-46d1-9e73-4946c03d02c7,Mac personal finance app pivot,2026-11-12,2026-11-12,14
+finance-app,cff3b24e-e37d-4bbe-834f-eb619fe8ff6e,Household budget app planning,2026-11-12,2026-11-12,14
+long-ebb,f8180bb1-fcfb-4b2a-a05b-25a5ccb527e1,Claude world-building project setup,2026-11-10,2026-11-10,22
+not-a-project,e2876f22-2a7b-453f-9027-75b74584052e,Claude code feasibility check,2026-10-25,2026-10-25,6
+not-a-project,ef6d09e7-3221-4d5b-83d5-f99a5732b121,ADHD life management help,2026-10-29,2026-10-29,2
+not-a-project,59bd2c71-73f4-4c4a-bb78-b22c93a2be95,Google Drive cleanup plan,2026-10-29,2026-10-29,8
+not-a-project,46ac5536-c4d9-4711-9660-fec7fd9b1638,Gmail inbox cleanup,2026-10-29,2026-10-29,30
+not-a-project,4cde4951-7a94-4ae4-8e5e-518e8a694016,,2026-10-29,2026-10-29,2
+not-a-project,7cd7dfb4-ae5a-4325-9690-12487e4b5db4,,2026-11-01,2026-11-02,4
+not-a-project,d6acdb19-fded-4d17-a702-0594d555fa38,TV boot loop after updates,2026-11-01,2026-11-01,6
+not-a-project,c4a1c68e-f3fb-486b-bf61-5c31028e6e83,Low carb meal plan,2026-11-02,2026-11-02,18
+not-a-project,d10901bd-e42a-4d9d-bddf-ef7962c44dab,Weekly token allowance on Pro plan,2026-11-04,2026-11-04,2
+not-a-project,9002c567-b677-4c70-a0e9-8dab84813145,Australian take-home pay,2026-11-05,2026-11-05,2
+not-a-project,bdc67d8d-7dce-4dcb-89cb-6b265499acad,,2026-11-06,2026-11-07,2
+not-a-project,1636317f-b6d6-4900-bcd1-21da20795943,,2026-11-06,2026-11-06,2
+not-a-project,e2214542-be50-4e52-960a-158deaebad6e,Bannockburn veggie garden planting,2026-11-07,2026-11-07,2
+not-a-project,2bdadd93-6ca5-497f-b8b6-007e9567469d,,2026-11-07,2026-11-07,2
+not-a-project,37d8b9e3-f05f-4fc1-82d0-769e34498d38,,2026-11-07,2026-11-07,2
+not-a-project,839c8132-1852-4169-9fa4-ff78327e1031,,2026-11-07,2026-11-07,2
+not-a-project,5e97019e-2fca-4447-b8c4-24593c5d6215,Paranormal and UFO shows on Netflix Australia,2026-11-08,2026-11-08,2
+not-a-project,6cada852-c4a0-4f76-ab43-782981f4775f,,2026-11-08,2026-11-08,2
+not-a-project,517e37ef-6b2f-471c-a5ca-b119971b29e0,Earning $200/month with Claude,2026-11-08,2026-11-08,4
+not-a-project,f600a738-fee4-4992-bc7b-b3c68cbe0cf9,,2026-11-08,2026-11-08,2
+not-a-project,a85573b7-4be2-4ddc-a8d1-ea32bc3f2a22,Dan Tehan impact tracker,2026-11-09,2026-11-09,8
+not-a-project,eedb892b-5a3e-49ce-9f80-f208313aba4e,AI alternatives to Revit and Photoshop,2026-11-09,2026-11-09,6
+not-a-project,57a21efa-6f85-48fd-a728-2847c7ac25a9,Mediterranean diet meal ideas,2026-11-09,2026-11-09,6
+not-a-project,20f97058-3c11-415b-9cc7-5744ca4fdd06,GitHub token permissions setup,2026-11-10,2026-11-10,2
+not-a-project,f7add5c9-a875-49a5-af70-fbb92a03c46c,,2026-11-10,2026-11-10,1
+not-a-project,23f10001-dc4d-48de-86d9-5d7234bcf862,Testing viability,2026-11-11,2026-11-11,4
+not-a-project,84e3a137-2bcc-484f-a438-0da08f875d8d,Claude Mac app UI changes,2026-11-11,2026-11-11,6
+not-a-project,82042f47-2f1a-44e4-9454-40ac96438c29,Git version control,2026-11-12,2026-11-12,2
+not-a-project,84d0cc2f-09ed-4f14-b7d5-74e49e59088f,Microsoft 365 outage and AI,2026-11-13,2026-11-13,12
+not-a-project,e2872aa0-5c5f-4c02-85e5-3a4ba2b11726,Carrie adaptations and King adaptations,2026-11-14,2026-11-14,4
+not-a-project,5c012ffa-6bbe-428e-a8b7-7d0d8cf3f296,Lidar mapping of Aboriginal structures,2026-11-14,2026-11-14,4
+not-a-project,203a51ac-2f1f-4013-9f8e-b255bb305d46,Beautiful hardcover book publishers,2026-11-16,2026-11-16,6
+not-a-project,512bcee2-c2ca-482d-bfab-ef65263abe9b,Christmas list gift ideas,2026-11-16,2026-11-20,32
+not-a-project,87ab43fb-b4ce-423d-8607-71eb4737e810,Men's heavy-duty nail care set,2026-11-19,2026-11-19,4
+not-a-project,73e1f3a6-ce90-4306-abb4-faa18c660d97,,2026-11-22,2026-11-22,2
+not-a-project,91552906-6d5a-4f3f-8bf7-83967f60ab40,,2026-11-22,2026-11-22,4
+questions,e53dd47b-a290-4e21-8542-9891ad4ffb76,"Obsidian, GitHub, and Claude",2026-11-08,2026-11-08,2
+questions,3fad4e6c-aa93-4b62-b482-898521db724d,AI racing betting engine design,2026-11-10,2026-11-10,2
+questions,66302e85-4ca2-4889-89ac-96901b6accee,Horse racing betting engine,2026-11-10,2026-11-10,12
+questions,1b671d18-7210-4c75-9e53-7c9c719287b9,Loan pre-approval marketplace app,2026-11-11,2026-11-11,6
+random-tables,3c01c662-417a-4dab-865c-7704cf18843e,Ttrpg random table app names,2026-11-14,2026-11-14,4
+random-tables,87188639-1a2d-4e06-b361-ed0e5054ca8b,Section 1 table design,2026-11-14,2026-11-14,38
+random-tables,89a1a1f9-a472-4eb6-86da-ff0622f1f830,Learning web dev with Claude,2026-11-14,2026-11-15,50
+random-tables,2ad46426-c7bb-46a7-82c3-71a5749f21eb,Random table manager app,2026-11-14,2026-11-14,8
+random-tables,edd3a79e-3063-42a4-aecb-02e1b4eaeb2d,Dice roll settings,2026-11-15,2026-11-15,8
+random-tables,fdfdaea3-1f42-4a34-86fb-0756e2a6963b,Layout mockups and sidebar design,2026-11-15,2026-11-15,22
+random-tables,06d0e89c-946c-457b-beab-1980bed7966c,Dark mode option comparison,2026-11-15,2026-11-15,26
+random-tables,6a373402-f34c-47fc-a4cc-a1cf8a7b85f8,Market research,2026-11-15,2026-11-15,6
+toolkit,1870c23a-801e-4aea-88c5-940c91bccd11,Prompt architecture audit,2026-11-06,2026-11-06,4
+toolkit,27f91ca5-0b82-46d3-95c8-c12e7d286957,Prompt audit request,2026-11-06,2026-11-06,2
+toolkit,b5b70214-427b-44e6-8a1a-06ed0b23ef64,Red team prompt auditor,2026-11-06,2026-11-06,2
+toolkit,7655fad5-0de0-433f-85ea-3623d78996bf,Prompt-instruction writer for Claude project,2026-11-07,2026-11-07,2
+toolkit,403dce6c-1c03-4d43-ad52-e6e1d5a5c6b8,Landscape consultant prompt re-audit,2026-11-07,2026-11-07,2
+toolkit,d92aaf08-6762-42d9-bb7b-f00de9dc9b0d,Revising prompt from audit,2026-11-07,2026-11-07,2
+toolkit,ff6e2c5a-a0e8-4848-9721-ff360a61f725,Landscape consultant system prompt,2026-11-07,2026-11-07,2
+toolkit,9d553390-fa37-4f0e-a90f-7a23d632108c,Landscape consultant system prompt,2026-11-07,2026-11-07,2
+toolkit,e608138a-d44f-4634-8a4d-6dd59ce6cdf6,Prompt quality audit,2026-11-07,2026-11-07,18
+toolkit,3edabfb9-cfc9-4244-ba13-4a1f432cd10d,Audit score patching,2026-11-07,2026-11-07,2
+toolkit,2c31cafd-e946-41df-8a30-7b85de0d83cf,Prompt audit and patches,2026-11-07,2026-11-07,4
+toolkit,118b1540-6b87-491f-95e8-a431c0c67481,Landscape consultant prompt audit,2026-11-07,2026-11-07,4
+toolkit,444e58c2-dafc-4142-9c74-3429b9e26e3b,Thesaurus prompt audit,2026-11-07,2026-11-07,4
+toolkit,67754205-bb06-4ebd-a5dc-9e7868ea10bb,Novel thesaurus system prompt,2026-11-07,2026-11-07,2
+toolkit,e2965f9f-1fc9-42e4-8d67-b808c87faa92,Commercial viability of prompt tool,2026-11-08,2026-11-08,6
+toolkit,8c9fbb72-396a-49b6-b4ab-93cd6717951b,Automating prompt engineering workflow,2026-11-08,2026-11-08,24
+toolkit,1400dd4f-7bf5-4bd1-ad78-ea9b469667aa,Project prompts for agent chats,2026-11-08,2026-11-08,8
+toolkit,eb539508-204b-4c8b-8bc9-9157fbc94ad8,Prompt instructions request,2026-11-08,2026-11-08,6
+toolkit,187bea9b-33e3-44cd-aae2-ff5bc051b107,Re audit,2026-11-08,2026-11-08,2
+toolkit,c1a0a678-b466-4585-adb0-b8aa291e5f46,Audit report revision,2026-11-08,2026-11-08,2
+toolkit,d1496a7f-10bb-4008-96e2-766bd93d4e97,Thesaurus Project audit,2026-11-08,2026-11-08,2
+toolkit,5c7777d5-9ad2-4c3e-9f9c-35bed771c44e,Thesaurus system prompt for novelist,2026-11-08,2026-11-08,2
+toolkit,dce5a324-e828-4875-81ec-d998d926e57a,Thesaurus prompt for novel,2026-11-08,2026-11-08,2
+toolkit,e9aa1f67-492a-4b68-9b94-bcf082b5e875,Audit of RPG landscape prompt,2026-11-08,2026-11-08,2
+toolkit,8421e22b-5a44-45bc-a134-b651a0bf9f72,Audit report revision,2026-11-08,2026-11-08,2
+vault-creator,79cc271f-f887-46f4-8d0f-910716a6bdc1,Obsidian vault YAML and links,2026-10-29,2026-10-29,2
+vault-creator,06366cf3-b1f2-4d1e-9410-e4cce9731184,OneNote TTRPG notes restructure,2026-11-02,2026-11-03,38
+vault-creator,2b5981ea-3f78-4988-9a1a-18328a0cd5be,OneNote to Obsidian migration,2026-11-02,2026-11-02,4
+vault-creator,ed8a8493-97a9-43ed-a4e4-e116bf1cefa4,Obsidian rules reference,2026-11-02,2026-11-02,40
+vault-creator,8e1f1549-dec4-4fa2-afd0-18401afa6e4c,Obsidian OSE theme,2026-11-03,2026-11-03,12
+vault-creator,b2a92f9d-8d79-4c77-817f-4bca272566c8,Old School Essentials Obsidian vault,2026-11-03,2026-11-03,8
+vault-creator,4d471663-dcff-4ea3-b0bd-eea59637b0ca,Obsidian vault update for OSE,2026-11-04,2026-11-05,27
+vault-creator,7addaea3-20e5-4199-9909-fd751828358b,OSE vault linking analysis,2026-11-05,2026-11-06,6
+vault-creator,7dd28377-d4d9-4987-937a-6cc98468aaa0,Vault vs book verification pass,2026-11-05,2026-11-05,8
+world-geology,0fce8e3b-41ad-4d46-a358-f6b1730b0565,Gnoll horde drought landscape design,2026-10-25,2026-10-27,26
+world-geology,b82a925b-1eac-4dd5-9603-b9b0a3fe2ce9,Landscape design prompt for D&D,2026-11-06,2026-11-06,14
+world-geology,117da6f6-db9c-4561-a2ef-2608156b0bf5,Gnoll horde campaign prompt,2026-11-07,2026-11-07,8
+world-geology,0d23b8c3-dabb-485b-9df8-0a07b287a708,River tribunes on elevation map,2026-11-08,2026-11-20,12
+world-geology,43bd7860-d0c0-49f0-b0d8-7f63d9f95d36,Map vs notes elevation discrepancies,2026-11-08,2026-11-08,6
+world-geology,aaa7a244-8352-4ce5-9a64-3aeeeccfdf0b,Gorge elevation map revision,2026-11-08,2026-11-08,22
+world-geology,0c6fc720-ebe5-4429-9d07-e08f4af9b1ab,River placement accuracy check,2026-11-08,2026-11-08,10
+world-geology,f9e275c2-7ebc-44eb-beb6-bac10918d9bc,Fauna and flora of the Vale,2026-11-08,2026-11-08,10
+world-geology,b6b32beb-605f-4d6b-bf6f-18eb26034a35,Landscape notes,2026-11-08,2026-11-08,18
+world-geology,2f4bfc52-9611-478a-a740-995dd8ed5371,Vale shape grid map,2026-11-08,2026-11-08,18
+world-geology,2240b4f8-6c2b-41bf-b0c8-17f030873acb,Map add-on setup,2026-11-08,2026-11-08,22
+world-geology,be49491c-0f86-4308-b406-5f3ba79323f5,Map add-on for Landscape Consultant,2026-11-08,2026-11-08,2
+world-geology,0cd36e3d-a225-46e1-89c2-7517eb6862dd,Plausibility analysis request,2026-11-08,2026-11-08,4
+world-geology,7addd3db-a889-4709-a29a-e74802d67069,"Vale, savanna and coastal settlement",2026-11-08,2026-11-08,8
+world-geology,58338153-c9fa-41dd-adb4-62ca57d8820a,Red Hand of Doom vale,2026-11-08,2026-11-08,4
+world-geology,e950b8e0-0e37-40d2-9375-216f1ab5020e,Valley to savanna delta concept,2026-11-08,2026-11-08,22
+world-geology,557665b4-6d7e-4caf-bd48-c40caf3d81a3,3D map programs for water flow simulation,2026-11-20,2026-11-20,2
+world-geology,be43ace2-7025-48b9-99f9-cd6f3b452528,Height map from images,2026-11-20,2026-11-21,12

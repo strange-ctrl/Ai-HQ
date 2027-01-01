@@ -1,0 +1,40 @@
+id,date,title,kind,changes_what_read,supersedes_field,words
+D001,2026-11-22,pilot-setup,new,,,165
+D002,2026-11-22,landscape-persona,new,,,200
+D003,2026-11-22,chat-workflow,new,,,254
+D004,2026-11-22,science-inquisitor,new,,,149
+D005,2026-12-05,pilot-approved,new,,,121
+D006,2026-12-05,glaciation-and-v3,changes earlier work,rev 2 replaced the first v3,,262
+D007,2026-12-06,mouth-rebuild-v3r3,changes earlier work,v3 rev 2 mouth,,185
+D008,2026-12-06,rainfall-sw-block-convection,changes earlier work,SW block rainfall in HANDOVER,,112
+D009,2026-12-06,section-e-and-water-balance,changes earlier work,section E and water balance in HANDOVER,,115
+D010,2026-12-06,red-hand-conversion-basis,new,,,209
+D011,2026-12-08,retire-height-map-v1,changes earlier work,v1,,180
+D012,2026-12-08,archive-v4-draft,changes earlier work,v4 draft,,203
+D013,2026-12-11,v3-1-draft,new,,,386
+D014,2026-12-12,mapping-folder,new,,,136
+D015,2026-12-12,v3-1-feature-set,changes earlier work,offset streams; shoreline height,,186
+D016,2026-12-12,v4-scope,new,,,309
+D017,2026-12-12,s1-trench-old-course,changes earlier work,concave trench target; old course as built,,255
+D018,2026-12-13,height-map-v4-approved,new,,,318
+D019,2026-12-16,s6-map-choices,new,,,395
+D020,2026-12-16,v4-promoted,new,,,194
+D021,2026-12-17,p3-s0-inputs,new,,,206
+D022,2026-12-17,s1-science-triage,changes earlier work,trench depth in HANDOVER,,202
+D023,2026-12-17,v4r1-lake-floor-approved,new,,,223
+D024,2026-12-17,uniformity-inquisitor-approved,new,,,242
+D025,2026-12-17,s4-uniformity-triage,new,,,302
+D026,2026-12-19,metals-and-gems,changes earlier work,gold sites on the NW flank,,348
+D027,2026-12-19,passes-removed-for-now,changes earlier work,passes P1-P8,,200
+D028,2026-12-19,missing-features-accepted,new,,,333
+D029,2026-12-19,landscape-timeline,new,,,732
+D030,2026-12-19,age-audit-accepted,changes earlier work,"parts of D028, D029 (same day)",,413
+D031,2026-12-19,s5-choices-settled,new,,,301
+D032,2026-12-20,s5c2-scope-and-stopping-rule,changes earlier work,limits in D031; Claude's shorter list,,391
+D033,2026-12-20,s5c2-lines-and-frozen-tests,changes earlier work,nine test limits,,344
+D034,2026-12-21,lake-catchment-may-grow,changes earlier work,lake catchment margin in D032,,123
+D035,2026-12-23,png-base-height-480,changes earlier work,PNG base height,,108
+D036,2026-12-23,s5c2-map-kept-as-it-is,new,,,122
+D037,2026-12-23,lake-shrinking-remnant,changes earlier work,lake volume and sediment rate in the notes,,249
+D038,2026-12-23,v4r2-promoted,new,,,239
+D039,2026-12-24,satellite-image-accepted,new,,,187

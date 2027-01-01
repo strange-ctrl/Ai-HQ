@@ -1,0 +1,40 @@
+source,path_or_id,title,extension,size,modified,type,created,extra
+export-artifacts,2dc1cd58-8e0f-40f4-a94e-28ff38b84078,TTRPG Random Table Manager — Feature List,,3852,2026-11-14,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,5dc7722e-5f8e-481c-a0fa-9d4c58cf34da,Automated Prompt Builder — Build Workflow,,24213,2026-11-08,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,68c05a3e-d363-465b-a570-e063d65d6234,The Wickering Lantern — Midday Edition,,53776832,2026-11-15,artifact,,"versions=10; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,6ee00c0d-501b-423e-b157-ced6adf31f41,The Vale: Geography Report,,16343,2026-10-26,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,880f54a6-32a0-4076-9634-e41cff06d8fb,Random Table Manager,,13708,2026-10-22,artifact,,"versions=1; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,9ab4f89e-30be-44bf-bf52-a04301d0be8b,Random Table Manager – UI design,,141362807,2026-11-15,artifact,,"versions=26; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,9b4d27a1-7a3c-400e-b8b7-8802b2c82e3e,Household Finance App — Build Runbook,,75331,2026-11-12,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,9be88098-3026-46d5-a938-62e6b9ba3a5a,Google Drive Cleanup Plan,,18311,2026-10-29,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,9f76e870-c199-4d5a-9de3-1dc9bbc912b8,House Deposit Budgeting App — Feature Spec,,22791,2026-11-12,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,a116822a-5e91-4abc-a127-cfb84e2a6d06,Random Table Manager – Layout options,,172990702,2026-11-15,artifact,,"versions=32; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,a45e8566-8fe6-4918-9f66-27a61343e457,Rick's Christmas List 2026,,6359,2026-11-16,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,a4ad50a4-456e-423d-9053-4bfc2cc248a9,Guards! Session 27 Prep — 10th of January,,31054,2026-11-01,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,cd7ebe30-0ef0-4d9d-b4c2-db136530ef42,Vale to coast — landscape map,,196972,2026-11-08,artifact,,"versions=3; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,d1e685af-104f-4aaa-867f-32d13897adb5,Prompt Engineer & Prompt Auditor: User Guide,,10587,2026-11-07,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,de4245b7-1f80-4612-8e2d-bb1307281565,Roll Smith: Market Research,,23324,2026-11-15,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+export-artifacts,e9218655-ea9d-4b3e-8577-51da43215512,Household Finance App — Project Plan,,40429,2026-11-12,page,,"versions=0; keys=id,kind,visibility,versions,owner_account,updated_at,active_version"
+Claude-Artifacts,README.txt,README.txt,.txt,1601,2026-11-22,file,,
+Claude-Artifacts,Web pages/Random Table Manager.html,Random Table Manager.html,.html,13381,2026-11-22,file,,
+Claude-Artifacts,Web pages/Vale to coast - landscape map.html,Vale to coast - landscape map.html,.html,100589,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/canvas.json,canvas.json,.json,3084,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/ScreenGenEditor.dc.html,ScreenGenEditor.dc.html,.html,997,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/ScreenImport.dc.html,ScreenImport.dc.html,.html,994,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/ScreenSearch.dc.html,ScreenSearch.dc.html,.html,989,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/ScreenDeplete.dc.html,ScreenDeplete.dc.html,.html,1012,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/ScreenSettings.dc.html,ScreenSettings.dc.html,.html,816,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/MainV3Dark.dc.html,MainV3Dark.dc.html,.html,943,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/ScreenNested.dc.html,ScreenNested.dc.html,.html,1019,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/MainV3.dc.html,MainV3.dc.html,.html,126357,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/ScreenEditor.dc.html,ScreenEditor.dc.html,.html,989,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/ScreenPlay.dc.html,ScreenPlay.dc.html,.html,987,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - UI design/MainV3RightHidden.dc.html,MainV3RightHidden.dc.html,.html,831,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - Layout options/OptionC.dc.html,OptionC.dc.html,.html,17255,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - Layout options/canvas.json,canvas.json,.json,1626,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - Layout options/MainV2Collapsed.dc.html,MainV2Collapsed.dc.html,.html,850,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - Layout options/OptionB.dc.html,OptionB.dc.html,.html,17295,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - Layout options/Main.dc.html,Main.dc.html,.html,20495,2026-11-22,file,,
+Claude-Artifacts,Designs/Random Table Manager - Layout options/MainV2.dc.html,MainV2.dc.html,.html,49286,2026-11-22,file,,
+Claude-Artifacts,Designs/The Wickering Lantern - Midday Edition/canvas.json,canvas.json,.json,326,2026-11-22,file,,
+Claude-Artifacts,Designs/The Wickering Lantern - Midday Edition/Main.dc.html,Main.dc.html,.html,9861,2026-11-22,file,,

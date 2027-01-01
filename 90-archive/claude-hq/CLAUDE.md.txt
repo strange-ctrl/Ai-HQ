@@ -1,0 +1,52 @@
+# Claude-HQ: boot file
+Control vault (Obsidian + private GitHub repo). Instructions, state and messages live here. Code lives in `~/Documents/Repos/`, work vaults in `~/Documents/Obsidian Vaults/`.
+@40-order/LAWS.md
+
+## Map
+- `10-inbox/`: open items only (question | approval | review | request | fyi)
+- `20-projects/<slug>/` and `20-projects/ttrpg-campaigns/<slug>/`: `<slug>.project.md` (identity), `<slug>.state.md` (current state), `<slug>.board.md` (Kanban), `decisions/`, plus `specs/`, `outputs/`, `reports/` only once needed
+- `30-library/`: personas, skills/<name>/SKILL.md, workflows, rules, templates, ideas.md
+- `40-order/`: LAWS, inquisitors, wardens, reports
+- `50-logs/`: one file per session, write-only · `60-views/`: cross-project views · `90-archive/`: never list
+- `.claude/`: settings.json (hooks), agents/, scratch/ (the only place deletion is allowed)
+
+## Boot (every session)
+1. This file (LAWS arrive with it).
+2. Open the target state file directly: `20-projects/<slug>/<slug>.state.md` (campaigns: `20-projects/ttrpg-campaigns/<slug>/`). Open `.project.md` only when you need paths, `load:` or Order opt-ins.
+3. Inbox scan, frontmatter only (awk stops at the closing `---`). Returns this project's unclosed items that are answered (`done: true`, `status: answered` or `decision` ≠ pending) or are Rick's open requests to Claude (`from: me`):
+   `awk -v s=<slug> 'FNR==1{n=0;p=0;m=0;dn=0;st="";d=""} /^---$/{if(++n==2){if(p&&st!="closed"&&(dn||st=="answered"||(d!=""&&d!="pending")||(m&&st=="open")))print FILENAME;nextfile}next} n==1{if($0=="project: "s)p=1;if($0=="from: me")m=1;if($0=="done: true")dn=1;if(sub(/^status: /,""))st=$0;if(sub(/^decision: /,""))d=$0}' 10-inbox/*-<slug>-*.md`
+   Read each result only above `## Detail`: `sed '/^## Detail$/,$d' <file>`. Read Detail only if the task needs it.
+4. Library: load only items in the project's `load:` list, and only when the task uses them.
+5. Open anything else only when the task needs it.
+All-project scan (frontmatter only): `grep -H -E '^(status|now|blocker|needs_me|updated):' 20-projects/*/*.state.md 20-projects/ttrpg-campaigns/*/*.state.md`
+
+## Session end (in this order)
+1. Rewrite the state file: frontmatter (status, phase, progress, now, blocker, needs_me, open_findings from the latest audit review item, updated, session_by) and body (Now · Next steps · Blockers / waiting on you · Key decisions (last 5) · Watch out for). Keep the body to 400 words or fewer, and keep the `![[inbox.base#This project]]` line under Blockers.
+2. Log: new file `50-logs/YYYY-MM-DD-HHMM-<slug>.log.md`. In Claude Code, append one line per finished step with `printf '- HH:MM · …\n' >> file`.
+3. Inbox: create items for anything that needs Rick. Close items this session resolved.
+4. Board: edit only if a card changed status. A card moved to Done gets ` @done YYYY-MM-DD`.
+5. Decisions: new file only for a real decision.
+Don't touch the project file.
+
+## Inbox items (skeletons: `30-library/templates/inbox.md`)
+- Answer in place: `## Q1.` (one line) · tick-one options `- [ ] a. …` (≤8 words, one **(recommended)**) · `> Answer:` line. No Reply section.
+- Rick ticks the `done` checkbox property when finished. Approvals: he ticks Approve / Changes / Reject under `## Decision` (changes on `> Changes:`); Claude copies it to `decision:`.
+- Limits: body ≤120 words (links, frontmatter excluded) · Ask 1–2 lines · Context links only (or one line ≤15 words) · ≤5 questions, else split · Why only if needed: one line ≤15 words under the recommended option.
+- Never in the item: evidence, tables, examples, restated answers, summaries. Detail goes under a final `## Detail` heading in the same file (not counted in the 120). Instruction items: "Do the steps in [[#Detail]]", one checkbox per step group.
+- Kinds: review links the report, `## F1.` per finding group, tick accept / dismiss / later · request: Ask only · fyi: Rick ticks `done` once read; Claude closes it.
+- One round per file: when processed, set `status: closed`, `closed: YYYY-MM-DD` (and `decision`) and add one `Outcome: …` line with links. Follow-ups go in a new linked item, never "Reply 2".
+
+## Naming
+- Lowercase kebab-case. Filenames are unique across the whole vault. Link by filename (`[[finance-app.state]]`), never by path.
+- Role files: `<slug>.<role>.md` · dated items: `YYYY-MM-DD-<slug>-<title>.md` (slug is mandatory)
+- Logs: `YYYY-MM-DD-HHMM-<slug>.log.md` · decisions: `<slug>-D###-<title>.md`
+- Reports: `YYYY-MM-DD-<auditor>-<target>.md` · charters, rubrics, gates, instructions: `<name>.<role>.md`
+- Skills must be named `SKILL.md`. Link to a skill by its folder name.
+- Slugs are short and permanent. **Prefix rule:** no slug may equal another slug plus a hyphen (e.g. `toolkit` rules out `toolkit-x`).
+- Campaigns: `<name>-<system>` (e.g. `guards-wwn`), inside `20-projects/ttrpg-campaigns/`. That folder is only a grouping and has no slug.
+- Every item carries `project: <slug>` in its frontmatter. Frontmatter schemas are in the templates (`30-library/templates/`).
+
+## Housekeeping
+- Archive rules live in `30-library/workflows/archive-sweep.md`, not here. Never move files outside those rules.
+- If something doesn't match a rule exactly, don't guess. Raise an `approval` inbox item.
+- Git: read-only `git status` and `git log` only. The Obsidian Git plugin is the only writer (Law 10).

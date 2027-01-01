@@ -1,0 +1,35 @@
+id,what,caught_by,minutes,cautious,hopeful,saved_min_cautious,saved_min_hopeful,acts,why
+R01,7 of 11 tributaries redrawn: they ran upstream or uphill,Rick,1.8,P,P,1,2,stage 2,"rivers come from the height map, not drawn by hand"
+R02,"Rainfall and vegetation maps drawn before any terrain, then replaced",Later stage,4.5,P,P,3,4,stage 4,rain and plants are drawn after the terrain
+R03,Floor rebuilt so it slopes to the river (drawn v3),Rick,2.3,P,P,2,2,test,river is the lowest line
+R04,"Gorge funnel done three times (drawn v4, v5, v7): a code bug left a 200-600 m ridge across the mouth",Rick,7.5,E,P,2,8,"test, own look",a ridge across an outlet makes a closed hollow; a code bug can still happen
+R05,"All terrain rebuilt (drawn v6): slopes under 5 degrees, ~280 closed hollows, section labels typed in",Rick,12.3,P,P,9,12,test,"slopes, hollows and scale checked on every version"
+R06,Landscape notes rewritten four times as the maps changed,Later stage,3.9,P,P,3,4,stage 4,notes written once
+R07,"v2 rebuilt as v3: straight river profiles, slopes cut off at a limit, seam at the divide",Auditors,29.9,E,P,7,30,rough check,real terrain sets the slope and river figures before the full build
+R08,v3 rebuilt the same evening (rev 2): the first fix steepened the divide band and lost 116 km2,Rick,71.3,M,P,0,71,habit,Claude had already measured the fault and sent it anyway
+R09,"Six v2 maps drawn, then replaced 1.5 h later, and again twice by next morning",Later stage,14.6,P,P,11,15,stage 4,maps drawn once
+R10,v3 rev 3: smooth bench and straight walls at the vale mouth rebuilt,Rick,57.5,E,P,14,58,picture check 1,Rick sees it on the rough land; a roughness test may see it first
+R11,"HANDOVER facts corrected: SW block rain, water balance, section E",Claude,1.4,M,E,0,1,facts file,"a script can refresh measured facts, not reasoning built on them"
+R12,"v3.1 edits repaired in v4 S1: tilt built as a groove, weak meanders, levees lost, new pits",Auditors,49.8,E,P,12,50,test,"tests rerun on every version, but no test looked for the groove"
+R13,Meanders rebuilt: every bend the same,Rick,12.8,E,P,3,13,test,"repeated bends came back twice after a fix (UN-019, UN-028)"
+R14,Approved v4 cut again: a 950 km2 tributary missed the lake,Claude,17.3,E,P,4,17,test,only if the brief names the lake catchment as a focus-place check
+R15,Marsh gap filled and river joined to the lake; eight maps drawn again,Rick,15.3,E,P,4,15,picture check 1,focus place shown close up; asking about the markup is a habit
+R16,Full 19-map v4 set drawn before naturalness was tested; 15 were out of date within a week,Later stage,73.1,P,P,55,73,stage 4,maps wait for a check that includes the rivers alone and a satellite-style view
+R17,Flat floor put into the lake (v4 rev 1),Auditors,12.5,M,E,0,8,rough check,a full audit looked at this lake and missed it
+R18,"S5c: straight rivers, blank savanna, grid grain and seams rebuilt",Rick,292.0,E,E,73,175,"picture check 1, test",straight rivers show on the rough land; fine texture does not
+R19,Dead-level table (48 km2) and raised strip below B removed,Auditors,0.0,P,P,0,0,test,dead-level patches
+R20,S5c2: finished S5c rebuilt over eight chats,Auditors,818.6,E,E,176,573,see parts,
+R21,S5c2 handover rewritten: accepted work had been dropped (B018),Rick,35.2,M,P,0,35,tracker,"a coverage script helps, but B018 says it is not enough"
+R22,Stage 4a rebuilt: the apron north of the lake had been left alone to protect a margin,Rick,7.1,M,P,0,7,limits list,noticing that a limit is in the way is a habit
+R23,Stage 4 rebuilt with old channels on the river ridges,Claude,9.6,M,E,0,6,test,tests proven on real terrain still cannot judge a landform
+R24,"98 hollows behind the 4a fans filled, river bed evened, two fan rivers bent",Claude,0.0,E,P,0,0,test,whole suite after every stage
+R25,"Straight step at y 118: fixed in S5a, put back by 4a, shipped",Auditors,0.0,P,P,0,0,test,"straight-step test, proven on this very fault"
+R26,PNG exported again: the savanna lay below its 560 m base,Claude,0.2,P,P,0,0,test,range check on export
+R27,"Rivers, E rim, SE front and y 118 fixed on a copy for the satellite image",Rick,107.2,E,P,27,107,"picture checks 1 and 2, test","rivers judged by size, and shown alone"
+R28,"Inbox items hidden from Rick by a wrong tag, four times",Rick,1.7,M,M,0,0,none,outside the landscape process
+R20 part,"audits, planning, proof",,93.0,E,P,,,,"one audit round, one tracker"
+R20 part,"mountains, gorge",,127.9,E,E,,,,box divide shows on the rough land; two audits took to find it
+R20 part,"plateau, savanna",,163.9,E,E,,,,partly S5c's own damage; partly figures nobody would see
+R20 part,"river, trench, fans",,115.4,M,E,,,,the raised banks passed three audits
+R20 part,"delta, wetlands, floor",,205.8,E,E,,,,"focus places: built first, but still have to be built"
+R20 part,clean-up,,112.6,E,P,,,,suite after every stage

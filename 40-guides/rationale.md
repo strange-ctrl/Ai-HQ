@@ -16,5 +16,11 @@ Full record: `ai-hq-rebuild-plan.spec` and `ai-hq-rebuild-findings.spec` in Clau
 | Three short files point to one `rules.md` | Each app looks for its own file name; one master can't drift |
 | The project text says to read the rules | In the stage 1 trials the rules file didn't load by itself |
 | Progress counts milestones | The old percentage was typed by hand and read 95 % with phases not started |
+| Auditors connect only their own folder and the work | Anything else they see could sway them |
+| A major audit's second message comes after the findings are saved | The accepted list can't steer the first look |
+| An accepted finding goes straight into a task | Once, a handover dropped accepted findings (B018) |
+| Mistakes are logged as they happen | A review at the end can only use what was written down |
 | Logs sit in each project | Your choice, 1 Jan. The dashboard combines the latest lines |
+| The daily check posts only when something is new | 22 of 27 old inbox items closed the day they were raised: too many notes hide the ones that matter |
+| The dashboard shows when the check and backup last ran | A test task reported success and left no file, and backups have stopped without anyone noticing |
 | No community plugins needed | The dashboard uses only what Obsidian includes |

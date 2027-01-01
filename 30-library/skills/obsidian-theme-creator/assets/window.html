@@ -1,0 +1,93 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style id="base">
+/* Stand-in for Obsidian's own styles. A close picture, not a copy. */
+*{box-sizing:border-box} html,body{margin:0;height:100%}
+body{--font-text-size:16px;--font-ui-smaller:12px;--font-ui-small:13px;--font-ui-medium:15px;--font-ui-large:20px;
+--line-height-normal:1.5;--line-height-tight:1.3;--p-spacing:1rem;--heading-spacing:calc(var(--p-spacing)*2.5);--bold-weight:600;
+--radius-s:4px;--radius-m:8px;--radius-l:12px;--file-line-width:700px;
+--h1-size:1.618em;--h2-size:1.462em;--h3-size:1.318em;--h4-size:1.188em;--h1-weight:700;--h2-weight:600;--h3-weight:600;--h4-weight:600;
+--inline-title-size:var(--h1-size);--inline-title-weight:var(--h1-weight);
+--tag-size:.875em;--tag-padding-x:.65em;--tag-padding-y:.25em;--tag-radius:2em;--tag-border-width:0px;--code-size:.875em;--code-radius:4px;
+--checkbox-size:16px;--checkbox-radius:4px;--checklist-done-decoration:line-through;
+--nav-item-size:13px;--nav-item-padding:4px 8px 4px 24px;--nav-item-weight:400;--nav-item-weight-active:400;
+--callout-padding:12px 12px 12px 24px;--callout-radius:4px;--callout-title-weight:600;--callout-border-width:0px;
+--blockquote-border-thickness:2px;--metadata-label-width:9em;--metadata-gap:3px;--metadata-padding:8px 0;--tab-font-size:13px;
+font:var(--font-ui-small)/1.4 var(--font-interface-theme,-apple-system,sans-serif);color:var(--text-normal);background:var(--background-primary);overflow:hidden;-webkit-font-smoothing:antialiased}
+.app-container{display:flex;height:100%}
+.workspace-ribbon{width:40px;flex:none;background:var(--ribbon-background,var(--background-secondary));border-right:1px solid var(--divider-color,var(--background-modifier-border));padding-top:46px;display:grid;gap:14px;justify-items:center;align-content:start}
+.workspace-ribbon i{width:16px;height:16px;border:1.5px solid var(--text-muted);border-radius:4px}
+.mod-left-split{width:225px;flex:none;background:var(--background-secondary);border-right:1px solid var(--divider-color,var(--background-modifier-border));display:flex;flex-direction:column}
+.side-head{height:40px;background:var(--titlebar-background,var(--background-secondary));flex:none}
+.nav-files-container{flex:1;padding:6px 8px;overflow:hidden}
+.tree-item-self{padding:var(--nav-item-padding);font-size:var(--nav-item-size);font-weight:var(--nav-item-weight);color:var(--nav-item-color,var(--text-muted));border-radius:var(--radius-s);position:relative;line-height:var(--line-height-tight)}
+.collapse-icon{position:absolute;left:8px;color:var(--nav-collapse-icon-color,var(--text-faint))}
+.collapse-icon::before{content:"";display:inline-block;border:4px solid transparent;border-left-color:currentColor;transform-origin:2px 4px}
+.open>.nav-folder-title .collapse-icon::before{transform:rotate(90deg)}
+.tree-item-children{margin-left:13px;padding-left:5px;border-left:var(--nav-indentation-guide-width,1px) solid var(--nav-indentation-guide-color,var(--background-modifier-border))}
+.nav-file-title.is-active{color:var(--nav-item-color-active,var(--text-normal));background:var(--nav-item-background-active,var(--background-modifier-hover));font-weight:var(--nav-item-weight-active)}
+.vault-name{padding:10px 14px;border-top:1px solid var(--divider-color,var(--background-modifier-border));font-weight:600}
+.mod-root{flex:1;min-width:0;display:flex;flex-direction:column}
+.workspace-tab-header-container{height:40px;flex:none;display:flex;align-items:end;padding:6px 8px 0;background:var(--tab-container-background,var(--background-secondary));border-bottom:1px solid var(--tab-outline-color,var(--divider-color,transparent))}
+.workspace-tab-header{padding:7px 14px;color:var(--tab-text-color,var(--text-faint));font-size:var(--tab-font-size);font-weight:var(--tab-font-weight,400);border-radius:var(--tab-radius,6px) var(--tab-radius,6px) 0 0}
+.workspace-tab-header.is-active{background:var(--tab-background-active,var(--background-primary));color:var(--tab-text-color-focused-active,var(--text-normal))}
+.view-content{flex:1;overflow:auto;background:var(--background-primary);padding:28px 32px}
+.markdown-rendered{max-width:var(--file-line-width);margin:0 auto;font-family:var(--font-text-theme,inherit);font-size:var(--font-text-size);line-height:var(--line-height-normal);font-weight:var(--font-weight,400)}
+.inline-title{font-size:var(--inline-title-size);font-weight:var(--inline-title-weight);color:var(--inline-title-color,var(--h1-color,inherit));font-family:var(--inline-title-font,var(--h1-font,inherit));line-height:var(--inline-title-line-height,1.2);margin-bottom:.5em}
+.markdown-rendered :is(h1,h2,h3,h4){margin:var(--heading-spacing) 0 var(--p-spacing)}
+.markdown-rendered h2{font-family:var(--h2-font,inherit);font-style:var(--h2-style,normal);font-variant:var(--h2-variant,normal);font-weight:var(--h2-weight);line-height:var(--h2-line-height,1.2);font-size:var(--h2-size);color:var(--h2-color,inherit)}
+.markdown-rendered h3{font-family:var(--h3-font,inherit);font-style:var(--h3-style,normal);font-variant:var(--h3-variant,normal);font-weight:var(--h3-weight);line-height:var(--h3-line-height,1.3);font-size:var(--h3-size);color:var(--h3-color,inherit)}
+.markdown-rendered p{margin:0 0 var(--p-spacing)} strong{font-weight:var(--bold-weight);color:var(--bold-color,inherit)} em{color:var(--italic-color,inherit)}
+a{color:var(--link-color,var(--text-accent));text-decoration:var(--link-decoration,underline);text-decoration-thickness:var(--link-decoration-thickness,auto);font-weight:var(--link-weight,inherit)}
+a.is-unresolved{color:var(--link-unresolved-color,var(--text-accent));opacity:var(--link-unresolved-opacity,.7);text-decoration-style:var(--link-unresolved-decoration-style,solid);text-decoration-color:var(--link-unresolved-decoration-color,currentColor)}
+a.external-link{color:var(--link-external-color,var(--text-accent));text-decoration:var(--link-external-decoration,underline)}
+a.tag{color:var(--tag-color,var(--text-accent));background:var(--tag-background,transparent);font-size:var(--tag-size);padding:var(--tag-padding-y) var(--tag-padding-x);border-radius:var(--tag-radius);border:var(--tag-border-width) solid var(--tag-border-color,transparent);text-decoration:var(--tag-decoration,none);font-weight:var(--tag-weight,inherit)}
+mark{background:var(--text-highlight-bg);color:inherit}
+.metadata-container{padding:var(--metadata-padding);display:grid;gap:var(--metadata-gap);margin-bottom:1rem;background:var(--metadata-background,transparent);border:var(--metadata-border-width,0) solid var(--metadata-border-color,transparent);border-radius:var(--metadata-border-radius,0)}
+.metadata-property{display:flex;align-items:center;padding:var(--metadata-property-padding,0);background:var(--metadata-property-background,transparent);border-radius:var(--metadata-property-radius,6px);border-bottom:var(--metadata-divider-width,0) solid var(--metadata-divider-color,transparent)}
+.metadata-property-key{width:var(--metadata-label-width);flex:none;padding:4px 8px;font-size:var(--metadata-label-font-size,13px);font-weight:var(--metadata-label-font-weight,400)}
+.metadata-property-key-input{color:var(--metadata-label-text-color,var(--text-muted))}
+.metadata-property-value{font-size:var(--metadata-input-font-size,13px);color:var(--metadata-input-text-color,var(--text-normal))}
+ul{padding-left:1.6em;margin:0 0 var(--p-spacing)} .contains-task-list{list-style:none;padding-left:0}
+input.task-list-item-checkbox{appearance:none;width:var(--checkbox-size);height:var(--checkbox-size);border:1px solid var(--checkbox-border-color,var(--text-faint));border-radius:var(--checkbox-radius);margin:0 8px 0 0;vertical-align:-.15em;position:relative;background:transparent}
+input.task-list-item-checkbox:checked{background:var(--checkbox-color,var(--interactive-accent));border-color:var(--checkbox-color,var(--interactive-accent))}
+input.task-list-item-checkbox:checked::after{content:"";position:absolute;inset:0;background:var(--checkbox-marker-color,var(--background-primary));clip-path:polygon(22% 50%,14% 58%,40% 82%,86% 28%,78% 20%,40% 65%)}
+.is-checked{color:var(--checklist-done-color,var(--text-muted));text-decoration:var(--checklist-done-decoration)}
+.callout{background:color-mix(in srgb,var(--c) 10%,transparent);border:var(--callout-border-width) solid color-mix(in srgb,var(--c) calc(var(--callout-border-opacity,.25)*100%),transparent);border-radius:var(--callout-radius);padding:var(--callout-padding);margin:1em 0}
+.callout[data-callout=info]{--c:var(--color-blue)} .callout[data-callout=warning]{--c:var(--color-orange)}
+.callout-title{color:var(--c);font-weight:var(--callout-title-weight);font-size:var(--callout-title-size,inherit)} .callout-title::before{content:"\24D8\00a0\00a0"} .callout[data-callout=warning] .callout-title::before{content:"\25B3\00a0\00a0"} .callout-content p{margin:.4em 0 0}
+blockquote{margin:1em 0;padding:0 0 0 24px;border-left:var(--blockquote-border-thickness) solid var(--blockquote-border-color,var(--interactive-accent));background:var(--blockquote-background-color,transparent);color:var(--blockquote-color,inherit);font-style:var(--blockquote-font-style,normal)} blockquote p:last-child{margin:0!important}
+table{border-collapse:collapse;line-height:var(--table-line-height,1.3);margin:1em 0;width:100%;font-size:var(--table-text-size,inherit)}
+td,th{border:var(--table-border-width,1px) solid var(--table-border-color,var(--background-modifier-border));padding:4px 8px;text-align:left}
+th{color:var(--table-header-color,inherit);background:var(--table-header-background,transparent);font-weight:var(--table-header-weight,600);font-size:var(--table-header-size,inherit);font-family:var(--table-header-font,inherit);border-color:var(--table-header-border-color,var(--table-border-color,var(--background-modifier-border)))}
+tbody tr:nth-child(even){background:var(--table-row-alt-background,transparent)}
+code{font-family:var(--font-monospace-theme,monospace);font-size:var(--code-size);background:var(--code-background,var(--background-primary-alt));color:var(--code-normal,var(--text-muted));border-radius:var(--code-radius);padding:.15em .3em}
+pre{background:var(--code-background,var(--background-primary-alt));padding:12px 16px;border-radius:var(--code-radius);overflow:auto;margin:1em 0} pre code{padding:0;background:none}
+.k{color:var(--code-keyword,var(--color-pink))}.s{color:var(--code-string,var(--color-green))}.v{color:var(--code-value,var(--color-purple))}.cm{color:var(--code-comment,var(--text-faint))}.p{color:var(--code-property,var(--color-cyan))}
+button{font:inherit;padding:6px 14px;border:0;border-radius:var(--button-radius,6px);background:var(--interactive-normal);color:var(--text-normal);margin-right:8px} button.mod-cta{background:var(--interactive-accent);color:var(--text-on-accent)}
+.status-bar{position:absolute;right:0;bottom:0;background:var(--status-bar-background,var(--background-secondary));color:var(--text-muted);font-size:12px;padding:4px 12px;border:1px solid var(--status-bar-border-color,var(--divider-color));border-radius:6px 0 0 0}
+</style>
+<style id="theme">/*THEME*/</style></head>
+<body class="theme-dark mod-macos">
+<div class="app-container">
+<div class="workspace-ribbon"><i></i><i></i><i></i></div>
+<div class="workspace-split mod-left-split"><div class="side-head"></div><div class="nav-files-container"><div>/*FOLDERS*/</div></div><div class="vault-name">/*VAULT*/</div></div>
+<div class="workspace-split mod-root"><div class="workspace-tab-header-container"><div class="workspace-tab-header is-active">Sample note</div><div class="workspace-tab-header">Another note</div></div>
+<div class="view-content"><div class="markdown-preview-view markdown-rendered">
+<div class="inline-title">Sample note</div>
+<div class="metadata-container"><div class="metadata-property" data-property-key="status"><div class="metadata-property-key"><span class="metadata-property-key-input">status</span></div><div class="metadata-property-value">active</div></div><div class="metadata-property" data-property-key="updated"><div class="metadata-property-key"><span class="metadata-property-key-input">updated</span></div><div class="metadata-property-value">14 March</div></div></div>
+<p>This is ordinary reading text, long enough to show how a paragraph sits on the page. It has <strong>bold words</strong>, <em>italic words</em>, a <mark>highlighted phrase</mark> and <code>inline code</code>.</p>
+<p>A <a class="internal-link">link to a note</a>, a <a class="internal-link is-unresolved">link to a missing note</a>, an <a class="external-link">outside link</a> and a <a class="tag">#tag</a>.</p>
+<h2>Things to do</h2>
+<ul class="contains-task-list"><li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox">An open task</li><li class="task-list-item is-checked"><input type="checkbox" class="task-list-item-checkbox" checked>A finished task</li></ul>
+<div class="callout" data-callout="info"><div class="callout-title">Worth knowing</div><div class="callout-content"><p>A note that stands apart from the text.</p></div></div>
+<div class="callout" data-callout="warning"><div class="callout-title">Take care</div><div class="callout-content"><p>Something that could go wrong.</p></div></div>
+<h3>A smaller heading</h3>
+<table><thead><tr><th>Item</th><th>State</th><th>Count</th></tr></thead><tbody><tr><td>First row</td><td>Open</td><td>12</td></tr><tr><td>Second row</td><td>Waiting</td><td>7</td></tr><tr><td>Third row</td><td>Closed</td><td>140</td></tr></tbody></table>
+<blockquote><p>A quoted passage, set apart from the rest.</p></blockquote>
+<pre><code><span class="cm"># a comment</span>
+<span class="k">def</span> total(items):
+    <span class="k">return</span> {<span class="s">"sum"</span>: sum(items), <span class="p">count</span>: <span class="v">3</span>}</code></pre>
+<p><button class="mod-cta">Main button</button><button>Plain button</button></p>
+</div></div></div></div>
+<div class="status-bar">128 words</div>
+</body></html>

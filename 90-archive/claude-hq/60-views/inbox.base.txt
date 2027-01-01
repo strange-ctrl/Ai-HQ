@@ -1,0 +1,51 @@
+filters:
+  and:
+    - file.inFolder("10-inbox")
+    - type == "inbox"
+formulas:
+  rank: if(priority == "high", 1, if(priority == "med", 2, 3))
+views:
+  - type: table
+    name: Needs you
+    filters:
+      and:
+        - status == "open"
+        - done != true
+        - from != "me"
+        - decision != "approved"
+        - decision != "rejected"
+        - decision != "changes"
+    groupBy:
+      property: project
+      direction: ASC
+    order:
+      - file.name
+      - done
+      - kind
+      - status
+      - priority
+      - created
+    sort:
+      - property: formula.rank
+        direction: ASC
+      - property: created
+        direction: ASC
+  - type: table
+    name: This project
+    filters:
+      and:
+        - project == this.project
+        - status != "closed"
+    order:
+      - file.name
+      - done
+      - kind
+      - status
+      - decision
+      - from
+      - priority
+    sort:
+      - property: formula.rank
+        direction: ASC
+      - property: created
+        direction: ASC

@@ -17,7 +17,9 @@ Plain words are fine; Claude asks if it isn't sure what you mean.
 | `continue` | Lists open tasks, or picks up the one you name |
 | `status` | Short briefing: where things stand, what is next, what waits on you |
 | `save` | Saves everything now and tidies up |
-| `audit` | Says major or small and why, then prepares the audit guide |
+| `audit` | Says major or small and why, then tells you exactly how to set up each auditor's chat |
+| `review` | Sets up an Inquisitor to review how a project was run, and what to do better next time |
+| `job for <model>` | Prepares a job for another model, such as Gemini; its report comes back by itself |
 | `commands` | Lists every command and saved prompt, with links to the guides |
 | `save prompt as <name>` | Tidies a prompt, shows you, then keeps it |
 | `prompt <name>: <detail>` | Runs a saved prompt, in any chat |
