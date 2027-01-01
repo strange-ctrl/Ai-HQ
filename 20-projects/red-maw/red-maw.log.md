@@ -67,3 +67,35 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-01 19:17 · red-maw-naming-languages: accepted A7: Humans' formal name comes from the father; -bal is fine for now
 - 2027-01-01 19:17 · red-maw-naming-languages: accepted A8: Religion uses Arabic-style words
 - 2027-01-01 19:17 · red-maw-naming-languages: accepted A9: Integrated dwarves get their own style sheet, a blend of dwarven and human; such families keep some dwarven names
+- 2027-01-01 19:49 · decision D010: Integrated dwarves: two kinds of family
+- 2027-01-01 19:49 · red-maw-naming-languages: done: vale-dwarf-names.md reworked into two kinds of family from Rick's answers
+- 2027-01-01 19:49 · red-maw-naming-languages: plan step 2 finished
+- 2027-01-01 19:49 · red-maw-naming-languages: accepted A10: Integrated dwarves: only some families keep the mother's name; most keep a few home words; a very small few true Ait Afella families keep most traditions and the language
+- 2027-01-01 19:49 · red-maw-naming-languages: accepted A11: No dwarf-human interbreeding, for now
+- 2027-01-01 19:57 · decision D011: Ait Afella and Wer Afella in the Vale
+- 2027-01-01 19:57 · red-maw-naming-languages: done: vale-dwarf-names.md corrected: the traditional few are Wer Afella, not Ait Afella. This matches dwarf-player-handout.md and dwarf.md, so those need no change
+- 2027-01-01 19:57 · red-maw-naming-languages: accepted A12: Vale dwarf families: most are Ait Afella (a few home words; only some keep the mother's name); a small handful are still Wer Afella, who keep most traditions and the language
+- 2027-01-01 19:57 · red-maw-naming-languages: cut A10: Integrated dwarves: only some families keep the mother's name; most keep a few home words; a very small few true Ait Afella families keep most traditions and the language · Rick, 2027-01-01 19:57: "Sorry, most dwarven families in the vale would be Alt Afella, but there would be a small handful still considered Wer Afella."
+- 2027-01-01 19:57 · mistake (Rick): Names of the two dwarf groups swapped in vale-dwarf-names.md, then corrected | cause: A slip in his message; Claude had flagged the clash with the older notes | cost: one small rewrite
+- 2027-01-01 20:04 · decision D012: Ait Afella swap Dwarven for another language
+- 2027-01-01 20:04 · red-maw-naming-languages: done: Drafted Conversion Notes/ancient-names.md; starting-language rule added to vale-dwarf-names.md
+- 2027-01-01 20:04 · red-maw-naming-languages: accepted A13: Ait Afella characters swap Dwarven for another language
+- 2027-01-01 20:09 · decision D013: Virocu is the first name of the gnolls
+- 2027-01-01 20:09 · red-maw-naming-languages: done: Virocu written into ancient-names.md as settled
+- 2027-01-01 20:09 · red-maw-naming-languages: plan step 3 finished
+- 2027-01-01 20:09 · red-maw-naming-languages: accepted A14: Virocu is the ancient people's word for the gnolls, their first name
+- 2027-01-01 20:18 · decision D014: Who knows the word virocu
+- 2027-01-01 20:18 · red-maw-naming-languages: done: Created Conversion Notes/elves.md as a placeholder (Rick doesn't want elves developed yet); Virocu added to fallen-cleric.md and ancient-names.md
+- 2027-01-01 20:18 · red-maw-naming-languages: accepted A15: The fallen cleric understands some of the ancient language and calls the gnolls the Virocu; the elves also know the word
+- 2027-01-01 20:25 · red-maw-naming-languages: done: Name check run on all four peoples; 13 invented names swapped for clearer ones (Virocos, an ancient man's name, was too close to virocu). elves.md: the northern swamp is the one above the lake; open questions removed, Rick will develop elves later
+- 2027-01-01 20:25 · red-maw-naming-languages: plan step 4 finished
+- 2027-01-01 20:27 · decision D015: Naming sheets approved
+- 2027-01-01 20:27 · red-maw-naming-languages: done: Rick approved the three sheets
+- 2027-01-01 20:27 · red-maw-naming-languages: status: finished
+- 2027-01-01 20:27 · red-maw-name-the-towns: status: open
+- 2027-01-01 20:31 · red-maw-develop-the-fallen-cleric: task created
+- 2027-01-01 20:31 · red-maw-match-the-gods-to-the-naming-sheets: task created
+- 2027-01-01 20:31 · red-maw-governance-and-power-in-the-vale: task created
+- 2027-01-01 20:31 · red-maw-develop-the-fallen-cleric: status: waiting
+- 2027-01-01 20:31 · red-maw-governance-and-power-in-the-vale: status: waiting
+- 2027-01-01 20:31 · red-maw-match-the-gods-to-the-naming-sheets: status: waiting

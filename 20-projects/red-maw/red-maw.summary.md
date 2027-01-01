@@ -12,7 +12,7 @@ auditors: D&D 3.5 rules checker; continuity checker; expert 3.5 DM (play issues,
 tools: Rick will create them as he goes
 subprojects: none yet
 other_models: Gemini
-updated: "2027-01-01 19:17"
+updated: "2027-01-01 20:31"
 ---
 # Red Maw of Doom campaign
 
@@ -21,11 +21,11 @@ Turn Red Hand of Doom into Yeenoghu's horde in the Vale (D&D 3.5): convert, test
 
 ## Now
 <!-- now:start -->
-- **Naming languages** (1 of 4 steps done, saved 2027-01-01 19:17). Next: Rick reviews Conversion Notes/human-names.md and vale-dwarf-names.md (Workshop vault) and answers the three…
-- **Name the towns** (0 of 2 steps done, waiting, saved 2027-01-01 18:37). Next: Waiting on the task red-maw-naming-languages, then ask Rick for names in the…
-- **Match notes to year 400** (3 of 4 steps done, saved 2027-01-01 18:37). Next: Step 4: ask Rick whether to correct the port's start date in…
-- And 1 more open task
-- Latest other step, 2027-01-01 19:17: decision D009: Human naming rules and religious words
+- **Match the gods to the naming sheets** (0 of 3 steps done, waiting, saved 2027-01-01 20:31). Next: Waiting: Rick will start this. This is the religion sweep he mentioned…
+- **Governance and power in the Vale** (0 of 3 steps done, waiting, saved 2027-01-01 20:31). Next: Waiting: Rick will start this. First gather what Mapping/Civilisation/Vale History.md says (the…
+- **Develop the fallen cleric** (0 of 3 steps done, waiting, saved 2027-01-01 20:31). Next: Waiting: Rick will start this (1 Jan: 'Im not doing them now…
+- And 3 more open tasks
+- Latest other step, 2027-01-01 20:27: decision D015: Naming sheets approved
 <!-- now:end -->
 
 ## Milestones

@@ -16,6 +16,8 @@ Agreed with Rick, 1 Jan 2027. All are in `The Red Hand to Maw Conversion Worksho
 | dwarf | Dwarven society, holds, ghouls | Draft, with open points. An older copy is in `Claude outputs/` |
 | dwarf-player-handout | Player version of the above | Draft, copied from the Claude app 1 Jan |
 | religion | Gods, saints, hidden faiths | Draft |
+| human-names, vale-dwarf-names, ancient-names | Naming style sheets: humans, Ait Afella dwarves, the ancient people (DM only) | Approved by Rick, 1 Jan |
+| elves | The little Rick has said about elves | Placeholder. Rick doesn't want it developed yet |
 | wargame-01 | The herding of the Vale, day by day | Closed 1 Jan: Rick will run fresh wargames later. Battle on Day 22. The model behind it hasn't been found |
 | brindol-timeline | Moving the battle to Day 42, and up to Day 60 | Draft, 4 decisions for Rick at the end |
 | adaptation/ (4 notes) | Blueprint, change register, settlements, height map changes | December working notes |
