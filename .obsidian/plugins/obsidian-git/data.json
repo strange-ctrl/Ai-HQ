@@ -24,7 +24,7 @@
   "rebaseAutoStash": "enabled",
   "mergeStrategy": "none",
   "customMessageOnAutoBackup": false,
-  "autoBackupAfterFileChange": true,
+  "autoBackupAfterFileChange": false,
   "treeStructure": false,
   "gitServerPasswordSecret": "",
   "refreshSourceControl": true,

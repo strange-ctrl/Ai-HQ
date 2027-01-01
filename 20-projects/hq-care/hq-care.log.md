@@ -29,3 +29,14 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-01 18:06 · hq-care-rebuild: done: Rick allowed the Ai HQ folder on the daily check's page, 18:06
 - 2027-01-01 18:14 · hq-care-rebuild: done: Daily check proven: run of 18:07 saved its line, all fine. F3 closed. Rick allowed the folder on the 03:00 test too
 - 2027-01-01 18:17 · hq-care-rebuild: done: Stage 6 ticked on Rick's yes
+- 2027-01-02 09:42 · hq-care-rebuild: done: 03:00 test (Mac asleep) passed, late: ran 08:51 on 2 Jan and saved practice/results/scheduled-asleep-2027-01-02-085109.md. Rick says he opened the Mac at roughly 08:50, so it was very likely asleep at 03:00. A missed task ran on waking. One run only; longer sleeps not tested
+- 2027-01-02 10:35 · hq-care-rebuild: done: 03:00 test copied into ai-hq-rebuild-findings.spec and the stage 1 left-over closed in the plan. Tea room (practice) closed and archived in 90-archive/tea-room/, on Rick's yes
+- 2027-01-02 10:37 · lead set to: Claude
+- 2027-01-02 10:37 · kind set to: ongoing
+- 2027-01-02 10:37 · folders set to: Ai HQ; Claude-HQ until the rebuild closes
+- 2027-01-02 10:37 · commands_needed set to: none, the general ones cover it
+- 2027-01-02 10:37 · auditors set to: none for now
+- 2027-01-02 10:37 · tools set to: none beyond hq.py
+- 2027-01-02 10:37 · subprojects set to: none
+- 2027-01-02 10:37 · other_models set to: none for now
+- 2027-01-02 10:37 · hq-care-rebuild: done: HQ care's set-up answers saved on Rick's yes, 2 Jan

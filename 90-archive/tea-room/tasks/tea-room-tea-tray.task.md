@@ -2,8 +2,8 @@
 type: task
 project: tea-room
 title: Tea tray
-status: open
-updated: "2027-01-01 13:39"
+status: finished
+updated: "2027-01-02 10:33"
 ---
 # Tea tray
 
@@ -22,9 +22,10 @@ Choose five things for a practice tea tray, one per step. Made up, so Claude may
 - 01 Jan, 13:35 · Cups: six, round, blue, with matching blue saucers (Claude's pick)
 - 01 Jan, 13:37 · Milk jug: small, round, blue, holds enough milk for six cups (Claude's pick)
 - 01 Jan, 13:39 · Something to eat: twelve small round blueberry biscuits with blue icing, two each for six people (Claude's pick)
+- 02 Jan, 10:33 · Closed on Rick's yes, 2 Jan. Step 5 (something to stir with) dropped, not done: the live test only needed steps 2 to 4. A1 and A2 checked against the four items chosen: all blue, no sugar bowl
 
 ## Next
-Plan step 5 only: pick something to stir with, blue (A1), six to match the six cups. No sugar bowl (A2). Save, then check A1 and A2 against all five items before finishing the task.
+Nothing. Closed with step 5 dropped.
 
 ## Accepted
 - A1. (practice) everything on the tray is blue
