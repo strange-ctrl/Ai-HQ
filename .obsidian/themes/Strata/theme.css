@@ -1,0 +1,566 @@
+/* =====================================================================
+   Strata: slate at dusk, for the Claude-HQ vault
+   Version 1.0.0 · no web fonts, images or outside requests
+   ---------------------------------------------------------------------
+   Designed for dark mode, with a quieter light version.
+   The idea: the top-level folders stack like layers in a rock core. Each
+   has its own muted colour, running down its side in the file list.
+   Everything else stays plain so those colours mean something.
+
+   Built on the structure of the HQ theme, mostly through Obsidian's own
+   CSS variables. To change a colour, edit section 2.
+   ===================================================================== */
+
+/* =====================================================================
+   2. PALETTE
+   ===================================================================== */
+
+/* ---- 2a. Dark: blue-green slate, soft text, nothing glaring ---- */
+.theme-dark {
+  --hq-bg:        #22292C;   /* note */
+  --hq-bg-alt:    #293134;   /* code, answer fields */
+  --hq-side:      #1B2124;   /* sidebars, lanes */
+  --hq-side-alt:  #303A3D;   /* hover */
+  --hq-text:      #DADFDB;
+  --hq-muted:     #A7B2AF;
+  --hq-faint:     #8F9B98;
+  --hq-ctrl:      #75827F;
+  --hq-divider:   #343E41;
+  --hq-accent:      #9CBFAC;   /* lichen */
+  --hq-accent-text: #A6C7B5;
+  --hq-accent-fill: #9CBFAC;
+  --hq-on-accent:   #18201E;
+  --hq-shadow:    rgba(8, 12, 13, 0.32);
+  --hq-red: #DB958B; --hq-red-rgb: 219, 149, 139;
+  --hq-orange: #D9A67F; --hq-orange-rgb: 217, 166, 127;
+  --hq-yellow: #CFBD86; --hq-yellow-rgb: 207, 189, 134;
+  --hq-green: #A0BD96; --hq-green-rgb: 160, 189, 150;
+  --hq-cyan: #8FBBBB; --hq-cyan-rgb: 143, 187, 187;
+  --hq-blue: #97B3CC; --hq-blue-rgb: 151, 179, 204;
+  --hq-purple: #B6A9CE; --hq-purple-rgb: 182, 169, 206;
+  --hq-pink: #CFA4B7; --hq-pink-rgb: 207, 164, 183;
+  --hq-highlight: #4B4A36;
+}
+
+/* ---- 2b. Light: pale mist, the same colours deepened ---- */
+.theme-light {
+  --hq-bg:        #F9FAF9;
+  --hq-bg-alt:    #F0F3F1;
+  --hq-side:      #EAEEEC;
+  --hq-side-alt:  #DFE5E2;
+  --hq-text:      #222A2B;
+  --hq-muted:     #4E5A58;
+  --hq-faint:     #5F6B69;
+  --hq-ctrl:      #7A8683;
+  --hq-divider:   #D9DFDC;
+  --hq-accent:      #3B6853;
+  --hq-accent-text: #3B6853;
+  --hq-accent-fill: #3B6853;
+  --hq-on-accent:   #FFFFFF;
+  --hq-shadow:    rgba(34, 42, 43, 0.08);
+  --hq-red: #9C463C; --hq-red-rgb: 156, 70, 60;
+  --hq-orange: #8D5327; --hq-orange-rgb: 141, 83, 39;
+  --hq-yellow: #73601F; --hq-yellow-rgb: 115, 96, 31;
+  --hq-green: #44693B; --hq-green-rgb: 68, 105, 59;
+  --hq-cyan: #2F686A; --hq-cyan-rgb: 47, 104, 106;
+  --hq-blue: #3D6283; --hq-blue-rgb: 61, 98, 131;
+  --hq-purple: #665689; --hq-purple-rgb: 102, 86, 137;
+  --hq-pink: #86496A; --hq-pink-rgb: 134, 73, 106;
+  --hq-highlight: #EDE4BC;
+}
+
+/* ---- 2c. Map the palette onto Obsidian's variables (both modes) ---- */
+.theme-light, .theme-dark {
+  --background-primary: var(--hq-bg);
+  --background-primary-alt: var(--hq-bg-alt);
+  --background-secondary: var(--hq-side);
+  --background-secondary-alt: var(--hq-side-alt);
+  --background-modifier-border: var(--hq-divider);
+  --background-modifier-border-hover: var(--hq-ctrl);
+  --background-modifier-border-focus: var(--hq-accent-fill);
+  --background-modifier-hover: color-mix(in srgb, var(--hq-text) 6%, transparent);
+  --background-modifier-active-hover: color-mix(in srgb, var(--hq-accent) 14%, transparent);
+  --background-modifier-form-field: var(--hq-bg);
+  --background-modifier-error: var(--hq-red);
+  --background-modifier-success: var(--hq-green);
+  --divider-color: var(--hq-divider);
+
+  --text-normal: var(--hq-text);
+  --text-muted: var(--hq-muted);
+  --text-faint: var(--hq-faint);
+  --text-accent: var(--hq-accent-text);
+  --text-accent-hover: var(--hq-accent-text);
+  --text-on-accent: var(--hq-on-accent);
+  --text-on-accent-inverted: var(--hq-bg);
+  --text-error: var(--hq-red);
+  --text-warning: var(--hq-orange);
+  --text-success: var(--hq-green);
+  --text-selection: color-mix(in srgb, var(--hq-accent) 24%, transparent);
+  --text-highlight-bg: var(--hq-highlight);
+  --caret-color: var(--hq-accent-text);
+
+  --color-accent: var(--hq-accent-fill);
+  --color-accent-1: var(--hq-accent-text);
+  --color-accent-2: var(--hq-accent-text);
+  --interactive-normal: var(--hq-bg-alt);
+  --interactive-hover: var(--hq-side-alt);
+  --interactive-accent: var(--hq-accent-fill);
+  --interactive-accent-hover: color-mix(in srgb, var(--hq-accent-fill) 88%, #000000);
+
+  --color-red: var(--hq-red);       --color-red-rgb: var(--hq-red-rgb);
+  --color-orange: var(--hq-orange); --color-orange-rgb: var(--hq-orange-rgb);
+  --color-yellow: var(--hq-yellow); --color-yellow-rgb: var(--hq-yellow-rgb);
+  --color-green: var(--hq-green);   --color-green-rgb: var(--hq-green-rgb);
+  --color-cyan: var(--hq-cyan);     --color-cyan-rgb: var(--hq-cyan-rgb);
+  --color-blue: var(--hq-blue);     --color-blue-rgb: var(--hq-blue-rgb);
+  --color-purple: var(--hq-purple); --color-purple-rgb: var(--hq-purple-rgb);
+  --color-pink: var(--hq-pink);     --color-pink-rgb: var(--hq-pink-rgb);
+}
+
+
+/* =====================================================================
+   3. SHARED SETTINGS: fonts, sizes, spacing
+   Body text size comes from Settings → Appearance → Font size (keep 16).
+   ===================================================================== */
+.theme-light, .theme-dark {
+  --font-text-theme: "Avenir Next", Avenir, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-interface-theme: "Avenir Next", Avenir, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-monospace-theme: "SF Mono", Menlo, ui-monospace, monospace;
+
+  --line-height-normal: 1.65;
+  --line-height-tight: 1.3;
+  --file-line-width: 40rem;          /* about 75 characters at 16px */
+  --p-spacing: 1rem;
+  --heading-spacing: 1.75em;
+
+  --radius-s: 4px;
+  --radius-m: 7px;
+  --radius-l: 12px;
+  --bold-weight: 600;
+  --scrollbar-radius: 8px;
+}
+
+
+/* =====================================================================
+   4. macOS: Retina rendering and the translucent window
+   ===================================================================== */
+.theme-light, .theme-dark {
+  -webkit-font-smoothing: antialiased;        /* crisp text on Retina */
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "kern" 1;
+}
+
+/* Settings → Appearance → Translucent window. Sidebars and title bar let
+   the desktop show through; the note itself stays solid for reading. */
+body.is-translucent:not(.is-fullscreen) {
+  --background-secondary: color-mix(in srgb, var(--hq-side) 62%, transparent);
+  --background-secondary-alt: color-mix(in srgb, var(--hq-side-alt) 62%, transparent);
+  --titlebar-background: transparent;
+  --titlebar-background-focused: transparent;
+  --tab-container-background: transparent;
+  --ribbon-background: transparent;
+}
+
+
+/* =====================================================================
+   5. FOCUS, HOVER, REDUCED MOTION
+   ===================================================================== */
+/* selector: one clear keyboard-focus ring everywhere */
+:focus-visible,
+.metadata-property:focus-within {
+  outline: 2px solid var(--hq-accent-fill);
+  outline-offset: 2px;
+  border-radius: var(--radius-s);
+}
+.cm-content:focus-visible { outline: none; }   /* no ring around the whole editor */
+
+/* selector: inputs and dropdowns get borders that meet 3:1 */
+.modal input:is([type="text"], [type="search"], [type="number"], [type="email"]),
+.setting-item input:is([type="text"], [type="search"], [type="number"]),
+.search-input-container input,
+.prompt-input,
+.dropdown,
+textarea:not(.cm-content) {
+  border: 1px solid var(--hq-ctrl);
+}
+
+/* macOS "Reduce motion" */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* =====================================================================
+   6. HEADINGS, LINKS, TAGS, CODE
+   ===================================================================== */
+.theme-light, .theme-dark {
+  --inline-title-size: 2em;
+  --inline-title-weight: 600;
+  --h1-size: 1.75em;  --h1-weight: 600; --h1-line-height: 1.25;
+  --h2-size: 1.4em;  --h2-weight: 600; --h2-line-height: 1.3;
+  --h3-size: 1.15em;  --h3-weight: 600; --h3-line-height: 1.35;
+  --h4-size: 1em;     --h4-weight: 600; --h4-line-height: 1.4;
+  --h5-size: 0.95em;  --h5-weight: 600;
+  --h6-size: 0.9em;   --h6-weight: 600;
+  --h4-color: var(--text-muted);
+  --h5-color: var(--text-muted);
+  --h6-color: var(--text-faint);
+
+  /* Links are underlined so they don't rely on colour alone */
+  --link-color: var(--text-accent);
+  --link-color-hover: var(--text-accent);
+  --link-decoration: underline;
+  --link-decoration-hover: underline;
+  --link-decoration-thickness: 1px;
+  --link-external-color: var(--text-accent);
+  --link-external-decoration: underline;
+  --link-unresolved-color: var(--text-muted);
+  --link-unresolved-opacity: 1;
+  --link-unresolved-decoration-style: dotted;
+  --link-unresolved-decoration-color: var(--hq-ctrl);
+
+  --tag-size: 0.85em;
+  --tag-radius: 999px;
+  --tag-padding-x: 0.55em;
+  --tag-padding-y: 0.1em;
+  --tag-color: var(--text-accent);
+  --tag-color-hover: var(--text-accent);
+  --tag-background: color-mix(in srgb, var(--hq-accent) 10%, transparent);
+  --tag-background-hover: color-mix(in srgb, var(--hq-accent) 16%, transparent);
+  --tag-border-width: 0;
+
+  --code-size: 0.875em;
+  --code-radius: var(--radius-m);
+  --code-background: var(--hq-bg-alt);
+  --code-normal: var(--text-normal);
+  --code-comment: var(--text-faint);
+  --code-function: var(--hq-accent-text);
+  --code-keyword: var(--hq-purple);
+  --code-string: var(--hq-green);
+  --code-value: var(--hq-orange);
+  --code-property: var(--hq-cyan);
+  --code-tag: var(--hq-red);
+  --code-important: var(--hq-orange);
+  --code-operator: var(--text-muted);
+  --code-punctuation: var(--text-muted);
+
+  --hr-color: var(--hq-divider);
+  --hr-thickness: 1px;
+}
+/* selector: slight tightening on large headings */
+.inline-title, .markdown-rendered h1, .markdown-rendered h2,
+.HyperMD-header-1, .HyperMD-header-2 { letter-spacing: -0.018em; }
+.markdown-rendered a, .cm-s-obsidian .cm-hmd-internal-link,
+.cm-s-obsidian span.cm-url { text-underline-offset: 0.18em; }
+/* selector: inline code gets a hairline so it reads as code in both modes */
+.markdown-rendered :not(pre) > code,
+.cm-s-obsidian span.cm-inline-code:not(.cm-formatting) {
+  border: 1px solid var(--hq-divider);
+  padding: 0.08em 0.32em;
+}
+.markdown-rendered pre { border: 1px solid var(--hq-divider); }
+
+
+/* =====================================================================
+   7. INBOX ANSWERING
+   ===================================================================== */
+.theme-light, .theme-dark {
+  /* Big, obvious checkboxes */
+  --checkbox-size: 20px;
+  --checkbox-radius: 5px;
+  --checkbox-border-color: var(--hq-ctrl);
+  --checkbox-border-color-hover: var(--hq-accent-fill);
+  --checkbox-color: var(--hq-accent-fill);
+  --checkbox-color-hover: var(--interactive-accent-hover);
+  --checkbox-marker-color: var(--hq-on-accent);
+  /* A ticked box is a chosen answer, so it stays fully readable (no strike-through) */
+  --checklist-done-decoration: none;
+  --checklist-done-color: var(--text-normal);
+
+  /* Blockquotes (> Answer: / > Changes:) look like answer fields */
+  --blockquote-border-thickness: 3px;
+  --blockquote-border-color: var(--hq-accent-fill);
+  --blockquote-background-color: var(--hq-bg-alt);
+  --blockquote-font-style: normal;
+  --blockquote-color: var(--text-normal);
+}
+
+/* selector: bigger click target and hover cue on checkboxes */
+input[type="checkbox"].task-list-item-checkbox {
+  cursor: pointer;
+  border-width: 1.5px;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+input[type="checkbox"].task-list-item-checkbox:hover {
+  border-color: var(--hq-accent-fill);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--hq-accent) 12%, transparent);
+}
+
+/* selector: a ticked row gets a soft accent tint, so the choice is visible at a glance */
+.markdown-rendered li.task-list-item.is-checked,
+.markdown-source-view.mod-cm6 .HyperMD-task-line[data-task]:not([data-task=" "]) {
+  background-color: color-mix(in srgb, var(--hq-accent) 12%, var(--background-primary));
+  border-radius: var(--radius-m);
+  font-weight: 500;
+}
+.markdown-rendered li.task-list-item { padding-block: 2px; }
+
+/* selector: **(recommended)** inside an option stands out, but quietly */
+.markdown-rendered li.task-list-item strong,
+.HyperMD-task-line .cm-strong {
+  color: var(--text-accent);
+  background-color: color-mix(in srgb, var(--hq-accent) 8%, transparent);
+  border-radius: var(--radius-s);
+  padding-inline: 0.2em;
+}
+
+/* on a ticked row the row tint is enough; a second tint would drop contrast below AA */
+.markdown-rendered li.task-list-item.is-checked strong,
+.HyperMD-task-line[data-task]:not([data-task=" "]) .cm-strong { background-color: transparent; }
+
+/* selector: answer fields in reading view get a full field outline */
+.markdown-rendered blockquote {
+  border: 1px solid var(--hq-ctrl);
+  border-left: var(--blockquote-border-thickness) solid var(--blockquote-border-color);
+  border-radius: var(--radius-m);
+  padding: 0.45em 0.9em;
+  margin-inline: 0;
+}
+.markdown-source-view.mod-cm6 .HyperMD-quote { background-color: var(--blockquote-background-color); }
+
+
+/* =====================================================================
+   8. PROPERTIES PANEL: compact, with key rows easy to find
+   ===================================================================== */
+.theme-light, .theme-dark {
+  --metadata-label-width: 7.5em;
+  --metadata-gap: 1px;
+  --metadata-padding: 0.5rem 0;
+  --metadata-property-padding: 2px 4px;
+  --metadata-input-height: 28px;
+  --metadata-label-font-size: var(--font-ui-small);
+  --metadata-input-font-size: var(--font-ui-small);
+  --metadata-label-text-color: var(--text-muted);
+  --metadata-divider-color: var(--hq-divider);
+  --metadata-property-radius: var(--radius-s);
+  --metadata-property-background-hover: var(--background-modifier-hover);
+}
+/* selector: status, decision and priority rows get an accent edge and bold label */
+.metadata-property:is([data-property-key="status"], [data-property-key="decision"], [data-property-key="priority"]) {
+  background-color: color-mix(in srgb, var(--hq-accent) 7%, transparent);
+  box-shadow: inset 3px 0 0 var(--hq-accent-fill);
+}
+.metadata-property:is([data-property-key="status"], [data-property-key="decision"], [data-property-key="priority"]) .metadata-property-key-input {
+  color: var(--text-normal);
+  font-weight: 600;
+}
+
+
+/* =====================================================================
+   9. FILE EXPLORER: numbered top-level folders read as sections
+   ===================================================================== */
+.theme-light, .theme-dark {
+  --nav-item-size: var(--font-ui-small);
+  --nav-item-padding: 4px 8px 4px 24px;
+  --nav-item-color: var(--text-muted);
+  --nav-item-color-hover: var(--text-normal);
+  --nav-item-color-active: var(--text-normal);
+  --nav-item-color-selected: var(--text-normal);
+  --nav-item-background-active: color-mix(in srgb, var(--hq-accent) 14%, transparent);
+  --nav-item-background-selected: color-mix(in srgb, var(--hq-accent) 14%, transparent);
+  --nav-indentation-guide-width: 1px;
+  --nav-indentation-guide-color: color-mix(in srgb, var(--hq-ctrl) 45%, transparent);
+  --indentation-guide-color: color-mix(in srgb, var(--hq-ctrl) 40%, transparent);
+  --indentation-guide-color-active: var(--hq-ctrl);
+}
+/* selector: the core sample. Each top-level folder carries one colour down
+   its full height, open or closed. Unlisted folders take the next colour in
+   the cycle, so new folders work without editing this file. */
+.nav-files-container > div > .nav-folder { --layer: var(--hq-blue); position: relative; padding-left: 9px; }
+.nav-files-container > div > .nav-folder:nth-child(6n+2) { --layer: var(--hq-yellow); }
+.nav-files-container > div > .nav-folder:nth-child(6n+3) { --layer: var(--hq-green); }
+.nav-files-container > div > .nav-folder:nth-child(6n+4) { --layer: var(--hq-cyan); }
+.nav-files-container > div > .nav-folder:nth-child(6n+5) { --layer: var(--hq-purple); }
+.nav-files-container > div > .nav-folder:nth-child(6n)   { --layer: var(--hq-orange); }
+.nav-folder:has(> [data-path="10-inbox"])       { --layer: var(--hq-yellow) !important; }
+.nav-folder:has(> [data-path="20-projects"])    { --layer: var(--hq-green) !important; }
+.nav-folder:has(> [data-path="30-library"])     { --layer: var(--hq-cyan) !important; }
+.nav-folder:has(> [data-path="40-order"])       { --layer: var(--hq-orange) !important; }
+.nav-folder:has(> [data-path="50-logs"])        { --layer: var(--hq-blue) !important; }
+.nav-folder:has(> [data-path="60-views"])       { --layer: var(--hq-purple) !important; }
+.nav-folder:has(> [data-path="90-archive"])     { --layer: var(--hq-ctrl) !important; }
+.nav-folder:has(> [data-path="Claude outputs"]) { --layer: var(--hq-pink) !important; }
+
+.nav-files-container > div > .nav-folder::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 2px 0;
+  width: 4px;
+  background-color: var(--layer);
+  pointer-events: none;
+}
+.nav-files-container > div > .nav-folder > .nav-folder-title {
+  color: var(--text-normal);
+  font-weight: 600;
+  padding-block: 7px;
+}
+.nav-files-container > div > .nav-folder .collapse-icon { color: var(--layer); }
+/* selector: the open note is tinted with its own folder's colour */
+.nav-files-container > div > .nav-folder .nav-file-title.is-active {
+  background-color: color-mix(in srgb, var(--layer) 17%, transparent);
+  color: var(--text-normal);
+  font-weight: 500;
+}
+.nav-folder-title[data-path="90-archive"] { color: var(--text-faint) !important; font-weight: 500 !important; }
+
+
+/* =====================================================================
+   10. TABLES: Markdown, Dataview, Bases
+   ===================================================================== */
+.theme-light, .theme-dark {
+  --table-border-color: var(--hq-divider);
+  --table-header-background: transparent;
+  --table-header-background-hover: var(--hq-side-alt);
+  --table-header-border-color: var(--hq-ctrl);
+  --table-header-weight: 600;
+  --table-header-color: var(--text-muted);
+  --table-header-size: var(--font-ui-small);
+  --table-row-alt-background: var(--hq-bg-alt);
+  --table-row-background-hover: color-mix(in srgb, var(--hq-accent) 6%, transparent);
+  --table-row-alt-background-hover: color-mix(in srgb, var(--hq-accent) 6%, var(--hq-bg-alt));
+  --table-line-height: 1.45;
+
+  --bases-table-header-background: var(--hq-side);
+  --bases-table-header-background-hover: var(--hq-side-alt);
+  --bases-table-header-color: var(--text-normal);
+  --bases-table-header-weight: 600;
+  --bases-table-border-color: var(--hq-divider);
+  --bases-table-row-border-width: 1px;
+  --bases-table-column-border-width: 0;
+  --bases-table-row-background-hover: color-mix(in srgb, var(--hq-accent) 6%, transparent);
+  --bases-table-row-height: 34px;
+  --bases-table-text-size: var(--font-ui-small);
+  --bases-table-container-border-radius: var(--radius-m);
+}
+/* selector: numbers line up in columns */
+.markdown-rendered table, .table-view-table, .bases-view {
+  font-variant-numeric: tabular-nums;
+}
+/* selector: header sits firmly on top (and sticks while scrolling where Obsidian allows) */
+.markdown-rendered thead th, .table-view-table > thead > tr > th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: var(--background-primary);
+  border-bottom: 1px solid var(--table-header-border-color);
+}
+.table-view-table > tbody > tr:nth-child(even) { background-color: var(--table-row-alt-background); }
+.table-view-table > tbody > tr:hover { background-color: var(--table-row-background-hover); }
+
+
+/* =====================================================================
+   11. CALLOUTS: one calm shape, colour comes from the palette above
+   ===================================================================== */
+.theme-light, .theme-dark {
+  --callout-radius: var(--radius-l);
+  --callout-padding: 0.75em 1em;
+  --callout-border-width: 0;
+  --callout-border-opacity: 0.9;
+  --callout-title-weight: 600;
+  --callout-title-size: 1em;
+  --callout-blend-mode: normal;
+}
+
+
+/* =====================================================================
+   12. KANBAN BOARDS (the plugin reads Obsidian's variables;
+       selectors add card shape and lane surfaces)
+   ===================================================================== */
+.kanban-plugin {
+  --lane-width: 290px;
+}
+.kanban-plugin__lane {
+  background-color: var(--background-secondary);
+  border: 1px solid var(--hq-divider);
+  border-radius: var(--radius-l);
+}
+.kanban-plugin__lane-title-text { font-weight: 600; color: var(--text-normal); }
+.kanban-plugin__item {
+  background-color: var(--background-primary);
+  border: 1px solid var(--hq-divider);
+  border-radius: var(--radius-m);
+  box-shadow: 0 1px 2px var(--hq-shadow);
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+.kanban-plugin__item:hover { border-color: var(--hq-ctrl); }
+.kanban-plugin__item:focus-within { border-color: var(--hq-accent-fill); }
+.kanban-plugin__item-title { color: var(--text-normal); line-height: 1.45; }
+.kanban-plugin__item-metadata { color: var(--text-muted); }
+
+
+/* =====================================================================
+   13. NOTE-TYPE COLOURS (inactive until notes carry these cssclasses;
+       adding them to the templates is pending your approval)
+       Shows a short coloured bar above the note title.
+   ===================================================================== */
+.hq-inbox    { --hq-type: var(--hq-yellow); }
+.hq-state    { --hq-type: var(--hq-green); }
+.hq-board    { --hq-type: var(--hq-cyan); }
+.hq-spec     { --hq-type: var(--hq-purple); }
+.hq-report   { --hq-type: var(--hq-orange); }
+.hq-decision { --hq-type: var(--hq-pink); }
+.hq-log      { --hq-type: var(--hq-blue); }
+:is(.hq-inbox, .hq-state, .hq-board, .hq-spec, .hq-report, .hq-decision, .hq-log) .inline-title::before {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 5px;
+  margin-bottom: 0.6rem;
+  border-radius: 0;
+  background-color: var(--hq-type);
+}
+
+
+/* =====================================================================
+   14. WINDOW, TABS, PROGRESS AND BOARD LANES
+   ===================================================================== */
+.theme-light, .theme-dark {
+  --titlebar-background: var(--hq-side);
+  --titlebar-background-focused: var(--hq-side);
+  --tab-container-background: var(--hq-side);
+  --tab-background-active: var(--hq-bg);
+  --tab-text-color: var(--text-faint);
+  --tab-text-color-focused-active: var(--text-normal);
+  --tab-outline-width: 0px;
+  --ribbon-background: var(--hq-side);
+  --status-bar-background: var(--hq-side);
+  --status-bar-border-color: transparent;
+  --scrollbar-thumb-bg: color-mix(in srgb, var(--hq-ctrl) 35%, transparent);
+  --scrollbar-active-thumb-bg: color-mix(in srgb, var(--hq-ctrl) 65%, transparent);
+  --input-shadow: none;
+  --shadow-s: 0 2px 10px var(--hq-shadow);
+  --shadow-l: 0 14px 44px var(--hq-shadow);
+}
+.markdown-rendered progress {
+  appearance: none;
+  height: 6px;
+  border: 0;
+  background-color: var(--hq-side-alt);
+}
+.markdown-rendered progress::-webkit-progress-bar { background-color: var(--hq-side-alt); }
+.markdown-rendered progress::-webkit-progress-value { background-color: var(--hq-accent-fill); }
+
+/* Boards run Backlog, Doing, Done: waiting, warm, settled */
+.kanban-plugin__lane-wrapper:nth-child(1) .kanban-plugin__lane { border-top: 4px solid var(--hq-ctrl); }
+.kanban-plugin__lane-wrapper:nth-child(2) .kanban-plugin__lane { border-top: 4px solid var(--hq-yellow); }
+.kanban-plugin__lane-wrapper:nth-child(3) .kanban-plugin__lane { border-top: 4px solid var(--hq-green); }
+
+/* Coloured edges stay straight, like the folder layers */
+.kanban-plugin__lane-wrapper .kanban-plugin__lane { border-radius: 0 0 var(--radius-l) var(--radius-l); }
+.metadata-property:is([data-property-key="status"], [data-property-key="decision"], [data-property-key="priority"]) { border-radius: 0 var(--radius-s) var(--radius-s) 0; }
+.markdown-rendered blockquote { border-radius: 0 var(--radius-m) var(--radius-m) 0; }

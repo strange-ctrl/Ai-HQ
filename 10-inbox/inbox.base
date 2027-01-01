@@ -1,0 +1,35 @@
+filters:
+  and:
+    - file.inFolder("10-inbox")
+    - type == "inbox"
+views:
+  - type: table
+    name: Needs you
+    filters:
+      and:
+        - done != true
+    order:
+      - file.name
+      - ask
+      - answer
+      - done
+      - project
+      - kind
+      - created
+    sort:
+      - property: created
+        direction: ASC
+  - type: table
+    name: Answered
+    filters:
+      and:
+        - done == true
+    order:
+      - file.name
+      - ask
+      - answer
+      - cleared_by
+      - handled
+    sort:
+      - property: created
+        direction: DESC
