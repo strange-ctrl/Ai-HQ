@@ -99,3 +99,18 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-01 20:31 · red-maw-develop-the-fallen-cleric: status: waiting
 - 2027-01-01 20:31 · red-maw-governance-and-power-in-the-vale: status: waiting
 - 2027-01-01 20:31 · red-maw-match-the-gods-to-the-naming-sheets: status: waiting
+- 2027-01-01 23:20 · red-maw-match-the-gods-to-the-naming-sheets: done: Compared the gods with the three naming sheets; draft written to Conversion Notes/gods-and-names-check.md (Workshop vault). religion.md and the sheets not changed
+- 2027-01-01 23:20 · red-maw-match-the-gods-to-the-naming-sheets: plan step 1 finished
+- 2027-01-01 23:20 · red-maw-match-the-gods-to-the-naming-sheets: status: open
+- 2027-01-02 08:48 · decision D016: Words for religion
+- 2027-01-02 08:48 · decision D017: The ancient people's only known god is Yeenoghu
+- 2027-01-02 08:48 · decision D018: Berrona
+- 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: done: Rick answered all five; religion.md, dwarf.md, the three naming sheets and gods-and-names-check.md updated to match
+- 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: plan step 2 finished
+- 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: status: finished
+- 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: accepted A1: The religious word list in religion.md; Arabic-style because it is the faith's language of origin
+- 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: accepted A2: Only Yeenoghu is known from the ancient people's pantheon
+- 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: accepted A3: The Ait Afella call Berronar Berrona
+- 2027-01-02 08:48 · red-maw-second-human-culture-in-the-vale: task created
+- 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: plan step 3 finished
+- 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: status: finished
