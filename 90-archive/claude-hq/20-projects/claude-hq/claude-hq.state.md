@@ -5,19 +5,19 @@ status: active
 phase: phase-3
 progress: 15
 priority: high
-now: AI HQ rebuild stages 0 to 2, 4 and 5 done; stages 3 and 6 built, not ticked. Stage 1's 03:00 test result left over
+now: AI HQ rebuild stages 0 to 2 and 4 to 6 done; stage 3 built and in use, not ticked. Stage 1's 03:00 test result left over
 blocker:
 needs_me: 1
 open_findings: 10
-updated: 2027-01-01T17:30
+updated: 2027-01-01T18:17
 session_by: claude-desktop
 ---
 
 ## Now
-**Task:** rebuild Claude-HQ as AI HQ. Rick approved the plan on 1 Jan, 11:05: [[ai-hq-rebuild-plan.spec]] (91 decisions, 15 approved proposals, tracker at the top). Evidence: [[ai-hq-rebuild-findings.spec]]. Stages 0 to 2, 4 and 5 are done. Stages 3 and 6 are built but not ticked.
+**Task:** rebuild Claude-HQ as AI HQ. Rick approved the plan on 1 Jan, 11:05: [[ai-hq-rebuild-plan.spec]] (91 decisions, 15 approved proposals, tracker at the top). Evidence: [[ai-hq-rebuild-findings.spec]]. Stages 0 to 2 and 4 to 6 are done. Stage 3 is built and in use, not ticked.
 
 ## Next steps
-1. Stage 6: see whether the 17:45 daily check ran by itself, then ask Rick if AI HQ is ready.
+1. Nothing left to build. Work now happens in `Ai HQ`.
 2. Stage 3: Rick works in `red-maw` over several chats, then agrees to tick it.
 3. After 2 Jan, 03:00, record the asleep test's result (plan tracker, stage 1).
 4. Open points are in the plan's section D.

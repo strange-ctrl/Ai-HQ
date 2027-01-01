@@ -24,3 +24,8 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-01 17:14 · hq-care-rebuild: done: Stage 5: Rick answered 10 of 11 audit findings and Gemini's questions; fixes made in the Workshop; Gemini's job closed
 - 2027-01-01 17:16 · hq-care-rebuild: done: Stage 5 ticked on Rick's yes
 - 2027-01-01 17:26 · hq-care-rebuild: done: Stage 6 built and tested, not ticked: fuller dashboard, daily check (scheduled 17:45 Melbourne, Rick chose about 6 pm), 98 old HQ records copied to 90-archive/claude-hq/ and checked
+- 2027-01-01 17:48 · hq-care-rebuild: done: First scheduled daily check, 17:46: marked succeeded but saved nothing (F3 again). GitHub backup made 17:45
+- 2027-01-01 18:01 · hq-care-rebuild: done: 17:46 failure explained: the run had no folder connected, though the task lists Ai HQ
+- 2027-01-01 18:06 · hq-care-rebuild: done: Rick allowed the Ai HQ folder on the daily check's page, 18:06
+- 2027-01-01 18:14 · hq-care-rebuild: done: Daily check proven: run of 18:07 saved its line, all fine. F3 closed. Rick allowed the folder on the 03:00 test too
+- 2027-01-01 18:17 · hq-care-rebuild: done: Stage 6 ticked on Rick's yes

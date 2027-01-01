@@ -46,3 +46,24 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-01 17:16 · audit Dwarf player handout: continuity-checker 0 accepted, 1 dismissed, closed
 - 2027-01-01 17:16 · Wargame 01 closed (Rick: fresh wargames at a later date)
 - 2027-01-01 17:16 · red-maw-horde-simulations: status: waiting
+- 2027-01-01 18:37 · decision D007: Older notes keep the 120,000 population
+- 2027-01-01 18:37 · red-maw-match-notes-to-year-400: done: Steps 2 and 3 closed with no edits: Rick keeps 120,000 in all three notes until he runs more simulations
+- 2027-01-01 18:37 · red-maw-match-notes-to-year-400: plan step 2 finished
+- 2027-01-01 18:37 · red-maw-match-notes-to-year-400: plan step 3 finished
+- 2027-01-01 18:37 · red-maw-naming-languages: task created
+- 2027-01-01 18:37 · red-maw-naming-languages: accepted A1: Dwarves: Berber influence, for language and culture
+- 2027-01-01 18:37 · red-maw-naming-languages: accepted A2: Ancient people (gone before the dwarves and humans came): Celtic, as it appeared in Spain
+- 2027-01-01 18:37 · red-maw-naming-languages: accepted A3: Humans: influenced by North African cultures and languages, which one still to be chosen
+- 2027-01-01 18:37 · red-maw-naming-languages: accepted A4: Every name must be readable and pronounceable by English speakers; keep it simple; borrow, don't copy a language wholesale
+- 2027-01-01 18:37 · red-maw-name-the-towns: status: waiting
+- 2027-01-01 18:52 · decision D008: Human names are Punic
+- 2027-01-01 18:52 · red-maw-naming-languages: done: Rick chose Punic for the humans
+- 2027-01-01 18:52 · red-maw-naming-languages: plan step 1 finished
+- 2027-01-01 18:52 · red-maw-naming-languages: accepted A5: Humans: Punic influence (settles A3)
+- 2027-01-01 19:02 · red-maw-naming-languages: done: Drafted the human sheet: Conversion Notes/human-names.md (Workshop vault)
+- 2027-01-01 19:02 · red-maw-naming-languages: accepted A6: No names for actual places in the Vale yet; that comes later
+- 2027-01-01 19:17 · decision D009: Human naming rules and religious words
+- 2027-01-01 19:17 · red-maw-naming-languages: done: human-names.md updated with Rick's four answers; drafted Conversion Notes/vale-dwarf-names.md for the integrated dwarves (Ait Afella)
+- 2027-01-01 19:17 · red-maw-naming-languages: accepted A7: Humans' formal name comes from the father; -bal is fine for now
+- 2027-01-01 19:17 · red-maw-naming-languages: accepted A8: Religion uses Arabic-style words
+- 2027-01-01 19:17 · red-maw-naming-languages: accepted A9: Integrated dwarves get their own style sheet, a blend of dwarven and human; such families keep some dwarven names

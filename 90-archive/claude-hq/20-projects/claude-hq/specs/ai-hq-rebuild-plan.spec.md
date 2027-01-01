@@ -9,7 +9,7 @@ updated: 2027-01-01
 
 Planned with Rick in chat, 31 Dec 2026 to 1 Jan 2027. Evidence: [[ai-hq-rebuild-findings.spec]].
 
-**Status:** approved by Rick, 1 Jan 2027, 11:05 (all 15 proposals). Stages 0 to 2, 4 and 5 are done (1 Jan). Stages 3 and 6 are built; neither is ticked yet.
+**Status:** approved by Rick, 1 Jan 2027, 11:05 (all 15 proposals). Stages 0 to 2 and 4 to 6 are done (1 Jan). Only stage 3 is open: it's built and in use, so there is nothing left to build.
 
 ## To build the next stage
 Rick's start message, the same for every stage: `Read [[ai-hq-rebuild-plan.spec]] and build the next unfinished stage.`
@@ -45,11 +45,11 @@ Folders to connect: `AI-HQ` (new, empty at first) and `Claude-HQ`. Add the Red M
     - **Fixed 1 Jan, 17:00:** Gemini connects only one folder per chat (Rick). Its jobs and audits now hold exact copies of the files they need, left out of the GitHub backup.
     - **Look for in the live runs:** whether an auditor connected to one folder inside `Ai HQ` can see anything else there (its file has a place to say so), and whether the scripts read its findings.
     - **Left over:** neither the Inquisitor nor a two-message major audit has had a live run; geology had its review on 26 Dec. Opening a red-maw chat is close to the 800-word limit.
-- [ ] 6. Switch over
+- [x] 6. Switch over. Ticked 1 Jan, 18:17, on Rick's yes
     - **Built 1 Jan, 17:30.** Don't rebuild it. Dashboard: milestones, planned projects, and when the daily check and the backup last ran. Daily check: `hq.py daily`, run by the scheduled task "AI HQ daily check", 17:45 Melbourne. Archive: 98 old HQ records copied to `Ai HQ/90-archive/claude-hq/` and checked, with a record page (`claude-hq.record.md`). What changed: `40-guides/change-audit.md`. The scripts as they were: `90-archive/versions/2027-01-01-before-stage-6/`.
     - **Checked by script:** every test passed, old and new (100), on a copy and again after installing. The health check is clean.
-    - **Not ticked. Still to see:** the daily check running by itself. Its first run is due 1 Jan, 17:45; look at the last line of `20-projects/hq-care/hq-care.daily-check.md`. Then Rick's word that AI HQ is ready.
-    - **Possible cause of the 13:10 failure (F3), not confirmed:** a scheduled task can use a folder only after Rick allows it on the task's page in the desktop app. The 03:00 test may fail for the same reason, so a missing file there won't prove anything about sleep.
+    - **The daily check works:** it started on schedule at 17:46, and saved its result at 18:07 once its folder was allowed.
+    - **First run failed, 1 Jan, 17:46:** marked succeeded after 14 seconds, but no line was saved. Rick said at 17:43 that the folder seems to be connected. **Cause of the 17:46 failure, from that run's own message (Rick pasted it, 18:01):** the Mac was online, but "No folders are connected to this device for the current session." The task lists the folder, but it wasn't allowed there. Rick allowed it, and the next run (on demand, 18:07) saved its line: proven. Every new scheduled task that uses a folder needs this once. The 13:10 test probably failed the same way. Rick allowed the folder on the 03:00 test too (18:14).
     - **Backup (F5):** none after 14:57 on 1 Jan, though files kept changing. Likely cause, not confirmed: the Git plugin's option to back up only after edits stop. Rick's to turn off.
     - **Left over:** where the two story notes belong; sorting `Claude outputs/` with Rick (C11), so Claude-HQ can't be deleted; HQ care's lead and set-up answers.
 
