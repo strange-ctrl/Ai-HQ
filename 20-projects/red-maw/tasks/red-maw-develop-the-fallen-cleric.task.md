@@ -3,7 +3,7 @@ type: task
 project: red-maw
 title: Develop the fallen cleric
 status: waiting
-updated: "2027-01-01 20:31"
+updated: "2027-01-02 16:19"
 ---
 # Develop the fallen cleric
 
@@ -18,7 +18,7 @@ Develop the fallen cleric of Geshtai a little further, including his name
 ## Done
 
 ## Next
-Waiting: Rick will start this (1 Jan: 'Im not doing them now though'). Read Conversion Notes/fallen-cleric.md (Workshop vault), especially its Still open list. It says his name is to be chosen last. Naming: Conversion Notes/human-names.md; religion uses Arabic-style words. He calls the gnolls the Virocu.
+Waiting: Rick will start this (1 Jan: 'Im not doing them now though'). Read 2 Horde/fallen-cleric.md (Workshop vault), especially its Still open list. It says his name is to be chosen last. Naming: 3 Vale/Peoples and Faith/human-names.md; religion uses Arabic-style words. He calls the gnolls the Virocu.
 
 ## Accepted
 

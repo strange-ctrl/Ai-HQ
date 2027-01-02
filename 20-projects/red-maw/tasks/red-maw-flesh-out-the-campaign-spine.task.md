@@ -3,12 +3,12 @@ type: task
 project: red-maw
 title: Flesh out the campaign spine
 status: open
-updated: 2027-01-02 13:11
+updated: "2027-01-02 16:19"
 ---
 # Flesh out the campaign spine
 
 ## Goal
-Fill in the open points of Conversion Notes/campaign-spine.md (Workshop vault), part by part.
+Fill in the open points of 1 Campaign/campaign-spine.md (Workshop vault), part by part.
 
 ## Plan
 - [ ] 1. Rick picks which part to work on first

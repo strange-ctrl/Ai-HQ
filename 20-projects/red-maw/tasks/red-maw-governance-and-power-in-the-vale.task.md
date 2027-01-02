@@ -3,7 +3,7 @@ type: task
 project: red-maw
 title: Governance and power in the Vale
 status: waiting
-updated: "2027-01-01 20:31"
+updated: "2027-01-02 16:19"
 ---
 # Governance and power in the Vale
 
@@ -18,7 +18,7 @@ Work out who governs the Vale and who holds power in it
 ## Done
 
 ## Next
-Waiting: Rick will start this. First gather what Mapping/Civilisation/Vale History.md says (the port city, Brindol, has been the seat of power since ~200; human rulers lived in the central hold ~150-200), and Conversion Notes/religion.md (open question 2: one dominant temple or several), fallen-cleric.md (the church of Geshtai and its doubted successor) and dwarf.md.
+Waiting: Rick will start this. First gather what 3 Vale/History/Vale History.md says (the port city, Brindol, has been the seat of power since ~200; human rulers lived in the central hold ~150-200), and 3 Vale/Peoples and Faith/religion.md (open question 2: one dominant temple or several), fallen-cleric.md (the church of Geshtai and its doubted successor) and dwarf.md.
 
 ## Accepted
 

@@ -12,7 +12,7 @@ auditors: D&D 3.5 rules checker; continuity checker; expert 3.5 DM (play issues,
 tools: Rick will create them as he goes
 subprojects: none yet
 other_models: Gemini
-updated: "2027-01-02 15:52"
+updated: "2027-01-02 16:20"
 ---
 # Red Maw of Doom campaign
 
@@ -21,11 +21,11 @@ Turn Red Hand of Doom into Yeenoghu's horde in the Vale (D&D 3.5): convert, test
 
 ## Now
 <!-- now:start -->
-- **Organise the Workshop vault** (1 of 8 steps done, saved 2027-01-02 15:52). Next: Waiting for Rick to check the exact layout in the plan. Still…
-- **Flesh out the campaign spine** (0 of 2 steps done, saved 2027-01-02 13:11). Next: Ask Rick which part to start with. Parts 0 (the wedding, adventures…
-- **Second human culture in the Vale** (0 of 3 steps done, saved 2027-01-02 08:48). Next: Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really…
+- **Second human culture in the Vale** (0 of 3 steps done, saved 2027-01-02 16:20). Next: Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really…
+- **Organise the Workshop vault** (7 of 8 steps done, saved 2027-01-02 16:20). Next: Rick moves Vale Map Files out of the vault and answers the…
+- **Name the towns** (0 of 2 steps done, saved 2027-01-02 16:20). Next: When Rick is ready, ask him for names in the approved human…
 - And 5 more open tasks
-- Latest other step, 2027-01-02 15:44: decision D022: Newest maps win over the Landscape Notes
+- Latest other step, 2027-01-02 16:20: Plan step 2: fingerprints made by Claude; no separate backup copy was confirmed by…
 <!-- now:end -->
 
 ## Milestones

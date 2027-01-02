@@ -3,7 +3,7 @@ type: task
 project: red-maw
 title: Match notes to year 400
 status: open
-updated: "2027-01-01 18:37"
+updated: "2027-01-02 16:20"
 ---
 # Match notes to year 400
 
@@ -21,7 +21,7 @@ Make the older notes agree with Vale History and the year 400 numbers: about 100
 - 01 Jan, 18:37 · Steps 2 and 3 closed with no edits: Rick keeps 120,000 in all three notes until he runs more simulations
 
 ## Next
-Step 4: ask Rick whether to correct the port's start date in vale13_v4r2_dwarven_data.json (Workshop vault, Mapping/Civilisation/; it says -100, Vale History puts the port after the northern holds). Parked until Rick expands Vale History: which war 'the old war' is in fallen-cleric, The three gnolls.
+Step 4: ask Rick whether to correct the port's start date in vale13_v4r2_dwarven_data.json (Workshop vault, 3 Vale/Maps/Map data/; it says -100, Vale History puts the port after the northern holds). Parked until Rick expands Vale History: which war 'the old war' is in fallen-cleric, The three gnolls.
 
 ## Accepted
 

@@ -3,7 +3,7 @@ type: task
 project: red-maw
 title: Second human culture in the Vale
 status: open
-updated: 2027-01-02 08:48
+updated: "2027-01-02 16:20"
 ---
 # Second human culture in the Vale
 
@@ -18,7 +18,7 @@ Decide whether the Vale has a second human culture beside the dominant Baklunish
 ## Done
 
 ## Next
-Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really make sense that our humans are singularly cultured. I think the human culture we have already is Baklunish and that would be the dominate culture but it would make sense for another culture to be present in the Vale.' Claude's options: (A, recommended) savanna herders who came up the gorge, kin to the horde's wild men (who they are is an open point in Conversion Notes/horde.md), Nubian-style names, Flan gods, with Pelor and Nerull the same gods as Al'Asran and Tharoth; (B) coast traders, Coptic-style, mostly in Brindol and the gorge towns. Nothing decided. If yes, human-names.md and religion.md must say which people they describe.
+Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really make sense that our humans are singularly cultured. I think the human culture we have already is Baklunish and that would be the dominate culture but it would make sense for another culture to be present in the Vale.' Claude's options: (A, recommended) savanna herders who came up the gorge, kin to the horde's wild men (who they are is an open point in 2 Horde/horde.md), Nubian-style names, Flan gods, with Pelor and Nerull the same gods as Al'Asran and Tharoth; (B) coast traders, Coptic-style, mostly in Brindol and the gorge towns. Nothing decided. If yes, human-names.md and religion.md must say which people they describe.
 
 ## Accepted
 

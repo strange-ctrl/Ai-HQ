@@ -128,3 +128,20 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 15:44 · red-maw-organise-the-workshop-vault: accepted A4: The newest maps win over the Landscape Notes
 - 2027-01-02 15:52 · red-maw-organise-the-workshop-vault: done: Exact layout written into the plan: all 913 files assigned (204 stay, 705 go outside, 4 system files)
 - 2027-01-02 15:52 · red-maw-organise-the-workshop-vault: accepted A5: All the latest ecological, relief and other important maps stay in the vault; current-v4r2 holds the current maps and is kept whole
+- 2027-01-02 16:19 · red-maw-develop-the-fallen-cleric: rewritten
+- 2027-01-02 16:19 · red-maw-flesh-out-the-campaign-spine: rewritten
+- 2027-01-02 16:19 · red-maw-governance-and-power-in-the-vale: rewritten
+- 2027-01-02 16:19 · red-maw-horde-simulations: rewritten
+- 2027-01-02 16:20 · red-maw-match-notes-to-year-400: rewritten
+- 2027-01-02 16:20 · red-maw-name-the-towns: rewritten
+- 2027-01-02 16:20 · red-maw-second-human-culture-in-the-vale: rewritten
+- 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: done: Vault re-filed: 871 files moved, all fingerprints checked, every link opens, Red Hand unchanged apart from Campaign Demographics. 705 files are in Vale Map Files, at the top of the vault, for Rick to move out
+- 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: done: Home, Map index and Saved from archived notes written; AI HQ paths updated
+- 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: plan step 2 finished
+- 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: plan step 3 finished
+- 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: plan step 4 finished
+- 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: plan step 5 finished
+- 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: plan step 7 finished
+- 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: plan step 8 finished
+- 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: accepted A6: The layout in the plan, with the six older maps kept in the vault
+- 2027-01-02 16:20 · Plan step 2: fingerprints made by Claude; no separate backup copy was confirmed by Rick

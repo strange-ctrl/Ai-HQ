@@ -27,12 +27,12 @@ Coordinates are map km (x, y). The population before the drought was set, not pr
 ## Where things are
 | What | Where |
 |---|---|
-| Landscape and history notes | `Mapping/Landscape Notes.md`, `Mapping/Civilisation/Vale History.md` |
-| Height map, current maps, satellite image | `Mapping/current-v4r2/` (`dem/`, `maps/`, `scripts/`) |
-| Older maps and versions | `Mapping/archive/` |
-| Simulation maps and data | `Mapping/drafts/v4r2-simulation/` |
-| Fixed facts for auditors | `Mapping/audit-kit/HANDOVER.md`. **This is the master**; the copy in `Documents/Repos/vale13-audit-kit` is out of date |
-| Pictures from the audits and reports | `Mapping/archive/hq-report-images/`. Picture links in the archived reports don't open from AI HQ |
+| Landscape and history notes | `3 Vale/Land and Wildlife/Landscape Notes.md` (partly out of date; the maps win), `3 Vale/History/Vale History.md` |
+| Height map, current maps, satellite image | `3 Vale/Maps/current-v4r2/` (`dem/`, `maps/`, `scripts/`) |
+| Older maps and versions | `Vale Map Files/Old versions/`, which Rick is moving out of the vault; six older maps are in `3 Vale/Maps/Older maps/` |
+| Simulation maps and data | Maps: `3 Vale/Maps/People and history/`. Data: `3 Vale/Maps/Map data/`. Trial runs: `Vale Map Files/Drafts/` |
+| Fixed facts for auditors | `3 Vale/Land and Wildlife/HANDOVER.md`. **This is the master**; the copy in `Documents/Repos/vale13-audit-kit` is out of date |
+| Pictures from the audits and reports | `Vale Map Files/Audits/hq-report-images/`. Picture links in the archived reports don't open from AI HQ |
 | Decisions, specs, reports, audits, handovers, logs, inbox | this folder |
 | Known map faults | [[world-geology-known-map-issues.spec]] |
 
@@ -47,4 +47,4 @@ Coordinates are map km (x, y). The population before the drought was set, not pr
 - **To [[ideas]]:** the four next-landscape tools (D043).
 
 ## Worth knowing
-About 51 MB of superseded satellite files in `Mapping/drafts/v4r2/s6/` can be deleted if Rick wants; the README there names them.
+About 51 MB of superseded satellite files in `Vale Map Files/Drafts/v4r2/s6/` can be deleted if Rick wants; the README there names them.
