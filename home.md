@@ -13,7 +13,7 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 | Project | Status | Progress | Open tasks | Waiting on you | Set-up still missing | Last saved |
 |---|---|---|---|---|---|---|
 | [[hq-care.summary\|HQ care]] | active | 0 tasks finished in 30 days | 1 | 0 | nothing | 2027-01-02 10:44 |
-| [[hq-dev.summary\|Ai HQ Development Hub]] | active | 0 tasks finished in 30 days | 1 | 0 | nothing | 2027-01-02 17:09 |
+| [[hq-dev.summary\|Ai HQ Development Hub]] | active | 0 tasks finished in 30 days | 2 | 0 | nothing | 2027-01-02 17:20 |
 | [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 9 | 0 | nothing | 2027-01-02 16:57 |
 
 ### Milestones
@@ -29,6 +29,7 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 ## Open tasks
 | Task | Project | Status | Next | Last saved |
 |---|---|---|---|---|
+| [[hq-dev-write-the-obsidian-toolkit-review-skill.task\|Write the obsidian-toolkit-review skill]] | Ai HQ Development Hub | open | Get Rick's comments on the draft in 20-projects/hq-dev/skills/obsidian-toolkit-review/. Then follow its SKILL.… | 2027-01-02 17:20 |
 | [[hq-dev-write-the-two-auditors.task\|Write the two auditors]] | Ai HQ Development Hub | open | Draft both in the format of 30-library/auditors/continuity-checker.auditor.md, show Rick, then save to 20-proj… | 2027-01-02 17:09 |
 | [[red-maw-workshop-vault-theme.task\|Workshop vault theme]] | Red Maw of Doom campaign | open | Rick selects Divider Tabs in Settings, Appearance, and looks at Home, army-conversion, a Red Hand chapter with… | 2027-01-02 16:57 |
 | [[red-maw-second-human-culture-in-the-vale.task\|Second human culture in the Vale]] | Red Maw of Doom campaign | open | Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really make sense that our humans are singularly cultur… | 2027-01-02 16:20 |
@@ -45,23 +46,23 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 None open.
 
 ## Latest activity
-- 2027-01-02 17:10 · **hq-dev** · decision D002: Hq-dev looks after two existing library tools
-- 2027-01-02 17:09 · **hq-dev** · hq-dev-write-the-two-auditors: accepted A1: Two auditors: an instruction checker and an HQ fit checker
-- 2027-01-02 17:09 · **hq-dev** · hq-dev-write-the-two-auditors: task created
-- 2027-01-02 17:09 · **hq-dev** · decision D001: Drafts in the project, approved tools in the library
-- 2027-01-02 17:09 · **hq-dev** · project created (full set-up)
-- 2027-01-02 16:57 · **red-maw** · decision D023: Workshop theme is Divider Tabs
-- 2027-01-02 16:57 · **red-maw** · red-maw-workshop-vault-theme: accepted A3: Direction: Divider Tabs, as shown in the mockup
-- 2027-01-02 16:57 · **red-maw** · red-maw-workshop-vault-theme: plan step 3 finished
+- 2027-01-02 17:20 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: plan step 1 finished
+- 2027-01-02 17:20 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: done: Drafted SKILL.md, references/judging.md, scripts/scan_vault.py and scripts/plugin_look
+- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A5: Answers in chat, with the option to record the findings in that vault
+- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A4: Looks at the vault first (settings, structure, sample notes), then asks Rick wh
+- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A3: Covers community plugins, CSS snippets, built-in features and settings, templat
+- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A2: Recommends only; Rick installs and sets up everything himself
+- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A1: Name: obsidian-toolkit-review
+- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: task created
 
 ## Scheduled updates
 | What | Last ran | Result |
 |---|---|---|
 | Daily check, about 6 pm | 2027-01-01 18:07 | all fine |
-| GitHub backup | 2027-01-02 16:42 | |
+| GitHub backup | 2027-01-02 17:12 | |
 
 ## HQ care
 3 open faults ([[hq-care.faults|list]]) · 3 things to watch ([[hq-care.watch-list|list]])
 
-*Filled in by script, 2027-01-02 17:10. Changes typed here are replaced.*
+*Filled in by script, 2027-01-02 17:20. Changes typed here are replaced.*
 <!-- hq:end -->
