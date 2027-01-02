@@ -175,3 +175,24 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 18:53 · red-maw-develop-the-fallen-cleric: done: Bloated belly settled and added to the note; his look is complete
 - 2027-01-02 18:53 · red-maw-develop-the-fallen-cleric: accepted A5: His belly is bloated, as the starving often are
 - 2027-01-02 18:55 · mistake (Claude): Fallen cleric portrait prompt mixed in details from the old theme banner (blue robes, riverbed, blessing pose, palette) and told Rick to attach that banner; also turned 'swollen a little in size' into nearly seven feet tall | cause: Treated theme-exploration art as a source for his design, instead of using only the description Rick agreed on 2 Jan | cost: Prompt redone
+- 2027-01-02 19:19 · red-maw-develop-the-fallen-cleric: accepted A6: In his portrait, the hyena with hands that clings to his knee is Yeenoghu, subtly hidden in gnoll form
+- 2027-01-02 19:19 · red-maw-develop-the-fallen-cleric: accepted A7: In his portrait, the hyena behind him with its hands praying is Yeenoghu, subtly hidden in gnoll form (not the one holding his knee)
+- 2027-01-02 19:19 · red-maw-develop-the-fallen-cleric: cut A6: In his portrait, the hyena with hands that clings to his knee is Yeenoghu, subtly hidden in gnoll form · Rick, 2027-01-02 19:19: "no the heyana with the hands praying behind him"
+- 2027-01-02 19:19 · mistake (Claude): Recorded the wrong hyena in the fallen cleric portrait as Yeenoghu: the one holding his knee, not the one praying behind him | cause: Several hyenas have hands; picked one without asking which Rick meant | cost: One accepted item replaced
+- 2027-01-02 19:23 · red-maw-develop-the-fallen-cleric: accepted A8: The praying Yeenoghu in A7 is the side-on, snarling hyena on the right of the portrait, with the large clasped hands, below the cleric's outstretched hand (number 3 on the numbered copy, 2 Jan)
+- 2027-01-02 19:23 · red-maw-develop-the-fallen-cleric: accepted A9: The hidden Yeenoghu in the portrait has a longer snout than the hyenas and is more hunched
+- 2027-01-02 19:34 · red-maw-develop-the-fallen-cleric: done: Portrait approved by Rick; saved with its prompts in 7 Art and Theme/Portraits (Workshop vault) and placed at the top of his note. His death (D020) moved out of Still open
+- 2027-01-02 19:34 · red-maw-develop-the-fallen-cleric: accepted A10: The final portrait is fallen-cleric-portrait.jpg: him among hyenas rather than gnolls
+- 2027-01-02 19:38 · red-maw-develop-the-fallen-cleric: done: Ember version of the portrait saved as final; note and prompts updated
+- 2027-01-02 19:38 · red-maw-develop-the-fallen-cleric: accepted A11: The final portrait is fallen-cleric-portrait-embers.jpg: him among hyenas rather than gnolls, with dust like embers in the air. The version without embers is kept beside it
+- 2027-01-02 19:38 · red-maw-develop-the-fallen-cleric: cut A10: The final portrait is fallen-cleric-portrait.jpg: him among hyenas rather than gnolls · Rick, 2027-01-02 19:38: "yes (to: save this as the final portrait, beside the first version, and switch his note over to it?)"
+- 2027-01-02 19:39 · red-maw-develop-the-fallen-cleric: done: His hyenas written into the note
+- 2027-01-02 19:39 · red-maw-develop-the-fallen-cleric: accepted A12: The hyenas are like his children and are always around him
+- 2027-01-02 19:39 · red-maw-develop-the-fallen-cleric: accepted A13: His hyenas ride on the platform with him
+- 2027-01-02 19:39 · red-maw-develop-the-fallen-cleric: accepted A14: They are the horde's 38 dire hyenas, with the shoosuva lying among them
+- 2027-01-02 19:40 · red-maw-develop-the-fallen-cleric: done: Rick corrected his answer: the 38 dire hyenas point is out, the hidden Yeenoghu is in. Note updated
+- 2027-01-02 19:40 · red-maw-develop-the-fallen-cleric: accepted A15: Yeenoghu is really there in the game, hidden among the cleric's hyenas: a presence that can't act until the ritual brings him through
+- 2027-01-02 19:40 · red-maw-develop-the-fallen-cleric: cut A14: They are the horde's 38 dire hyenas, with the shoosuva lying among them · Rick, 2027-01-02 19:40: "sorry i made a mistake... I accept all of these, apart from 4"
+- 2027-01-02 19:40 · decision D024: Yeenoghu hides among the cleric's hyenas
+- 2027-01-02 19:42 · red-maw-develop-the-fallen-cleric: done: Whether the players can reach him: settled and in the note
+- 2027-01-02 19:42 · red-maw-develop-the-fallen-cleric: accepted A16: The players have a chance to reach him if they were clever and put time into finding out more about him. Never so far that he resists it all, but he may do or say one small thing that is a great help to them

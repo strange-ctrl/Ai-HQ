@@ -14,7 +14,7 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 |---|---|---|---|---|---|---|
 | [[hq-care.summary\|HQ care]] | active | 0 tasks finished in 30 days | 1 | 1 | nothing | 2027-01-02 10:44 |
 | [[hq-dev.summary\|Ai HQ Development Hub]] | active | 1 task finished in 30 days | 1 | 0 | nothing | 2027-01-02 18:05 |
-| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 9 | 0 | nothing | 2027-01-02 18:53 |
+| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 9 | 0 | nothing | 2027-01-02 19:42 |
 
 ### Milestones
 - **Red Maw of Doom campaign:** ⬜ Every horde force decided · ⬜ All new creatures have statistics · ⬜ Campaign vault layout agreed · ⬜ First adventure in the campaign vault
@@ -29,7 +29,7 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 ## Open tasks
 | Task | Project | Status | Next | Last saved |
 |---|---|---|---|---|
-| [[red-maw-develop-the-fallen-cleric.task\|Develop the fallen cleric]] | Red Maw of Doom campaign | open | Ask Rick how much of the old cleric is left, and whether the players can reach him (options given 2 Jan: no; f… | 2027-01-02 18:53 |
+| [[red-maw-develop-the-fallen-cleric.task\|Develop the fallen cleric]] | Red Maw of Doom campaign | open | Settle with Rick what the players must learn to reach him, and what the one small thing is (Claude's suggestio… | 2027-01-02 19:42 |
 | [[red-maw-workshop-vault-theme.task\|Workshop vault theme]] | Red Maw of Doom campaign | open | Rick selects Divider Tabs 1.1, checks the Mac window buttons and the tabs fit the shorter bar, then approves i… | 2027-01-02 18:16 |
 | [[hq-dev-write-the-two-auditors.task\|Write the two auditors]] | Ai HQ Development Hub | open | Draft both in the format of 30-library/auditors/continuity-checker.auditor.md, show Rick, then save to 20-proj… | 2027-01-02 17:09 |
 | [[red-maw-second-human-culture-in-the-vale.task\|Second human culture in the Vale]] | Red Maw of Doom campaign | open | Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really make sense that our humans are singularly cultur… | 2027-01-02 16:20 |
@@ -45,23 +45,23 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 None open.
 
 ## Latest activity
-- 2027-01-02 18:55 · **red-maw** · mistake (Claude): Fallen cleric portrait prompt mixed in details from the old theme banner (blue robes, riverbed, blessing pose, palette) an
-- 2027-01-02 18:53 · **red-maw** · red-maw-develop-the-fallen-cleric: accepted A5: His belly is bloated, as the starving often are
-- 2027-01-02 18:53 · **red-maw** · red-maw-develop-the-fallen-cleric: done: Bloated belly settled and added to the note; his look is complete
-- 2027-01-02 18:45 · **red-maw** · red-maw-develop-the-fallen-cleric: accepted A4: He is bearded; he was clean-shaven when he left
-- 2027-01-02 18:45 · **red-maw** · red-maw-develop-the-fallen-cleric: accepted A3: He wears the robes he left in, faded, torn and falling off him, and barely notices them
-- 2027-01-02 18:45 · **red-maw** · red-maw-develop-the-fallen-cleric: accepted A2: His face is kindly and serene. The reason is left unexplained; stories told after the campai
-- 2027-01-02 18:45 · **red-maw** · red-maw-develop-the-fallen-cleric: accepted A1: His body shows his corruption: incredibly gaunt, weathered, scarred where he was attacked, s
-- 2027-01-02 18:45 · **red-maw** · red-maw-develop-the-fallen-cleric: status: open
+- 2027-01-02 19:42 · **red-maw** · red-maw-develop-the-fallen-cleric: accepted A16: The players have a chance to reach him if they were clever and put time into finding out mo
+- 2027-01-02 19:42 · **red-maw** · red-maw-develop-the-fallen-cleric: done: Whether the players can reach him: settled and in the note
+- 2027-01-02 19:40 · **red-maw** · decision D024: Yeenoghu hides among the cleric's hyenas
+- 2027-01-02 19:40 · **red-maw** · red-maw-develop-the-fallen-cleric: cut A14: They are the horde's 38 dire hyenas, with the shoosuva lying among them · Rick, 2027-01-02 19:40
+- 2027-01-02 19:40 · **red-maw** · red-maw-develop-the-fallen-cleric: accepted A15: Yeenoghu is really there in the game, hidden among the cleric's hyenas: a presence that can
+- 2027-01-02 19:40 · **red-maw** · red-maw-develop-the-fallen-cleric: done: Rick corrected his answer: the 38 dire hyenas point is out, the hidden Yeenoghu is in. Note updated
+- 2027-01-02 19:39 · **red-maw** · red-maw-develop-the-fallen-cleric: accepted A14: They are the horde's 38 dire hyenas, with the shoosuva lying among them
+- 2027-01-02 19:39 · **red-maw** · red-maw-develop-the-fallen-cleric: accepted A13: His hyenas ride on the platform with him
 
 ## Scheduled updates
 | What | Last ran | Result |
 |---|---|---|
 | Daily check, about 6 pm | 2027-01-02 17:46 | 1 to look at, in the inbox |
-| GitHub backup | 2027-01-02 18:43 | |
+| GitHub backup | 2027-01-02 19:13 | |
 
 ## HQ care
 3 open faults ([[hq-care.faults|list]]) · 3 things to watch ([[hq-care.watch-list|list]])
 
-*Filled in by script, 2027-01-02 18:55. Changes typed here are replaced.*
+*Filled in by script, 2027-01-02 19:42. Changes typed here are replaced.*
 <!-- hq:end -->

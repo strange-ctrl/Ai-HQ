@@ -3,7 +3,7 @@ type: task
 project: red-maw
 title: Develop the fallen cleric
 status: open
-updated: "2027-01-02 18:53"
+updated: "2027-01-02 19:42"
 ---
 # Develop the fallen cleric
 
@@ -18,9 +18,14 @@ Develop the fallen cleric of Geshtai a little further, including his name
 ## Done
 - 02 Jan, 18:45 · His look in 400 settled with Rick and written into 2 Horde/fallen-cleric.md (Workshop vault), Who he is in 400
 - 02 Jan, 18:53 · Bloated belly settled and added to the note; his look is complete
+- 02 Jan, 19:34 · Portrait approved by Rick; saved with its prompts in 7 Art and Theme/Portraits (Workshop vault) and placed at the top of his note. His death (D020) moved out of Still open
+- 02 Jan, 19:38 · Ember version of the portrait saved as final; note and prompts updated
+- 02 Jan, 19:39 · His hyenas written into the note
+- 02 Jan, 19:40 · Rick corrected his answer: the 38 dire hyenas point is out, the hidden Yeenoghu is in. Note updated
+- 02 Jan, 19:42 · Whether the players can reach him: settled and in the note
 
 ## Next
-Ask Rick how much of the old cleric is left, and whether the players can reach him (options given 2 Jan: no; for a moment; yes, but he is eaten anyway). Then go on through Still open in 2 Horde/fallen-cleric.md (Workshop vault): when he leaves his platform for the fane, the pelt, the successor, statistics. D020 already settles his death; move that out of Still open. Name last: use 3 Vale/Peoples and Faith/human-names.md.
+Settle with Rick what the players must learn to reach him, and what the one small thing is (Claude's suggestions are in chat, 2 Jan; none accepted). Then Still open in 2 Horde/fallen-cleric.md (Workshop vault). Not to be recorded in the note, at his word: greeting the PCs with the hyenas at the fane. Name last: 3 Vale/Peoples and Faith/human-names.md.
 
 ## Accepted
 - A1. His body shows his corruption: incredibly gaunt, weathered, scarred where he was attacked, swollen a little in size
@@ -28,5 +33,16 @@ Ask Rick how much of the old cleric is left, and whether the players can reach h
 - A3. He wears the robes he left in, faded, torn and falling off him, and barely notices them
 - A4. He is bearded; he was clean-shaven when he left
 - A5. His belly is bloated, as the starving often are
+- A7. In his portrait, the hyena behind him with its hands praying is Yeenoghu, subtly hidden in gnoll form (not the one holding his knee)
+- A8. The praying Yeenoghu in A7 is the side-on, snarling hyena on the right of the portrait, with the large clasped hands, below the cleric's outstretched hand (number 3 on the numbered copy, 2 Jan)
+- A9. The hidden Yeenoghu in the portrait has a longer snout than the hyenas and is more hunched
+- A11. The final portrait is fallen-cleric-portrait-embers.jpg: him among hyenas rather than gnolls, with dust like embers in the air. The version without embers is kept beside it
+- A12. The hyenas are like his children and are always around him
+- A13. His hyenas ride on the platform with him
+- A15. Yeenoghu is really there in the game, hidden among the cleric's hyenas: a presence that can't act until the ritual brings him through
+- A16. The players have a chance to reach him if they were clever and put time into finding out more about him. Never so far that he resists it all, but he may do or say one small thing that is a great help to them
 
 ## Cut with Rick's yes
+- A6. In his portrait, the hyena with hands that clings to his knee is Yeenoghu, subtly hidden in gnoll form · Rick, 2027-01-02 19:19: "no the heyana with the hands praying behind him"
+- A10. The final portrait is fallen-cleric-portrait.jpg: him among hyenas rather than gnolls · Rick, 2027-01-02 19:38: "yes (to: save this as the final portrait, beside the first version, and switch his note over to it?)"
+- A14. They are the horde's 38 dire hyenas, with the shoosuva lying among them · Rick, 2027-01-02 19:40: "sorry i made a mistake... I accept all of these, apart from 4"
