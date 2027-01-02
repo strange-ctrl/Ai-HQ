@@ -202,3 +202,7 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 19:45 · decision D025: How Yeenoghu arrives at the fane
 - 2027-01-02 19:55 · red-maw-develop-the-fallen-cleric: done: Session closed by Rick, to be revisited with the fane
 - 2027-01-02 19:55 · red-maw-develop-the-fallen-cleric: status: waiting
+- 2027-01-02 21:05 · red-maw-develop-the-fallen-cleric: done: Naming started with Rick; he set the three stages. No name chosen yet
+- 2027-01-02 21:05 · red-maw-develop-the-fallen-cleric: status: open
+- 2027-01-02 21:05 · red-maw-develop-the-fallen-cleric: accepted A19: His name has three stages: a human name first; then his religious titles; then, once Yeenoghu has consumed him through his wandering, a changed name that keeps his first human name and changes everything else
+- 2027-01-02 21:05 · red-maw-develop-the-fallen-cleric: accepted A20: His names need not come from the approved name lists, but must follow the naming style sheets
