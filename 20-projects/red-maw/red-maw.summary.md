@@ -12,7 +12,7 @@ auditors: D&D 3.5 rules checker; continuity checker; expert 3.5 DM (play issues,
 tools: Rick will create them as he goes
 subprojects: none yet
 other_models: Gemini
-updated: "2027-01-02 08:48"
+updated: "2027-01-02 13:11"
 ---
 # Red Maw of Doom campaign
 
@@ -21,11 +21,11 @@ Turn Red Hand of Doom into Yeenoghu's horde in the Vale (D&D 3.5): convert, test
 
 ## Now
 <!-- now:start -->
+- **Flesh out the campaign spine** (0 of 2 steps done, saved 2027-01-02 13:11). Next: Ask Rick which part to start with. Parts 0 (the wedding, adventures…
 - **Second human culture in the Vale** (0 of 3 steps done, saved 2027-01-02 08:48). Next: Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really…
 - **Governance and power in the Vale** (0 of 3 steps done, waiting, saved 2027-01-01 20:31). Next: Waiting: Rick will start this. First gather what Mapping/Civilisation/Vale History.md says (the…
-- **Develop the fallen cleric** (0 of 3 steps done, waiting, saved 2027-01-01 20:31). Next: Waiting: Rick will start this (1 Jan: 'Im not doing them now…
-- And 3 more open tasks
-- Latest other step, 2027-01-02 08:48: decision D018: Berrona
+- And 4 more open tasks
+- Latest other step, 2027-01-02 13:11: decision D020: How the finale at the fane works
 <!-- now:end -->
 
 ## Milestones

@@ -19,6 +19,7 @@ Agreed with Rick, 1 Jan 2027. All are in `The Red Hand to Maw Conversion Worksho
 | human-names, vale-dwarf-names, ancient-names | Naming style sheets: humans, Ait Afella dwarves, the ancient people (DM only) | Approved by Rick, 1 Jan |
 | elves | The little Rick has said about elves | Placeholder. Rick doesn't want it developed yet |
 | wargame-01 | The herding of the Vale, day by day | Closed 1 Jan: Rick will run fresh wargames later. Battle on Day 22. The model behind it hasn't been found |
+| campaign-spine | Rick's eight-part structure, and Red Hand of Doom stripped to its bones with what still needs converting | Draft, 2 Jan. Rick's structure; lines marked (suggested) aren't agreed |
 | brindol-timeline | Moving the battle to Day 42, and up to Day 60 | Draft, 4 decisions for Rick at the end |
 | adaptation/ (4 notes) | Blueprint, change register, settlements, height map changes | December working notes |
 | reports/ (6 notes) | Fit, size, routes, gazetteer, landscape, digest of the adventure | December reports, older than Vale History |

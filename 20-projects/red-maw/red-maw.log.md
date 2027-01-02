@@ -114,3 +114,6 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 08:48 · red-maw-second-human-culture-in-the-vale: task created
 - 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: plan step 3 finished
 - 2027-01-02 08:48 · red-maw-match-the-gods-to-the-naming-sheets: status: finished
+- 2027-01-02 13:11 · decision D019: Campaign spine in eight parts
+- 2027-01-02 13:11 · decision D020: How the finale at the fane works
+- 2027-01-02 13:11 · red-maw-flesh-out-the-campaign-spine: task created
