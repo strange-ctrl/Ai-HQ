@@ -12,7 +12,7 @@ auditors: D&D 3.5 rules checker; continuity checker; expert 3.5 DM (play issues,
 tools: Rick will create them as he goes
 subprojects: none yet
 other_models: Gemini
-updated: "2027-01-02 21:05"
+updated: "2027-01-02 21:19"
 ---
 # Red Maw of Doom campaign
 
@@ -21,7 +21,7 @@ Turn Red Hand of Doom into Yeenoghu's horde in the Vale (D&D 3.5): convert, test
 
 ## Now
 <!-- now:start -->
-- **Develop the fallen cleric** (0 of 3 steps done, saved 2027-01-02 21:05). Next: In progress: Rick is choosing his name in three stages (see Accepted),…
+- **Develop the fallen cleric** (0 of 3 steps done, saved 2027-01-02 21:19). Next: In progress: Rick is choosing his name in three stages (see Accepted),…
 - **Workshop vault theme** (4 of 4 steps done, saved 2027-01-02 18:16). Next: Rick selects Divider Tabs 1.1, checks the Mac window buttons and the…
 - **Second human culture in the Vale** (0 of 3 steps done, saved 2027-01-02 16:20). Next: Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really…
 - And 6 more open tasks

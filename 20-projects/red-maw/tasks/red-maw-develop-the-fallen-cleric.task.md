@@ -3,7 +3,7 @@ type: task
 project: red-maw
 title: Develop the fallen cleric
 status: open
-updated: "2027-01-02 21:05"
+updated: "2027-01-02 21:19"
 ---
 # Develop the fallen cleric
 
@@ -26,6 +26,7 @@ Develop the fallen cleric of Geshtai a little further, including his name
 - 02 Jan, 19:45 · The Yeenoghu hyena and how Yeenoghu arrives: written into fallen-cleric and campaign-spine
 - 02 Jan, 19:55 · Session closed by Rick, to be revisited with the fane
 - 02 Jan, 21:05 · Naming started with Rick; he set the three stages. No name chosen yet
+- 02 Jan, 21:19 · Rick's picture of his birth, told in chat while exploring the name (not yet in the note): a quiet babe with inquisitive eyes. His mother carried him in fear of the future; his first gaze dispelled it. She was alone, had nothing but what she knew, and stories were drawn to her; she might have been a cleric, but has always been nothing. The father was a transaction, not for coin but for warmth and a short survival; quiet, little shared, once a priest, she suspected. Women she doesn't know take pity on her. Now she has something
 
 ## Next
 In progress: Rick is choosing his name in three stages (see Accepted), using 3 Vale/Peoples and Faith/human-names.md, religion.md and ancient-names.md (Workshop vault). When chosen: update 2 Horde/fallen-cleric.md. Still waiting for the fane (campaign-spine Part 6): the one small thing he does if reached, and what earns it. Claude's ideas, none accepted: he looks at the Yeenoghu hyena and says 'That one isn't mine'; a last true blessing; he spoils the ritual; he sends the hyenas away. Earned by learning about three true things: villages, shrine, successor, chapel. A transformation that sticks partway if Yeenoghu is weakened. Then Still open in the note.
