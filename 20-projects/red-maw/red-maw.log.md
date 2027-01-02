@@ -213,3 +213,26 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 22:04 · red-maw-develop-the-fallen-cleric: accepted A22: His mother is called Hanna, for now. His father is unknown, so his formal name uses hers: (first name) bin Hanna
 - 2027-01-02 22:09 · red-maw-develop-the-fallen-cleric: done: Religious titles settled. Next in the chat: his Yeenoghu name, in the ancient people's style (ancient-names.md)
 - 2027-01-02 22:09 · red-maw-develop-the-fallen-cleric: accepted A23: His religious titles: Murabit (a cleric with divine power), Mukaddam (his office as most senior cleric, 'the one placed first'), and Abu al-Abar ('Father of the Wells', given by the people)
+- 2027-01-02 22:15 · red-maw-develop-the-fallen-cleric: done: Vledantos chosen. Only his first name is left: Mattan, Saban, Kano or Korban. Then update 2 Horde/fallen-cleric.md. Claude's ideas, not accepted: others call him Who Starves; Yeenoghu is Who Devours; Virocu gentis replaces bin Hanna; add the vled- root to ancient-names.md
+- 2027-01-02 22:15 · red-maw-develop-the-fallen-cleric: accepted A24: The name he chooses once Yeenoghu has consumed him: (first name) Vledantos, 'Who Feasts', in the ancient people's style. Said vleh-DAN-tos
+- 2027-01-02 22:18 · red-maw-develop-the-fallen-cleric: done: Name chosen. His names and his birth written into 2 Horde/fallen-cleric.md; campaign-spine updated (Workshop vault)
+- 2027-01-02 22:18 · red-maw-develop-the-fallen-cleric: plan step 2 finished
+- 2027-01-02 22:18 · red-maw-develop-the-fallen-cleric: status: waiting
+- 2027-01-02 22:18 · red-maw-develop-the-fallen-cleric: accepted A25: His first name is Mattan: Mattan bin Hanna, then Mukaddam Murabit Mattan, Abu al-Abar, then Mattan Vledantos
+- 2027-01-02 22:18 · decision D026: The fallen cleric is Mattan Vledantos
+- 2027-01-02 22:21 · red-maw-develop-the-fallen-cleric: done: Virocu gentis and Rick's birth passage added to 2 Horde/fallen-cleric.md
+- 2027-01-02 22:21 · red-maw-develop-the-fallen-cleric: accepted A26: Virocu gentis, 'son of the hound-men', replaces bin Hanna once he has fallen; carved in the fane as 'Mattan, Virocu gentis'
+- 2027-01-02 22:21 · red-maw-develop-the-fallen-cleric: accepted A27: Rick's passage about his birth goes in his note, edited
+- 2027-01-02 22:23 · mistake (Claude): Wrote Claude's own reason for 'Virocu gentis' (the three gnolls as his parents) into fallen-cleric.md under Rick's label | cause: Rick approved the name, and Claude treated that as approving the explanation too | cost: Rick had to catch it; removed the same evening
+- 2027-01-02 22:23 · red-maw-develop-the-fallen-cleric: done: Removed Claude's unapproved reason for Virocu gentis from the note. Why he uses it is open
+- 2027-01-02 22:24 · red-maw-develop-the-fallen-cleric: done: Checked everything written tonight against Rick's words. Corrected the reason in D026 and the labels in the note. To confirm with Rick: A26's 'replaces bin Hanna' and 'carved in the fane' were Claude's details; whether he keeps bin Hanna as a cleric is undecided
+- 2027-01-02 22:25 · red-maw-develop-the-fallen-cleric: done: Rick settled the cleric name. Still to confirm: whether Virocu gentis replaces bin Hanna after his fall, and whether it is carved in the fane (both marked suggested in the note)
+- 2027-01-02 22:25 · red-maw-develop-the-fallen-cleric: accepted A28: His cleric name leaves out bin Hanna: Mukaddam Murabit Mattan, Abu al-Abar
+- 2027-01-02 22:26 · red-maw-develop-the-fallen-cleric: done: bin Abihi added to the note. To confirm: whether it is said in his full cleric name; whether Virocu gentis then takes its place (A26 says bin Hanna, written before this); whether that is carved in the fane
+- 2027-01-02 22:26 · red-maw-develop-the-fallen-cleric: accepted A29: The church changed his name from bin Hanna to bin Abihi, 'son of his father'
+- 2027-01-02 22:43 · red-maw-develop-the-fallen-cleric: done: All his names settled; note updated. Nothing about his names is left to confirm
+- 2027-01-02 22:43 · red-maw-develop-the-fallen-cleric: accepted A30: bin Abihi is kept only in church records, not spoken in his title
+- 2027-01-02 22:43 · red-maw-develop-the-fallen-cleric: accepted A31: Virocu gentis, 'son of the hound-men', takes the place of bin Abihi after his fall. It is what the gnolls call him. It is not carved in the fane
+- 2027-01-02 22:43 · red-maw-develop-the-fallen-cleric: accepted A32: As prophet he styles himself Mattan Vledantos. His full title, spoken only when addressing his horde, is Mattan Vledantos, Virocu gentis
+- 2027-01-02 22:43 · red-maw-develop-the-fallen-cleric: cut A26: Virocu gentis, 'son of the hound-men', replaces bin Hanna once he has fallen; carved in the fane as 'Mattan, Virocu gentis' · Rick, 2027-01-02 22:43: "2. yes 3. no (to: does Virocu gentis take the place of bin Abihi; is it carved in the fane?)"
+- 2027-01-02 22:43 · decision D027: All the names of the fallen cleric
