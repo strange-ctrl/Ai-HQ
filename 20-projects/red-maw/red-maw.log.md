@@ -145,3 +145,14 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: plan step 8 finished
 - 2027-01-02 16:20 · red-maw-organise-the-workshop-vault: accepted A6: The layout in the plan, with the six older maps kept in the vault
 - 2027-01-02 16:20 · Plan step 2: fingerprints made by Claude; no separate backup copy was confirmed by Rick
+- 2027-01-02 16:43 · red-maw-workshop-vault-theme: task created
+- 2027-01-02 16:43 · red-maw-workshop-vault-theme: accepted A1: Brief: for writing long notes, tables, reading the original Red Hand and checking status, all four. Feel: compact. Dark only; light mode just has to stay readable. No connection to Blood Sun needed. The theme should aid navigation and organisation
+- 2027-01-02 16:43 · red-maw-workshop-vault-theme: accepted A2: Compact file list, tabs, tables, properties and headings, with slightly more line spacing in paragraphs
+- 2027-01-02 16:46 · red-maw-workshop-vault-theme: done: Brief agreed by Rick, 2 Jan
+- 2027-01-02 16:46 · red-maw-workshop-vault-theme: done: Three mockups made and checked in dark and light: Muster Roll, Divider Tabs, Survey Sheet. They are in the Workshop vault, 7 Art and Theme/Workshop Theme/Mockups
+- 2027-01-02 16:46 · red-maw-workshop-vault-theme: plan step 1 finished
+- 2027-01-02 16:57 · red-maw-workshop-vault-theme: done: Divider Tabs 1.0.0 built, passes the skill's checks in dark and light (preview only), and is in the Workshop vault at .obsidian/themes/Divider Tabs. Paragraphs narrowed slightly from the mockup, to about 75 characters
+- 2027-01-02 16:57 · red-maw-workshop-vault-theme: plan step 2 finished
+- 2027-01-02 16:57 · red-maw-workshop-vault-theme: plan step 3 finished
+- 2027-01-02 16:57 · red-maw-workshop-vault-theme: accepted A3: Direction: Divider Tabs, as shown in the mockup
+- 2027-01-02 16:57 · decision D023: Workshop theme is Divider Tabs

@@ -13,7 +13,8 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 | Project | Status | Progress | Open tasks | Waiting on you | Set-up still missing | Last saved |
 |---|---|---|---|---|---|---|
 | [[hq-care.summary\|HQ care]] | active | 0 tasks finished in 30 days | 1 | 0 | nothing | 2027-01-02 10:44 |
-| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 8 | 0 | nothing | 2027-01-02 16:20 |
+| [[hq-dev.summary\|Ai HQ Development Hub]] | active | 0 tasks finished in 30 days | 1 | 0 | nothing | 2027-01-02 17:09 |
+| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 9 | 0 | nothing | 2027-01-02 16:57 |
 
 ### Milestones
 - **Red Maw of Doom campaign:** ⬜ Every horde force decided · ⬜ All new creatures have statistics · ⬜ Campaign vault layout agreed · ⬜ First adventure in the campaign vault
@@ -28,6 +29,8 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 ## Open tasks
 | Task | Project | Status | Next | Last saved |
 |---|---|---|---|---|
+| [[hq-dev-write-the-two-auditors.task\|Write the two auditors]] | Ai HQ Development Hub | open | Draft both in the format of 30-library/auditors/continuity-checker.auditor.md, show Rick, then save to 20-proj… | 2027-01-02 17:09 |
+| [[red-maw-workshop-vault-theme.task\|Workshop vault theme]] | Red Maw of Doom campaign | open | Rick selects Divider Tabs in Settings, Appearance, and looks at Home, army-conversion, a Red Hand chapter with… | 2027-01-02 16:57 |
 | [[red-maw-second-human-culture-in-the-vale.task\|Second human culture in the Vale]] | Red Maw of Doom campaign | open | Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really make sense that our humans are singularly cultur… | 2027-01-02 16:20 |
 | [[red-maw-organise-the-workshop-vault.task\|Organise the Workshop vault]] | Red Maw of Doom campaign | open | Rick moves Vale Map Files out of the vault and answers the proposed status list. Then set the statuses (step 6… | 2027-01-02 16:20 |
 | [[red-maw-name-the-towns.task\|Name the towns]] | Red Maw of Doom campaign | open | When Rick is ready, ask him for names in the approved human style, 3 Vale/Peoples and Faith/human-names.md (ma… | 2027-01-02 16:20 |
@@ -42,23 +45,23 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 None open.
 
 ## Latest activity
-- 2027-01-02 16:20 · **red-maw** · Plan step 2: fingerprints made by Claude; no separate backup copy was confirmed by Rick
-- 2027-01-02 16:20 · **red-maw** · red-maw-organise-the-workshop-vault: accepted A6: The layout in the plan, with the six older maps kept in the vault
-- 2027-01-02 16:20 · **red-maw** · red-maw-organise-the-workshop-vault: plan step 8 finished
-- 2027-01-02 16:20 · **red-maw** · red-maw-organise-the-workshop-vault: plan step 7 finished
-- 2027-01-02 16:20 · **red-maw** · red-maw-organise-the-workshop-vault: plan step 5 finished
-- 2027-01-02 16:20 · **red-maw** · red-maw-organise-the-workshop-vault: plan step 4 finished
-- 2027-01-02 16:20 · **red-maw** · red-maw-organise-the-workshop-vault: plan step 3 finished
-- 2027-01-02 16:20 · **red-maw** · red-maw-organise-the-workshop-vault: plan step 2 finished
+- 2027-01-02 17:10 · **hq-dev** · decision D002: Hq-dev looks after two existing library tools
+- 2027-01-02 17:09 · **hq-dev** · hq-dev-write-the-two-auditors: accepted A1: Two auditors: an instruction checker and an HQ fit checker
+- 2027-01-02 17:09 · **hq-dev** · hq-dev-write-the-two-auditors: task created
+- 2027-01-02 17:09 · **hq-dev** · decision D001: Drafts in the project, approved tools in the library
+- 2027-01-02 17:09 · **hq-dev** · project created (full set-up)
+- 2027-01-02 16:57 · **red-maw** · decision D023: Workshop theme is Divider Tabs
+- 2027-01-02 16:57 · **red-maw** · red-maw-workshop-vault-theme: accepted A3: Direction: Divider Tabs, as shown in the mockup
+- 2027-01-02 16:57 · **red-maw** · red-maw-workshop-vault-theme: plan step 3 finished
 
 ## Scheduled updates
 | What | Last ran | Result |
 |---|---|---|
 | Daily check, about 6 pm | 2027-01-01 18:07 | all fine |
-| GitHub backup | 2027-01-02 16:12 | |
+| GitHub backup | 2027-01-02 16:42 | |
 
 ## HQ care
 3 open faults ([[hq-care.faults|list]]) · 3 things to watch ([[hq-care.watch-list|list]])
 
-*Filled in by script, 2027-01-02 16:20. Changes typed here are replaced.*
+*Filled in by script, 2027-01-02 17:10. Changes typed here are replaced.*
 <!-- hq:end -->
