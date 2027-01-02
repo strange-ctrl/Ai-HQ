@@ -3,7 +3,7 @@ type: task
 project: red-maw
 title: Develop the fallen cleric
 status: open
-updated: "2027-01-02 21:19"
+updated: "2027-01-02 22:09"
 ---
 # Develop the fallen cleric
 
@@ -16,8 +16,7 @@ Develop the fallen cleric of Geshtai a little further, including his name
 - [ ] 3. Update the fallen-cleric note
 
 ## Done
-- 02 Jan, 18:45 · His look in 400 settled with Rick and written into 2 Horde/fallen-cleric.md (Workshop vault), Who he is in 400
-- 02 Jan, 18:53 · Bloated belly settled and added to the note; his look is complete
+(Earlier steps are in red-maw.log.md)
 - 02 Jan, 19:34 · Portrait approved by Rick; saved with its prompts in 7 Art and Theme/Portraits (Workshop vault) and placed at the top of his note. His death (D020) moved out of Still open
 - 02 Jan, 19:38 · Ember version of the portrait saved as final; note and prompts updated
 - 02 Jan, 19:39 · His hyenas written into the note
@@ -27,6 +26,9 @@ Develop the fallen cleric of Geshtai a little further, including his name
 - 02 Jan, 19:55 · Session closed by Rick, to be revisited with the fane
 - 02 Jan, 21:05 · Naming started with Rick; he set the three stages. No name chosen yet
 - 02 Jan, 21:19 · Rick's picture of his birth, told in chat while exploring the name (not yet in the note): a quiet babe with inquisitive eyes. His mother carried him in fear of the future; his first gaze dispelled it. She was alone, had nothing but what she knew, and stories were drawn to her; she might have been a cleric, but has always been nothing. The father was a transaction, not for coin but for warmth and a short survival; quiet, little shared, once a priest, she suspected. Women she doesn't know take pity on her. Now she has something
+- 02 Jan, 21:58 · Shortlist set. Meanings (his mother's / the prophet's; from memory): Mattan gift / he died; Saban fed / sworn; Kano mine, I made him / jealous, zealous; Korban near to me / sacrifice. Sabar (hope, grain / breaking) dropped: Rick liked the meaning, not the sound. Claude's ideas, not accepted: title Murabit ... al-Saqi (water-giver); fallen name ... Bamenos (born of the lowest place) or ..., Virocu gentis
+- 02 Jan, 22:04 · Mother named. Next in the chat: his religious titles, then his Yeenoghu name
+- 02 Jan, 22:09 · Religious titles settled. Next in the chat: his Yeenoghu name, in the ancient people's style (ancient-names.md)
 
 ## Next
 In progress: Rick is choosing his name in three stages (see Accepted), using 3 Vale/Peoples and Faith/human-names.md, religion.md and ancient-names.md (Workshop vault). When chosen: update 2 Horde/fallen-cleric.md. Still waiting for the fane (campaign-spine Part 6): the one small thing he does if reached, and what earns it. Claude's ideas, none accepted: he looks at the Yeenoghu hyena and says 'That one isn't mine'; a last true blessing; he spoils the ritual; he sends the hyenas away. Earned by learning about three true things: villages, shrine, successor, chapel. A transformation that sticks partway if Yeenoghu is weakened. Then Still open in the note.
@@ -49,6 +51,9 @@ In progress: Rick is choosing his name in three stages (see Accepted), using 3 V
 - A18. The players glimpse the Yeenoghu hyena throughout the adventure (watching from the edge of darkness, hand prints in the mud, praying beside the cleric), never with too much emphasis, and the reveal at the end is that it was Yeenoghu
 - A19. His name has three stages: a human name first; then his religious titles; then, once Yeenoghu has consumed him through his wandering, a changed name that keeps his first human name and changes everything else
 - A20. His names need not come from the approved name lists, but must follow the naming style sheets
+- A21. Shortlist for his first name: Mattan, Saban, Kano, Korban. One may reveal itself while we explore his religious titles and his chosen Yeenoghu name
+- A22. His mother is called Hanna, for now. His father is unknown, so his formal name uses hers: (first name) bin Hanna
+- A23. His religious titles: Murabit (a cleric with divine power), Mukaddam (his office as most senior cleric, 'the one placed first'), and Abu al-Abar ('Father of the Wells', given by the people)
 
 ## Cut with Rick's yes
 - A6. In his portrait, the hyena with hands that clings to his knee is Yeenoghu, subtly hidden in gnoll form · Rick, 2027-01-02 19:19: "no the heyana with the hands praying behind him"
