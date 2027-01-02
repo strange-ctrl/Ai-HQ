@@ -196,3 +196,9 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 19:40 · decision D024: Yeenoghu hides among the cleric's hyenas
 - 2027-01-02 19:42 · red-maw-develop-the-fallen-cleric: done: Whether the players can reach him: settled and in the note
 - 2027-01-02 19:42 · red-maw-develop-the-fallen-cleric: accepted A16: The players have a chance to reach him if they were clever and put time into finding out more about him. Never so far that he resists it all, but he may do or say one small thing that is a great help to them
+- 2027-01-02 19:45 · red-maw-develop-the-fallen-cleric: done: The Yeenoghu hyena and how Yeenoghu arrives: written into fallen-cleric and campaign-spine
+- 2027-01-02 19:45 · red-maw-develop-the-fallen-cleric: accepted A17: No portal: the Yeenoghu hyena comes out of the shadows and eats the fallen cleric, transforming rapidly as he does so
+- 2027-01-02 19:45 · red-maw-develop-the-fallen-cleric: accepted A18: The players glimpse the Yeenoghu hyena throughout the adventure (watching from the edge of darkness, hand prints in the mud, praying beside the cleric), never with too much emphasis, and the reveal at the end is that it was Yeenoghu
+- 2027-01-02 19:45 · decision D025: How Yeenoghu arrives at the fane
+- 2027-01-02 19:55 · red-maw-develop-the-fallen-cleric: done: Session closed by Rick, to be revisited with the fane
+- 2027-01-02 19:55 · red-maw-develop-the-fallen-cleric: status: waiting

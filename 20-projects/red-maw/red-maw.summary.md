@@ -12,7 +12,7 @@ auditors: D&D 3.5 rules checker; continuity checker; expert 3.5 DM (play issues,
 tools: Rick will create them as he goes
 subprojects: none yet
 other_models: Gemini
-updated: "2027-01-02 19:42"
+updated: "2027-01-02 19:55"
 ---
 # Red Maw of Doom campaign
 
@@ -21,11 +21,11 @@ Turn Red Hand of Doom into Yeenoghu's horde in the Vale (D&D 3.5): convert, test
 
 ## Now
 <!-- now:start -->
-- **Develop the fallen cleric** (0 of 3 steps done, saved 2027-01-02 19:42). Next: Settle with Rick what the players must learn to reach him, and…
+- **Develop the fallen cleric** (0 of 3 steps done, waiting, saved 2027-01-02 19:55). Next: Waiting: Rick will pick this up when he works on the fane…
 - **Workshop vault theme** (4 of 4 steps done, saved 2027-01-02 18:16). Next: Rick selects Divider Tabs 1.1, checks the Mac window buttons and the…
 - **Second human culture in the Vale** (0 of 3 steps done, saved 2027-01-02 16:20). Next: Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really…
 - And 6 more open tasks
-- Latest other step, 2027-01-02 19:40: decision D024: Yeenoghu hides among the cleric's hyenas
+- Latest other step, 2027-01-02 19:45: decision D025: How Yeenoghu arrives at the fane
 <!-- now:end -->
 
 ## Milestones

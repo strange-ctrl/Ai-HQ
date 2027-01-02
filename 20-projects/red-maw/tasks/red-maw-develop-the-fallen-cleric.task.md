@@ -2,8 +2,8 @@
 type: task
 project: red-maw
 title: Develop the fallen cleric
-status: open
-updated: "2027-01-02 19:42"
+status: waiting
+updated: "2027-01-02 19:55"
 ---
 # Develop the fallen cleric
 
@@ -23,9 +23,11 @@ Develop the fallen cleric of Geshtai a little further, including his name
 - 02 Jan, 19:39 · His hyenas written into the note
 - 02 Jan, 19:40 · Rick corrected his answer: the 38 dire hyenas point is out, the hidden Yeenoghu is in. Note updated
 - 02 Jan, 19:42 · Whether the players can reach him: settled and in the note
+- 02 Jan, 19:45 · The Yeenoghu hyena and how Yeenoghu arrives: written into fallen-cleric and campaign-spine
+- 02 Jan, 19:55 · Session closed by Rick, to be revisited with the fane
 
 ## Next
-Settle with Rick what the players must learn to reach him, and what the one small thing is (Claude's suggestions are in chat, 2 Jan; none accepted). Then Still open in 2 Horde/fallen-cleric.md (Workshop vault). Not to be recorded in the note, at his word: greeting the PCs with the hyenas at the fane. Name last: 3 Vale/Peoples and Faith/human-names.md.
+Waiting: Rick will pick this up when he works on the fane (campaign-spine Part 6). Read 2 Horde/fallen-cleric.md (Workshop vault). First: the one small thing he does if reached, and what earns it. Claude's ideas, none accepted: he looks at the Yeenoghu hyena and says 'That one isn't mine'; a last true blessing; he spoils the ritual; he sends the hyenas away. Earned by learning about three true things: villages, shrine, successor, chapel. A transformation that sticks partway if Yeenoghu is weakened. Then Still open. Name last: 3 Vale/Peoples and Faith/human-names.md.
 
 ## Accepted
 - A1. His body shows his corruption: incredibly gaunt, weathered, scarred where he was attacked, swollen a little in size
@@ -41,6 +43,8 @@ Settle with Rick what the players must learn to reach him, and what the one smal
 - A13. His hyenas ride on the platform with him
 - A15. Yeenoghu is really there in the game, hidden among the cleric's hyenas: a presence that can't act until the ritual brings him through
 - A16. The players have a chance to reach him if they were clever and put time into finding out more about him. Never so far that he resists it all, but he may do or say one small thing that is a great help to them
+- A17. No portal: the Yeenoghu hyena comes out of the shadows and eats the fallen cleric, transforming rapidly as he does so
+- A18. The players glimpse the Yeenoghu hyena throughout the adventure (watching from the edge of darkness, hand prints in the mud, praying beside the cleric), never with too much emphasis, and the reveal at the end is that it was Yeenoghu
 
 ## Cut with Rick's yes
 - A6. In his portrait, the hyena with hands that clings to his knee is Yeenoghu, subtly hidden in gnoll form · Rick, 2027-01-02 19:19: "no the heyana with the hands praying behind him"
