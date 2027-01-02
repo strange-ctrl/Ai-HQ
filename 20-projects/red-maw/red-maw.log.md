@@ -117,3 +117,4 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 13:11 · decision D019: Campaign spine in eight parts
 - 2027-01-02 13:11 · decision D020: How the finale at the fane works
 - 2027-01-02 13:11 · red-maw-flesh-out-the-campaign-spine: task created
+- 2027-01-02 15:28 · red-maw-organise-the-workshop-vault: task created
