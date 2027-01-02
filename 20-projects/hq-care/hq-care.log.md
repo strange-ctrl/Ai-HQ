@@ -40,3 +40,6 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 10:37 · subprojects set to: none
 - 2027-01-02 10:37 · other_models set to: none for now
 - 2027-01-02 10:37 · hq-care-rebuild: done: HQ care's set-up answers saved on Rick's yes, 2 Jan
+- 2027-01-02 10:41 · F5: backup option turned off in AI HQ by Rick, manual backups in both vaults reached GitHub. Not closed until automatic backups are seen during active work
+- 2027-01-02 10:42 · F5: option now off in Claude-HQ too
+- 2027-01-02 10:44 · hq-care-rebuild: done: Rick dealt with the two story notes himself; they're gone from Claude-HQ's top folder (where to, not said). Backup option off in both vaults

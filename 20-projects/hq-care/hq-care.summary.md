@@ -12,7 +12,7 @@ auditors: none for now
 tools: none beyond hq.py
 subprojects: none
 other_models: none for now
-updated: "2027-01-02 10:37"
+updated: "2027-01-02 10:44"
 ---
 # HQ care
 
@@ -21,8 +21,8 @@ Keep AI HQ working: its faults, things to watch, and finishing the rebuild.
 
 ## Now
 <!-- now:start -->
-- **Rebuild** (saved 2027-01-02 10:37). Next: Nothing left to build. Stage 3 stays open until Rick has done…
-- Latest other step, 2027-01-01 17:04: New skill saved: obsidian-theme-creator, in 30-library/skills/obsidian-theme-creator/ (10 files, approved by Rick). Makes, changes and…
+- **Rebuild** (saved 2027-01-02 10:44). Next: Nothing left to build. Stage 3 stays open until Rick has done…
+- Latest other step, 2027-01-02 10:42: F5: option now off in Claude-HQ too
 <!-- now:end -->
 
 ## Milestones
