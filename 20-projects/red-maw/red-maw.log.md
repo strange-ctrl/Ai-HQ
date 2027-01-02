@@ -166,3 +166,12 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 18:16 · red-maw-workshop-vault-theme: done: Divider Tabs 1.1 built and in the Workshop vault at .obsidian/themes/Divider Tabs 1.1. Only change: top bar 34px instead of 40px. Passes the skill's checks, preview only
 - 2027-01-02 18:16 · red-maw-workshop-vault-theme: status: open
 - 2027-01-02 18:16 · red-maw-workshop-vault-theme: accepted A5: Make Divider Tabs 1.1 with a shorter tab bar; 1.0.0 stays
+- 2027-01-02 18:45 · red-maw-develop-the-fallen-cleric: done: His look in 400 settled with Rick and written into 2 Horde/fallen-cleric.md (Workshop vault), Who he is in 400
+- 2027-01-02 18:45 · red-maw-develop-the-fallen-cleric: status: open
+- 2027-01-02 18:45 · red-maw-develop-the-fallen-cleric: accepted A1: His body shows his corruption: incredibly gaunt, weathered, scarred where he was attacked, swollen a little in size
+- 2027-01-02 18:45 · red-maw-develop-the-fallen-cleric: accepted A2: His face is kindly and serene. The reason is left unexplained; stories told after the campaign contradict each other
+- 2027-01-02 18:45 · red-maw-develop-the-fallen-cleric: accepted A3: He wears the robes he left in, faded, torn and falling off him, and barely notices them
+- 2027-01-02 18:45 · red-maw-develop-the-fallen-cleric: accepted A4: He is bearded; he was clean-shaven when he left
+- 2027-01-02 18:53 · red-maw-develop-the-fallen-cleric: done: Bloated belly settled and added to the note; his look is complete
+- 2027-01-02 18:53 · red-maw-develop-the-fallen-cleric: accepted A5: His belly is bloated, as the starving often are
+- 2027-01-02 18:55 · mistake (Claude): Fallen cleric portrait prompt mixed in details from the old theme banner (blue robes, riverbed, blessing pose, palette) and told Rick to attach that banner; also turned 'swollen a little in size' into nearly seven feet tall | cause: Treated theme-exploration art as a source for his design, instead of using only the description Rick agreed on 2 Jan | cost: Prompt redone
