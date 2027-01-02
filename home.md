@@ -13,7 +13,7 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 | Project | Status | Progress | Open tasks | Waiting on you | Set-up still missing | Last saved |
 |---|---|---|---|---|---|---|
 | [[hq-care.summary\|HQ care]] | active | 0 tasks finished in 30 days | 1 | 0 | nothing | 2027-01-02 10:44 |
-| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 8 | 0 | nothing | 2027-01-02 15:28 |
+| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 8 | 0 | nothing | 2027-01-02 15:52 |
 
 ### Milestones
 - **Red Maw of Doom campaign:** ⬜ Every horde force decided · ⬜ All new creatures have statistics · ⬜ Campaign vault layout agreed · ⬜ First adventure in the campaign vault
@@ -28,7 +28,7 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 ## Open tasks
 | Task | Project | Status | Next | Last saved |
 |---|---|---|---|---|
-| [[red-maw-organise-the-workshop-vault.task\|Organise the Workshop vault]] | Red Maw of Doom campaign | open | Waiting for Rick's answers to the decisions in the plan. Nothing in the vault has been changed, and nothing ma… | 2027-01-02 15:28 |
+| [[red-maw-organise-the-workshop-vault.task\|Organise the Workshop vault]] | Red Maw of Doom campaign | open | Waiting for Rick to check the exact layout in the plan. Still read only. Before starting he makes a backup and… | 2027-01-02 15:52 |
 | [[red-maw-flesh-out-the-campaign-spine.task\|Flesh out the campaign spine]] | Red Maw of Doom campaign | open | Ask Rick which part to start with. Parts 0 (the wedding, adventures for levels 2 to 5) and 2 (the hook to the … | 2027-01-02 13:11 |
 | [[hq-care-rebuild.task\|Rebuild]] | HQ care | open | Nothing left to build. Stage 3 stays open until Rick has done real work in red-maw over several chats, then as… | 2027-01-02 10:44 |
 | [[red-maw-second-human-culture-in-the-vale.task\|Second human culture in the Vale]] | Red Maw of Doom campaign | open | Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really make sense that our humans are singularly cultur… | 2027-01-02 08:48 |
@@ -42,23 +42,23 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 None open.
 
 ## Latest activity
-- 2027-01-02 15:28 · **red-maw** · red-maw-organise-the-workshop-vault: task created
-- 2027-01-02 13:11 · **red-maw** · red-maw-flesh-out-the-campaign-spine: task created
-- 2027-01-02 13:11 · **red-maw** · decision D020: How the finale at the fane works
-- 2027-01-02 13:11 · **red-maw** · decision D019: Campaign spine in eight parts
-- 2027-01-02 10:44 · **hq-care** · hq-care-rebuild: done: Rick dealt with the two story notes himself; they're gone from Claude-HQ's top folder (where to, not said). Backup op
-- 2027-01-02 10:42 · **hq-care** · F5: option now off in Claude-HQ too
-- 2027-01-02 10:41 · **hq-care** · F5: backup option turned off in AI HQ by Rick, manual backups in both vaults reached GitHub. Not closed until automatic backups are seen dur
-- 2027-01-02 10:37 · **hq-care** · hq-care-rebuild: done: HQ care's set-up answers saved on Rick's yes, 2 Jan
+- 2027-01-02 15:52 · **red-maw** · red-maw-organise-the-workshop-vault: accepted A5: All the latest ecological, relief and other important maps stay in the vault; current-v4r2
+- 2027-01-02 15:52 · **red-maw** · red-maw-organise-the-workshop-vault: done: Exact layout written into the plan: all 913 files assigned (204 stay, 705 go outside, 4 system fi
+- 2027-01-02 15:44 · **red-maw** · red-maw-organise-the-workshop-vault: accepted A4: The newest maps win over the Landscape Notes
+- 2027-01-02 15:44 · **red-maw** · red-maw-organise-the-workshop-vault: accepted A3: Campaign Demographics comes out of Red Hand
+- 2027-01-02 15:44 · **red-maw** · red-maw-organise-the-workshop-vault: accepted A2: Nothing moves to The Red Maw; only Rick marks a piece complete
+- 2027-01-02 15:44 · **red-maw** · red-maw-organise-the-workshop-vault: accepted A1: Archived map-building files go to a folder outside the vault
+- 2027-01-02 15:44 · **red-maw** · red-maw-organise-the-workshop-vault: plan step 1 finished
+- 2027-01-02 15:44 · **red-maw** · red-maw-organise-the-workshop-vault: done: Rick answered the three questions; plan updated to match
 
 ## Scheduled updates
 | What | Last ran | Result |
 |---|---|---|
 | Daily check, about 6 pm | 2027-01-01 18:07 | all fine |
-| GitHub backup | 2027-01-02 13:36 | |
+| GitHub backup | 2027-01-02 15:42 | |
 
 ## HQ care
 3 open faults ([[hq-care.faults|list]]) · 3 things to watch ([[hq-care.watch-list|list]])
 
-*Filled in by script, 2027-01-02 15:28. Changes typed here are replaced.*
+*Filled in by script, 2027-01-02 15:52. Changes typed here are replaced.*
 <!-- hq:end -->

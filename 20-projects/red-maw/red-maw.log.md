@@ -118,3 +118,13 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 13:11 · decision D020: How the finale at the fane works
 - 2027-01-02 13:11 · red-maw-flesh-out-the-campaign-spine: task created
 - 2027-01-02 15:28 · red-maw-organise-the-workshop-vault: task created
+- 2027-01-02 15:44 · decision D021: Workshop vault clean-up
+- 2027-01-02 15:44 · decision D022: Newest maps win over the Landscape Notes
+- 2027-01-02 15:44 · red-maw-organise-the-workshop-vault: done: Rick answered the three questions; plan updated to match
+- 2027-01-02 15:44 · red-maw-organise-the-workshop-vault: plan step 1 finished
+- 2027-01-02 15:44 · red-maw-organise-the-workshop-vault: accepted A1: Archived map-building files go to a folder outside the vault
+- 2027-01-02 15:44 · red-maw-organise-the-workshop-vault: accepted A2: Nothing moves to The Red Maw; only Rick marks a piece complete
+- 2027-01-02 15:44 · red-maw-organise-the-workshop-vault: accepted A3: Campaign Demographics comes out of Red Hand
+- 2027-01-02 15:44 · red-maw-organise-the-workshop-vault: accepted A4: The newest maps win over the Landscape Notes
+- 2027-01-02 15:52 · red-maw-organise-the-workshop-vault: done: Exact layout written into the plan: all 913 files assigned (204 stay, 705 go outside, 4 system files)
+- 2027-01-02 15:52 · red-maw-organise-the-workshop-vault: accepted A5: All the latest ecological, relief and other important maps stay in the vault; current-v4r2 holds the current maps and is kept whole
