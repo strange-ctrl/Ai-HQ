@@ -26,7 +26,7 @@ If you can't reach the vault, ask Rick to connect its top folder, the one that h
 python3 scripts/scan_vault.py "path/to/vault"
 ```
 
-It reports settings, plugins, snippets, folders, properties, note features and recent activity. It counts things and doesn't judge them. If an archive holds many of the notes, run it again with `--skip "folder name"`, because old notes hide how the vault is used now. Can't run scripts? Read the same things by hand and say the counts are partial.
+It reports settings, plugins, snippets, folders, properties, note features and recent activity. It counts things and doesn't judge them. If an archive, old versions or copied source files hold many of the notes, run it again with `--skip "folder name"`, because old notes hide how the vault is used now. Can't run scripts? Read the same things by hand and say the counts are partial.
 
 Then read for purpose: the home or readme note, any rules, and six to ten notes from the busiest folders, mixing recent, typical and long. Look for work done by hand that a tool could do: lists kept up manually, the same heading typed each time, a property spelled three ways, tables that are really databases.
 
@@ -63,7 +63,7 @@ python3 scripts/plugin_lookup.py --ids obsidian-git dataview
 python3 scripts/plugin_lookup.py --search "kanban board"
 ```
 
-It uses Obsidian's own plugin lists and gives the last update, downloads, any removal notice and the listing address. Then open the listing of each plugin you plan to recommend and read its description and scorecard. Confirm built-in features at obsidian.md/help.
+It uses Obsidian's own plugin lists and gives the last update, downloads, any removal notice and the listing address. Then open the listing of each plugin you plan to recommend and read its description and scorecard. Confirm built-in features at obsidian.md/help, and search Obsidian's changelog for each need, because recent releases often do what a plugin used to. Give the Obsidian version a feature needs; the vault doesn't record which one Rick has.
 
 If something can't be checked, say so beside that recommendation. With no internet at all, give only advice on built-in features, templates and removals, and say plugin suggestions have to wait.
 

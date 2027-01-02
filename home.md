@@ -12,9 +12,9 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 ## Projects
 | Project | Status | Progress | Open tasks | Waiting on you | Set-up still missing | Last saved |
 |---|---|---|---|---|---|---|
-| [[hq-care.summary\|HQ care]] | active | 0 tasks finished in 30 days | 1 | 0 | nothing | 2027-01-02 10:44 |
-| [[hq-dev.summary\|Ai HQ Development Hub]] | active | 0 tasks finished in 30 days | 2 | 0 | nothing | 2027-01-02 17:20 |
-| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 9 | 0 | nothing | 2027-01-02 16:57 |
+| [[hq-care.summary\|HQ care]] | active | 0 tasks finished in 30 days | 1 | 1 | nothing | 2027-01-02 10:44 |
+| [[hq-dev.summary\|Ai HQ Development Hub]] | active | 1 task finished in 30 days | 1 | 0 | nothing | 2027-01-02 18:05 |
+| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 9 | 0 | nothing | 2027-01-02 18:08 |
 
 ### Milestones
 - **Red Maw of Doom campaign:** ⬜ Every horde force decided · ⬜ All new creatures have statistics · ⬜ Campaign vault layout agreed · ⬜ First adventure in the campaign vault
@@ -29,9 +29,8 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 ## Open tasks
 | Task | Project | Status | Next | Last saved |
 |---|---|---|---|---|
-| [[hq-dev-write-the-obsidian-toolkit-review-skill.task\|Write the obsidian-toolkit-review skill]] | Ai HQ Development Hub | open | Get Rick's comments on the draft in 20-projects/hq-dev/skills/obsidian-toolkit-review/. Then follow its SKILL.… | 2027-01-02 17:20 |
+| [[red-maw-workshop-vault-theme.task\|Workshop vault theme]] | Red Maw of Doom campaign | waiting | Rick says whether to leave the tabs at normal height (then finish the task) or make Divider Tabs 1.1 with a sh… | 2027-01-02 18:08 |
 | [[hq-dev-write-the-two-auditors.task\|Write the two auditors]] | Ai HQ Development Hub | open | Draft both in the format of 30-library/auditors/continuity-checker.auditor.md, show Rick, then save to 20-proj… | 2027-01-02 17:09 |
-| [[red-maw-workshop-vault-theme.task\|Workshop vault theme]] | Red Maw of Doom campaign | open | Rick selects Divider Tabs in Settings, Appearance, and looks at Home, army-conversion, a Red Hand chapter with… | 2027-01-02 16:57 |
 | [[red-maw-second-human-culture-in-the-vale.task\|Second human culture in the Vale]] | Red Maw of Doom campaign | open | Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really make sense that our humans are singularly cultur… | 2027-01-02 16:20 |
 | [[red-maw-organise-the-workshop-vault.task\|Organise the Workshop vault]] | Red Maw of Doom campaign | open | Rick moves Vale Map Files out of the vault and answers the proposed status list. Then set the statuses (step 6… | 2027-01-02 16:20 |
 | [[red-maw-name-the-towns.task\|Name the towns]] | Red Maw of Doom campaign | open | When Rick is ready, ask him for names in the approved human style, 3 Vale/Peoples and Faith/human-names.md (ma… | 2027-01-02 16:20 |
@@ -46,23 +45,23 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 None open.
 
 ## Latest activity
-- 2027-01-02 17:20 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: plan step 1 finished
-- 2027-01-02 17:20 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: done: Drafted SKILL.md, references/judging.md, scripts/scan_vault.py and scripts/plugin_look
-- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A5: Answers in chat, with the option to record the findings in that vault
-- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A4: Looks at the vault first (settings, structure, sample notes), then asks Rick wh
-- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A3: Covers community plugins, CSS snippets, built-in features and settings, templat
-- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A2: Recommends only; Rick installs and sets up everything himself
-- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: accepted A1: Name: obsidian-toolkit-review
-- 2027-01-02 17:18 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: task created
+- 2027-01-02 18:08 · **red-maw** · mistake (Claude): Theme delivered without the compact tabs Rick had accepted | cause: Accepted list not checked before delivery | cost: One 
+- 2027-01-02 18:08 · **red-maw** · red-maw-workshop-vault-theme: status: waiting
+- 2027-01-02 18:08 · **red-maw** · red-maw-workshop-vault-theme: done: Final check against the Accepted list: A2 is met except for tabs, which are still Obsidian's normal heig
+- 2027-01-02 18:07 · **red-maw** · red-maw-workshop-vault-theme: accepted A4: Divider Tabs 1.0.0 approved by Rick, 2 Jan 2027
+- 2027-01-02 18:07 · **red-maw** · red-maw-workshop-vault-theme: status: finished
+- 2027-01-02 18:07 · **red-maw** · red-maw-workshop-vault-theme: plan step 4 finished
+- 2027-01-02 18:07 · **red-maw** · red-maw-workshop-vault-theme: done: Rick approved the theme
+- 2027-01-02 18:05 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: done: Step 6 now tried too: at Rick's request, saved the findings in the Workshop vault as 6
 
 ## Scheduled updates
 | What | Last ran | Result |
 |---|---|---|
-| Daily check, about 6 pm | 2027-01-01 18:07 | all fine |
-| GitHub backup | 2027-01-02 17:12 | |
+| Daily check, about 6 pm | 2027-01-02 17:46 | 1 to look at, in the inbox |
+| GitHub backup | 2027-01-02 17:42 | |
 
 ## HQ care
 3 open faults ([[hq-care.faults|list]]) · 3 things to watch ([[hq-care.watch-list|list]])
 
-*Filled in by script, 2027-01-02 17:20. Changes typed here are replaced.*
+*Filled in by script, 2027-01-02 18:08. Changes typed here are replaced.*
 <!-- hq:end -->

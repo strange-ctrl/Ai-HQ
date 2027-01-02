@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Describe an Obsidian vault. Reads only; prints counts and names, never note text or plugin settings.
+"""Describe an Obsidian vault. Reads only; prints counts, names and status-type labels, never note text or plugin settings.
 
 Usage: python3 scan_vault.py VAULT [--config .obsidian] [--days 30] [--skip 90-archive ...]
 """
@@ -80,6 +80,7 @@ def main():
     C = collections.Counter
     types, folders, recent_f, props, tags, blocks, callouts, feats = (C() for _ in range(8))
     spell, notes, unread = collections.defaultdict(set), [], 0
+    sizes, big, labels = C(), [], collections.defaultdict(C)
     cutoff = time.time() - a.days * 86400
     for root, dirs, names in os.walk(vault):
         dirs[:] = [d for d in dirs if d not in SKIP and not d.startswith(".")
@@ -91,6 +92,13 @@ def main():
                 continue
             ext = os.path.splitext(n)[1].lower() or "(none)"
             types[ext] += 1
+            try:
+                size = os.path.getsize(os.path.join(root, n))
+            except OSError:
+                size = 0
+            sizes[rel.split(os.sep)[0] if rel != "." else "(top level)"] += size
+            if size > 20e6:
+                big.append((size, os.path.relpath(os.path.join(root, n), vault)))
             if ext != ".md":
                 continue
             path = os.path.join(root, n)
@@ -108,6 +116,8 @@ def main():
             if fm:
                 body = text[fm.end():]
                 feats["notes with properties"] += 1
+                for k, v in re.findall(r"^(status|stage|type|priority):[ \t]*(\S.*?)[ \t]*$", fm.group(1), re.M | re.I):
+                    labels[k.lower()][v.strip("\"'")[:40]] += 1
                 for k in set(re.findall(r"^([^\s#:\-][^:\n]*):(?:\s|$)", fm.group(1), re.M)):
                     props[k] += 1
                     spell[re.sub(r"[\s_\-]|s$", "", k.lower())].add(k)
@@ -146,6 +156,11 @@ def main():
     print("- properties, by notes:", top(props, 30))
     alike = [" / ".join(sorted(v)) for v in spell.values() if len(v) > 1]
     print("- properties that may be the same:", "; ".join(alike) or "none")
+    for k, v in labels.items():
+        print(f"- values of {k}: {top(v)}")
+    print("\n## Size")
+    print("By top folder:", ", ".join(f"{k} {v / 1e6:,.0f} MB" for k, v in sizes.most_common(8)) or "none")
+    print("Files over 20 MB:", "; ".join(f"{p} ({s / 1e6:,.0f} MB)" for s, p in sorted(big, reverse=True)[:8]) or "none")
     print("\n## Notes worth opening")
     print("Newest:", "; ".join(p for _, _, p in sorted(notes, reverse=True)[:8]) or "none")
     print("Longest:", "; ".join(f"{p} ({w} words)" for _, w, p in sorted(notes, key=lambda x: -x[1])[:5]) or "none")

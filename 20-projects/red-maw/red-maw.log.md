@@ -156,3 +156,10 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 16:57 · red-maw-workshop-vault-theme: plan step 3 finished
 - 2027-01-02 16:57 · red-maw-workshop-vault-theme: accepted A3: Direction: Divider Tabs, as shown in the mockup
 - 2027-01-02 16:57 · decision D023: Workshop theme is Divider Tabs
+- 2027-01-02 18:07 · red-maw-workshop-vault-theme: done: Rick approved the theme
+- 2027-01-02 18:07 · red-maw-workshop-vault-theme: plan step 4 finished
+- 2027-01-02 18:07 · red-maw-workshop-vault-theme: status: finished
+- 2027-01-02 18:07 · red-maw-workshop-vault-theme: accepted A4: Divider Tabs 1.0.0 approved by Rick, 2 Jan 2027
+- 2027-01-02 18:08 · red-maw-workshop-vault-theme: done: Final check against the Accepted list: A2 is met except for tabs, which are still Obsidian's normal height
+- 2027-01-02 18:08 · red-maw-workshop-vault-theme: status: waiting
+- 2027-01-02 18:08 · mistake (Claude): Theme delivered without the compact tabs Rick had accepted | cause: Accepted list not checked before delivery | cost: One extra question after approval
