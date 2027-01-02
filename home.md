@@ -14,7 +14,7 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 |---|---|---|---|---|---|---|
 | [[hq-care.summary\|HQ care]] | active | 0 tasks finished in 30 days | 1 | 1 | nothing | 2027-01-02 10:44 |
 | [[hq-dev.summary\|Ai HQ Development Hub]] | active | 1 task finished in 30 days | 1 | 0 | nothing | 2027-01-02 18:05 |
-| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 9 | 0 | nothing | 2027-01-02 18:08 |
+| [[red-maw.summary\|Red Maw of Doom campaign]] | active | ▱▱▱▱ 0 of 4 milestones | 9 | 0 | nothing | 2027-01-02 18:16 |
 
 ### Milestones
 - **Red Maw of Doom campaign:** ⬜ Every horde force decided · ⬜ All new creatures have statistics · ⬜ Campaign vault layout agreed · ⬜ First adventure in the campaign vault
@@ -29,7 +29,7 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 ## Open tasks
 | Task | Project | Status | Next | Last saved |
 |---|---|---|---|---|
-| [[red-maw-workshop-vault-theme.task\|Workshop vault theme]] | Red Maw of Doom campaign | waiting | Rick says whether to leave the tabs at normal height (then finish the task) or make Divider Tabs 1.1 with a sh… | 2027-01-02 18:08 |
+| [[red-maw-workshop-vault-theme.task\|Workshop vault theme]] | Red Maw of Doom campaign | open | Rick selects Divider Tabs 1.1, checks the Mac window buttons and the tabs fit the shorter bar, then approves i… | 2027-01-02 18:16 |
 | [[hq-dev-write-the-two-auditors.task\|Write the two auditors]] | Ai HQ Development Hub | open | Draft both in the format of 30-library/auditors/continuity-checker.auditor.md, show Rick, then save to 20-proj… | 2027-01-02 17:09 |
 | [[red-maw-second-human-culture-in-the-vale.task\|Second human culture in the Vale]] | Red Maw of Doom campaign | open | Waiting for Rick to pick. His words, 2 Jan: 'it doesnt really make sense that our humans are singularly cultur… | 2027-01-02 16:20 |
 | [[red-maw-organise-the-workshop-vault.task\|Organise the Workshop vault]] | Red Maw of Doom campaign | open | Rick moves Vale Map Files out of the vault and answers the proposed status list. Then set the statuses (step 6… | 2027-01-02 16:20 |
@@ -45,23 +45,23 @@ Type in `answer` if it needs words, then tick `done`. Or just tell Claude in a c
 None open.
 
 ## Latest activity
+- 2027-01-02 18:16 · **red-maw** · red-maw-workshop-vault-theme: accepted A5: Make Divider Tabs 1.1 with a shorter tab bar; 1.0.0 stays
+- 2027-01-02 18:16 · **red-maw** · red-maw-workshop-vault-theme: status: open
+- 2027-01-02 18:16 · **red-maw** · red-maw-workshop-vault-theme: done: Divider Tabs 1.1 built and in the Workshop vault at .obsidian/themes/Divider Tabs 1.1. Only change: top 
 - 2027-01-02 18:08 · **red-maw** · mistake (Claude): Theme delivered without the compact tabs Rick had accepted | cause: Accepted list not checked before delivery | cost: One 
 - 2027-01-02 18:08 · **red-maw** · red-maw-workshop-vault-theme: status: waiting
 - 2027-01-02 18:08 · **red-maw** · red-maw-workshop-vault-theme: done: Final check against the Accepted list: A2 is met except for tabs, which are still Obsidian's normal heig
 - 2027-01-02 18:07 · **red-maw** · red-maw-workshop-vault-theme: accepted A4: Divider Tabs 1.0.0 approved by Rick, 2 Jan 2027
 - 2027-01-02 18:07 · **red-maw** · red-maw-workshop-vault-theme: status: finished
-- 2027-01-02 18:07 · **red-maw** · red-maw-workshop-vault-theme: plan step 4 finished
-- 2027-01-02 18:07 · **red-maw** · red-maw-workshop-vault-theme: done: Rick approved the theme
-- 2027-01-02 18:05 · **hq-dev** · hq-dev-write-the-obsidian-toolkit-review-skill: done: Step 6 now tried too: at Rick's request, saved the findings in the Workshop vault as 6
 
 ## Scheduled updates
 | What | Last ran | Result |
 |---|---|---|
 | Daily check, about 6 pm | 2027-01-02 17:46 | 1 to look at, in the inbox |
-| GitHub backup | 2027-01-02 17:42 | |
+| GitHub backup | 2027-01-02 18:12 | |
 
 ## HQ care
 3 open faults ([[hq-care.faults|list]]) · 3 things to watch ([[hq-care.watch-list|list]])
 
-*Filled in by script, 2027-01-02 18:08. Changes typed here are replaced.*
+*Filled in by script, 2027-01-02 18:16. Changes typed here are replaced.*
 <!-- hq:end -->

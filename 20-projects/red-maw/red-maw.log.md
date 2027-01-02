@@ -163,3 +163,6 @@ One line per saved step, newest last. Not read unless Rick asks.
 - 2027-01-02 18:08 · red-maw-workshop-vault-theme: done: Final check against the Accepted list: A2 is met except for tabs, which are still Obsidian's normal height
 - 2027-01-02 18:08 · red-maw-workshop-vault-theme: status: waiting
 - 2027-01-02 18:08 · mistake (Claude): Theme delivered without the compact tabs Rick had accepted | cause: Accepted list not checked before delivery | cost: One extra question after approval
+- 2027-01-02 18:16 · red-maw-workshop-vault-theme: done: Divider Tabs 1.1 built and in the Workshop vault at .obsidian/themes/Divider Tabs 1.1. Only change: top bar 34px instead of 40px. Passes the skill's checks, preview only
+- 2027-01-02 18:16 · red-maw-workshop-vault-theme: status: open
+- 2027-01-02 18:16 · red-maw-workshop-vault-theme: accepted A5: Make Divider Tabs 1.1 with a shorter tab bar; 1.0.0 stays
